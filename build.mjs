@@ -36,7 +36,64 @@ const UI = {
   spin: { en: 'Spin', zh: '轉一下' },
   open: { en: 'Open recipe', zh: '看食譜' },
   close: { en: 'Close', zh: '關閉' },
+  // Filter wording is Provisions' own (frontend/src/locales).
+  filter: { en: 'Filter', zh: '篩選' },
+  clear: { en: 'Clear', zh: '清除' },
 };
+
+// How the index offers the filters: 'sheet', a Filter button that opens an overlay, or
+// 'chips', one always-visible row of toggles under search. Two options for Vin to choose between.
+const FILTER_UI = process.env.FILTER_UI ?? 'sheet';
+if (!['sheet', 'chips'].includes(FILTER_UI)) throw new Error(`FILTER_UI must be 'sheet' or 'chips', not '${FILTER_UI}'`);
+
+// What a recipe can be tagged with, in the order the filters show them. A recipe's tags must come
+// from these lists. Time is not stored: it comes from the recipe's minutes.
+const TAGS = {
+  cuisine: {
+    name: { en: 'Cuisine', zh: '菜系' },
+    values: {
+      taiwanese: { en: 'Taiwanese', zh: '台式' },
+      chinese: { en: 'Chinese', zh: '中式' },
+      japanese: { en: 'Japanese', zh: '日式' },
+      indian: { en: 'Indian', zh: '印度' },
+      western: { en: 'Western', zh: '西式' },
+    },
+  },
+  main: {
+    name: { en: 'Main ingredient', zh: '主食材' },
+    values: {
+      pork: { en: 'Pork', zh: '豬肉' },
+      chicken: { en: 'Chicken', zh: '雞肉' },
+      beef: { en: 'Beef', zh: '牛肉' },
+      fish: { en: 'Fish', zh: '魚' },
+      'tofu-egg': { en: 'Tofu & egg', zh: '豆腐・蛋' },
+      vegetables: { en: 'Vegetables', zh: '蔬菜' },
+    },
+  },
+  type: {
+    name: { en: 'Type', zh: '類型' },
+    values: {
+      'rice-bowl': { en: 'Rice bowl', zh: '蓋飯' },
+      'noodles-soup': { en: 'Noodles & soup', zh: '麵・湯' },
+      'stir-fry': { en: 'Stir-fry', zh: '熱炒' },
+      braise: { en: 'Braise', zh: '燉滷' },
+      fried: { en: 'Fried', zh: '炸物' },
+      curry: { en: 'Curry', zh: '咖哩' },
+      baked: { en: 'Baked', zh: '焗烤' },
+    },
+  },
+  time: {
+    name: { en: 'Time', zh: '時間' },
+    values: {
+      'under-30': { en: 'Under 30 min', zh: '30 分鐘內' },
+      '30-60': { en: '30–60 min', zh: '30–60 分鐘' },
+      'over-60': { en: 'Over 1 hr', zh: '1 小時以上' },
+    },
+  },
+};
+// A recipe of exactly 30 minutes counts as 30 分鐘內, and one of exactly an hour as 30–60.
+const timeTag = (minutes) => (minutes <= 30 ? 'under-30' : minutes <= 60 ? '30-60' : 'over-60');
+const tagsOf = (r) => ({ cuisine: r.tags.cuisine ?? [], main: r.tags.main ?? [], type: r.tags.type ?? [], time: [timeTag(r.minutes)] });
 
 const esc = (s) =>
   String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -48,12 +105,16 @@ function show(v){l=v;d.setAttribute('data-lang',v);d.lang=v==='zh'?'zh-Hant':'en
 show(l);
 document.addEventListener('click',function(e){if(e.target.closest('.switch')){show(l==='zh'?'en':'zh');try{localStorage.setItem('lang',l)}catch(e){}}})})()`;
 
-// Fuzzy search on the index: titles count most, then ingredients, then steps and notes.
-// Results are re-ordered by relevance; an empty box restores the newest-first order.
+// Fuzzy search and filters on the index: titles count most, then ingredients, then steps and notes.
+// Results are re-ordered by relevance; an empty box restores the newest-first order. Filters pressed
+// in one group widen the list (any of them), filters in different groups narrow it (all groups).
 const SEARCH = `import Fuse from './fuse.min.mjs';
 const q = document.getElementById('q');
 const list = document.querySelector('.index');
 const none = document.querySelector('.none');
+const toggles = [...document.querySelectorAll('.toggle')];
+const count = document.querySelector('.filter-open .count');
+const clear = document.querySelector('.clear');
 const items = [...list.children];
 const bySlug = new Map(items.map((li) => [li.dataset.slug, li]));
 const fuse = new Fuse(JSON.parse(document.getElementById('recipe-data').textContent), {
@@ -67,15 +128,38 @@ const rank = (r) => Math.max(...r.matches.map((m) => WEIGHT[m.key]));
 q.placeholder = q.ariaLabel = q.getAttribute('data-' + (document.documentElement.getAttribute('data-lang') || 'en'));
 function run() {
   const text = q.value.trim();
-  const shown = text
+  const found = text
     ? fuse.search(text).filter((r) => r.score < 0.5).sort((x, y) => rank(y) - rank(x) || x.score - y.score).map((r) => bySlug.get(r.item.slug))
     : items;
+  const on = toggles.filter((b) => b.getAttribute('aria-pressed') === 'true');
+  const picked = new Map();
+  for (const b of on) picked.set(b.dataset.group, [...(picked.get(b.dataset.group) ?? []), b.dataset.value]);
+  const shown = found.filter((li) => [...picked].every(([group, values]) => li.dataset[group].split(' ').some((v) => values.includes(v))));
   for (const li of items) li.hidden = !shown.includes(li);
   list.append(...shown);
   none.hidden = shown.length > 0;
+  if (count) count.textContent = on.length ? ' (' + on.length + ')' : '';
+  if (clear) clear.disabled = !on.length;
 }
 q.addEventListener('input', run);
+for (const b of toggles) {
+  b.addEventListener('click', () => {
+    b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true'));
+    run();
+  });
+}
+clear?.addEventListener('click', () => {
+  for (const b of toggles) b.setAttribute('aria-pressed', 'false');
+  run();
+});
 if (q.value) run();`;
+
+// Option A's overlay: opened by the Filter button, closed by the cross, Escape or a press outside.
+const FILTER_SHEET = `(function(){var sheet=document.querySelector('.filters'),outside=false;
+document.querySelector('.filter-open').addEventListener('click',function(){sheet.showModal()});
+sheet.querySelector('.filters-close').addEventListener('click',function(){sheet.close()});
+sheet.addEventListener('pointerdown',function(e){outside=e.target===sheet});
+sheet.addEventListener('click',function(e){if(e.target===sheet&&outside)sheet.close()})})()`;
 
 // Portions a reader can pick on a recipe page.
 const MAX = 8;
@@ -110,6 +194,16 @@ function check(r, file) {
   text(r.serves, 'serves');
   if (!Number.isInteger(r.portions) || r.portions < 1 || r.portions > MAX) fail(file, `portions must be a whole number from 1 to ${MAX}: the portions the amounts are written for`);
   text(r.time, 'time');
+  if (!Number.isInteger(r.minutes) || r.minutes < 1) fail(file, `minutes must be a whole number of minutes, like 15: the time filter goes by it`);
+  if (typeof r.tags !== 'object' || r.tags === null || Array.isArray(r.tags)) fail(file, `tags must be an object like { "cuisine": ["taiwanese"], "main": ["pork"], "type": ["stir-fry"] }`);
+  for (const [group, values] of Object.entries(r.tags)) {
+    if (!TAGS[group] || group === 'time') fail(file, `tags.${group} is not a tag group; the groups are cuisine, main and type (time comes from minutes)`);
+    if (!Array.isArray(values)) fail(file, `tags.${group} must be a list`);
+    const known = Object.keys(TAGS[group].values);
+    for (const v of values) {
+      if (!known.includes(v)) fail(file, `tags.${group} has "${v}", which is not one of ${known.join(', ')}. Use one of those, or add it to TAGS in build.mjs with its English and Chinese labels`);
+    }
+  }
   list(r.ingredients, 'ingredients');
   for (const { key } of LANGS) {
     if (r.ingredients[key].some((g) => !Array.isArray(g?.items))) fail(file, `every group in ingredients.${key} needs an items list`);
@@ -225,13 +319,47 @@ function metaSpans(r, l) {
   return `<span>${esc(r.time[l])}</span><span>${esc(serves)}</span>`;
 }
 
+// Cuisine and type, the card's second meta line, as Provisions' cards show cuisines and diets.
+// Values in one group are joined with a comma; the groups with the meta line's middle dot.
+function tagSpans(r, l) {
+  return ['cuisine', 'type']
+    .filter((g) => r.tags[g]?.length)
+    .map((g) => `<span>${esc(r.tags[g].map((v) => TAGS[g].values[v][l]).join(l === 'zh' ? '、' : ', '))}</span>`)
+    .join('');
+}
+
+// One toggle per tag value at least one recipe has, a group to each kind of tag.
+function filterGroups(recipes) {
+  return Object.entries(TAGS)
+    .map(([group, { name, values }]) => {
+      const used = Object.keys(values).filter((v) => recipes.some((r) => tagsOf(r)[group].includes(v)));
+      if (!used.length) return '';
+      const toggles = used.map((v) => `<button class="toggle" type="button" aria-pressed="false" data-group="${group}" data-value="${v}">${words(values[v])}</button>`);
+      return `<div class="fgroup" role="group" aria-labelledby="fg-${group}"><span class="sr" id="fg-${group}">${words(name)}</span>${toggles.join('')}</div>`;
+    })
+    .join('');
+}
+
 function indexPage(recipes) {
   const rows = recipes.map((r) => {
-    const text = both((l, attrs) => `<span ${attrs}><span class="name">${esc(r.title[l])}</span><span class="meta">${metaSpans(r, l)}</span></span>`);
+    const tags = tagSpans(r, 'en') ? (l) => `<span class="meta">${tagSpans(r, l)}</span>` : () => '';
+    const text = both((l, attrs) => `<span ${attrs}><span class="name">${esc(r.title[l])}</span><span class="meta">${metaSpans(r, l)}</span>${tags(l)}</span>`);
     const img = r.poster ? `<img src="${esc(r.poster)}" alt="" loading="lazy">` : '<span class="blank"></span>';
-    return `<li data-slug="${r.slug}"><a href="${r.slug}.html">${img}${text}</a></li>`;
+    const data = Object.entries(tagsOf(r)).map(([g, v]) => ` data-${g}="${v.join(' ')}"`).join('');
+    return `<li data-slug="${r.slug}"${data}><a href="${r.slug}.html">${img}${text}</a></li>`;
   });
-  const search = `<div class="search"><input id="q" type="search" autocomplete="off" aria-label="${esc(UI.search.en)}" data-en="${esc(UI.search.en)}" data-zh="${esc(UI.search.zh)}"><button class="wheel-open" type="button">${words(UI.wheel)}</button></div>`;
+  const filterOpen = FILTER_UI === 'sheet' ? `<button class="filter-open" type="button" aria-haspopup="dialog">${words(UI.filter)}<span class="count"></span></button>` : '';
+  const search = `<div class="search"><input id="q" type="search" autocomplete="off" aria-label="${esc(UI.search.en)}" data-en="${esc(UI.search.en)}" data-zh="${esc(UI.search.zh)}">${filterOpen}<button class="wheel-open" type="button">${words(UI.wheel)}</button></div>`;
+  const filters =
+    FILTER_UI === 'sheet'
+      ? `<dialog class="filters" aria-labelledby="filters-name">
+<h2 class="sr" id="filters-name">${words(UI.filter)}</h2>
+<div class="filters-bar"><button class="clear" type="button" disabled>${words(UI.clear)}</button><button class="filters-close" type="button" autofocus>${bothIn('sr', (l, attrs) => `<span ${attrs}>${esc(UI.close[l])}</span>`)}</button></div>
+${filterGroups(recipes)}
+</dialog>
+<script>${FILTER_SHEET}</script>`
+      : '';
+  const chips = FILTER_UI === 'chips' ? `<div class="chips">${filterGroups(recipes)}</div>` : '';
   // The food wheel's overlay. wheel.js fills the drum from the recipe data below.
   const wheel = `<dialog class="wheel" aria-labelledby="wheel-name">
 <h2 class="sr" id="wheel-name">${words(UI.wheel)}</h2>
@@ -252,9 +380,10 @@ function indexPage(recipes) {
   return page({
     title: UI.site,
     home: true,
-    body: `${search}\n<ul class="index">\n${rows.join('\n')}\n</ul>\n${none}
+    body: `${search}${chips}\n<ul class="index">\n${rows.join('\n')}\n</ul>\n${none}
 <script type="application/json" id="recipe-data">${json}</script>
 <script type="module">${SEARCH}</script>
+${filters}
 ${wheel}
 <script type="module" src="wheel.js?v=${version('wheel.js')}"></script>`,
   });

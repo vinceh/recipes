@@ -40,7 +40,9 @@ a { color: inherit; }
 html[data-lang="en"] .zh,
 html[data-lang="zh"] .en,
 html:not([data-lang]) .switch,
-html:not([data-lang]) .wheel-open { display: none !important; }
+html:not([data-lang]) .wheel-open,
+html:not([data-lang]) .filter-open,
+html:not([data-lang]) .chips { display: none !important; }
 
 .sr {
   position: absolute;
@@ -128,6 +130,7 @@ html:not([data-lang]) .wheel-open { display: none !important; }
   line-height: 1.3;
 }
 .index .meta { display: block; margin-top: 3px; font-size: 13px; line-height: 1.4; }
+.index .meta + .meta { margin-top: 0; }
 
 /* Recipe */
 .recipe video,
@@ -193,6 +196,7 @@ html:not([data-lang]) .wheel-open { display: none !important; }
   background: transparent;
   color: var(--text);
   font: 16px var(--serif);
+  text-overflow: ellipsis;
   -webkit-appearance: none;
   appearance: none;
 }
@@ -253,7 +257,7 @@ html:not([data-lang]) .wheel-open { display: none !important; }
 .wheel .go:focus-visible { outline-color: #fff; outline-offset: -5px; }
 .wheel-open { padding: 0 22px; border-left: 1px solid var(--rule); }
 
-html:has(.wheel[open]) { overflow: hidden; }
+html:has(.wheel[open], .filters[open]) { overflow: hidden; }
 .wheel {
   width: 100%;
   max-width: 410px;
@@ -264,7 +268,8 @@ html:has(.wheel[open]) { overflow: hidden; }
   touch-action: none;
 }
 .wheel::backdrop { background: rgba(0, 0, 0, 0.4); }
-.wheel-close {
+.wheel-close,
+.filters-close {
   position: absolute;
   top: 6px;
   right: 6px;
@@ -278,7 +283,9 @@ html:has(.wheel[open]) { overflow: hidden; }
 }
 /* The cross is two rules, so it is the same in both languages. */
 .wheel-close::before,
-.wheel-close::after {
+.wheel-close::after,
+.filters-close::before,
+.filters-close::after {
   content: "";
   position: absolute;
   top: 50%;
@@ -287,7 +294,8 @@ html:has(.wheel[open]) { overflow: hidden; }
   border-top: 1px solid var(--rule);
   transform: rotate(45deg);
 }
-.wheel-close::after { transform: rotate(-45deg); }
+.wheel-close::after,
+.filters-close::after { transform: rotate(-45deg); }
 
 /* The drum. wheel.js turns each row round the cylinder; the band is the two rules. */
 .drum {
@@ -359,4 +367,107 @@ html:has(.wheel[open]) { overflow: hidden; }
 }
 @keyframes wheel-in {
   from { transform: translateY(16px); opacity: 0; }
+}
+
+/* Filters. A toggle is a ruled box; pressed, it is filled with the text colour. */
+.toggle {
+  flex: none;
+  padding: 7px 13px;
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  background: none;
+  color: var(--text);
+  font: 400 15px/1.2 var(--sans);
+  white-space: nowrap;
+  cursor: pointer;
+}
+.toggle:hover { background: rgba(0, 0, 0, 0.04); }
+.toggle[aria-pressed="true"] {
+  border-color: var(--text);
+  background: var(--text);
+  color: var(--card);
+}
+.fgroup { display: flex; gap: 8px; }
+
+/* Option A: a Filter button beside the food wheel's, opening an overlay like the wheel's. */
+.filter-open {
+  padding: 0 18px;
+  border: 0;
+  border-left: 1px solid var(--rule);
+  border-radius: 0;
+  background: none;
+  color: var(--text);
+  font: 700 15px/1 var(--serif);
+  white-space: nowrap;
+  cursor: pointer;
+}
+.filter-open:hover { background: rgba(0, 0, 0, 0.04); }
+/* Beside the Filter button, the food wheel's gives up a little room on a phone. */
+@media (max-width: 440px) {
+  .filter-open { padding: 0 14px; }
+  .filter-open + .wheel-open { padding: 0 16px; }
+}
+@media (max-width: 360px) {
+  .filter-open,
+  .filter-open + .wheel-open { padding: 0 10px; font-size: 13px; }
+}
+.filters {
+  width: 100%;
+  max-width: 410px;
+  padding: 0;
+  border: 1px solid var(--rule);
+  background: var(--bg);
+  color: var(--text);
+}
+.filters::backdrop { background: rgba(0, 0, 0, 0.4); }
+.filters-bar { position: relative; height: 52px; padding: 11px 28px 0; }
+.clear {
+  padding: 5px 14px;
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  background: none;
+  color: var(--rule);
+  font: 600 14px/1.4 var(--serif);
+  cursor: pointer;
+}
+.clear:disabled { opacity: 0.35; cursor: default; }
+.filters .fgroup {
+  flex-wrap: wrap;
+  padding: 20px 28px;
+  border-top: 1px solid var(--rule);
+}
+.filters .fgroup:last-child { padding-bottom: 28px; }
+
+/* Option B: every toggle in one row under search, a rule between the groups. */
+.chips {
+  display: flex;
+  align-items: center;
+  height: 54px;
+  padding: 0 25px;
+  overflow-x: auto;
+  border-bottom: 1px solid var(--rule);
+  scrollbar-width: none;
+}
+.chips .fgroup + .fgroup {
+  margin-left: 12px;
+  padding-left: 12px;
+  border-left: 1px solid var(--rule);
+}
+@media (pointer: fine) {
+  .chips { scrollbar-width: thin; scrollbar-color: var(--rule) transparent; }
+}
+
+@media (max-width: 640px) {
+  .filters {
+    max-width: none;
+    margin: auto 0 0;
+    border-width: 1px 0 0;
+  }
+  .filters-bar { padding-left: 20px; }
+  .filters .fgroup { padding-left: 20px; padding-right: 20px; }
+  .filters .fgroup:last-child { padding-bottom: max(28px, env(safe-area-inset-bottom)); }
+  .chips { padding: 0 20px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .filters[open] { animation: wheel-in 0.18s ease-out; }
 }

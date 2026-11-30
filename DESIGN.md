@@ -124,6 +124,16 @@ Vin, 2026-11-30: "on the homepage create a "food wheel" button that will overlay
 - With reduced motion set, nothing spins: the drum is simply on the picked recipe.
 - `wheel.js`, copied into `docs/`, no library. The titles come from the recipe data the search already embeds.
 
+## Filters
+
+Every recipe carries `minutes` and `tags` (cuisine, main ingredient, type). The labels live in `TAGS` in `build.mjs`; the build stops on a tag that is not there. Time is worked out from `minutes`: 30 分鐘內 (30 or less), 30–60 分鐘, 1 小時以上.
+
+- Only values some recipe has are offered, so a new tag shows up when its first recipe does.
+- Values in one group widen the list (any of them); values in different groups narrow it (all groups). Filters apply on top of search, in search's order.
+- A toggle is a ruled box in Gill Sans; pressed, it is filled with the text colour. Groups are told apart by a rule, not a heading: the values already say what they are. Words are Provisions' own: "Filter" / "篩選", "Clear" / "清除".
+- Index cards carry a second meta line, cuisine · type, as Provisions' cards carry cuisine · diet.
+- Two ways to offer them, picked by `FILTER_UI` in `build.mjs` while Vin chooses: `sheet`, a ruled Filter button beside the food wheel's that shows the count, "Filter (2)", and opens an overlay like the wheel's with Clear and the toggles; or `chips`, one row of all toggles under search that scrolls sideways.
+
 ## Checked against the list
 
 Provisions brings its own ruled cards, serif text and middle dots in the meta line; those are Vin's app's look and stay. Still absent: gradients, glass, shadows, radius, pills, badges, icons, emoji, eyebrow labels, captions under headings, all caps. The only motion is the food wheel's drum and its overlay rising in, both answers to a press. "Ingredients" and "Steps" stay hidden headings for screen readers.
