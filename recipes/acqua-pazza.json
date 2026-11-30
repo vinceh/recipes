@@ -1,0 +1,163 @@
+{
+  "slug": "acqua-pazza",
+  "added": "2026-11-30",
+  "title": {
+    "en": "Acqua Pazza: Redfish with Clams in White Wine",
+    "zh": "瘋狂水煮紅魚柳"
+  },
+  "source": {
+    "name": "V’s Table Notes",
+    "url": "https://www.instagram.com/reel/DfrRoJFJFMR/"
+  },
+  "video": "media/acqua-pazza.mp4",
+  "poster": "media/acqua-pazza.jpg",
+  "serves": {
+    "en": "2",
+    "zh": "2 人份"
+  },
+  "portions": 2,
+  "time": {
+    "en": "25 min",
+    "zh": "25 分鐘"
+  },
+  "minutes": 25,
+  "tags": {
+    "cuisine": [
+      "western"
+    ],
+    "main": [
+      "fish"
+    ],
+    "type": [
+      "braise"
+    ]
+  },
+  "ingredients": {
+    "en": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "Redfish (rockfish) fillets, boneless",
+            "amount": "2"
+          },
+          {
+            "item": "Clams",
+            "amount": "300 g"
+          },
+          {
+            "item": "Onion, sliced",
+            "amount": "½"
+          },
+          {
+            "item": "Cherry tomatoes",
+            "amount": "10"
+          },
+          {
+            "item": "Garlic, minced",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Parsley, chopped",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Salt",
+            "amount": "a pinch"
+          }
+        ]
+      },
+      {
+        "name": "Liquid",
+        "items": [
+          {
+            "item": "White wine",
+            "amount": "160 ml"
+          },
+          {
+            "item": "Stock or water",
+            "amount": "80 ml"
+          },
+          {
+            "item": "Olive oil",
+            "amount": "1 tbsp"
+          }
+        ]
+      }
+    ],
+    "zh": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "紅魚柳（已去骨）",
+            "amount": "2 塊"
+          },
+          {
+            "item": "蜆",
+            "amount": "半斤，約 300 克"
+          },
+          {
+            "item": "洋蔥，切絲",
+            "amount": "半個"
+          },
+          {
+            "item": "小番茄",
+            "amount": "10 粒"
+          },
+          {
+            "item": "蒜末",
+            "amount": "1 湯匙"
+          },
+          {
+            "item": "番荽碎",
+            "amount": "1 湯匙"
+          },
+          {
+            "item": "鹽",
+            "amount": "少許"
+          }
+        ]
+      },
+      {
+        "name": "湯汁",
+        "items": [
+          {
+            "item": "白酒",
+            "amount": "160 毫升"
+          },
+          {
+            "item": "高湯或水",
+            "amount": "80 毫升"
+          },
+          {
+            "item": "橄欖油",
+            "amount": "1 湯匙"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Salt the fish on both sides and pan-fry for a minute or two. Set aside.",
+      "In the same pan, fry the garlic and onion until fragrant. Add the cherry tomatoes and stir-fry until they soften.",
+      "Pour in the white wine and stock. Put the fish back in, then add the clams.",
+      "Cover and cook for a few minutes, until all the clams have opened.",
+      "Add the parsley and olive oil and cook for another half minute. Serve with bread to mop up the broth."
+    ],
+    "zh": [
+      "紅魚柳兩面灑鹽，煎一兩分鐘備用。",
+      "原鍋炒香蒜末和洋蔥絲，加入小番茄拌炒至軟化。",
+      "倒入白酒和高湯，放回煎過的紅魚柳，再加入蜆。",
+      "加蓋煮幾分鐘，至蜆全部開口。",
+      "最後加入番荽碎和橄欖油，再煮半分鐘即可。記得配麵包吃。"
+    ]
+  },
+  "notes": {
+    "en": [
+      "Half a catty of clams is about 300 g."
+    ],
+    "zh": []
+  }
+}
