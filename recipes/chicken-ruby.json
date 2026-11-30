@@ -1,0 +1,388 @@
+{
+  "slug": "chicken-ruby",
+  "added": "2026-11-30",
+  "title": {
+    "en": "Dishoom Chicken Ruby (Butter Chicken)",
+    "zh": "Dishoom 紅寶石咖哩雞（奶油雞）"
+  },
+  "source": {
+    "name": "Geoff's Baking Blog",
+    "url": "https://geoffsbakingblog.com/2025/04/dishoom-chicken-ruby-butter-chicken/"
+  },
+  "video": null,
+  "poster": "media/chicken-ruby.jpg",
+  "serves": {
+    "en": "4",
+    "zh": "4 人份"
+  },
+  "portions": 4,
+  "time": {
+    "en": "About 1 hr 30 min, plus marinating overnight",
+    "zh": "約 1 小時 30 分鐘，另需醃一晚"
+  },
+  "ingredients": {
+    "en": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "Boneless, skinless chicken thighs, in 4 cm pieces",
+            "amount": "750 g"
+          },
+          {
+            "item": "Butter, melted",
+            "amount": "20 g"
+          },
+          {
+            "item": "Double cream, to finish",
+            "amount": "50 ml"
+          }
+        ]
+      },
+      {
+        "name": "Marinade",
+        "items": [
+          {
+            "item": "Ginger, grated",
+            "amount": "10 g"
+          },
+          {
+            "item": "Garlic, finely chopped",
+            "amount": "20 g"
+          },
+          {
+            "item": "Sea salt",
+            "amount": "5 g"
+          },
+          {
+            "item": "Deggi mirch or Kashmiri chilli powder",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "Ground cumin",
+            "amount": "1½ tsp"
+          },
+          {
+            "item": "Garam masala",
+            "amount": "½ tsp"
+          },
+          {
+            "item": "Lime juice",
+            "amount": "2 tsp"
+          },
+          {
+            "item": "Vegetable oil",
+            "amount": "2 tsp"
+          },
+          {
+            "item": "Greek yoghurt",
+            "amount": "75 g"
+          }
+        ]
+      },
+      {
+        "name": "Makhani sauce",
+        "items": [
+          {
+            "item": "Vegetable oil",
+            "amount": "175 ml"
+          },
+          {
+            "item": "Garlic, chopped",
+            "amount": "15 g"
+          },
+          {
+            "item": "Garlic, grated",
+            "amount": "20 g"
+          },
+          {
+            "item": "Ginger, grated",
+            "amount": "20 g"
+          },
+          {
+            "item": "Passata, or tinned tomatoes blended smooth",
+            "amount": "800 g"
+          },
+          {
+            "item": "Bay leaves",
+            "amount": "2"
+          },
+          {
+            "item": "Black cardamom pods",
+            "amount": "2"
+          },
+          {
+            "item": "Green cardamom pods",
+            "amount": "6"
+          },
+          {
+            "item": "Cinnamon sticks",
+            "amount": "2"
+          },
+          {
+            "item": "Sea salt",
+            "amount": "15 g"
+          },
+          {
+            "item": "Deggi mirch",
+            "amount": "1½ tsp"
+          },
+          {
+            "item": "Butter",
+            "amount": "30 g"
+          },
+          {
+            "item": "Garam masala",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "Ground cumin",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "Sugar",
+            "amount": "20 g"
+          },
+          {
+            "item": "Honey",
+            "amount": "20 g"
+          },
+          {
+            "item": "Dried fenugreek leaves, rubbed to a powder",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "Dill fronds",
+            "amount": "½ tsp"
+          },
+          {
+            "item": "Double cream",
+            "amount": "80 ml"
+          }
+        ]
+      },
+      {
+        "name": "To serve",
+        "items": [
+          {
+            "item": "Rice",
+            "amount": "to serve"
+          },
+          {
+            "item": "Pomegranate seeds, chopped coriander, thin sticks of fresh ginger",
+            "amount": "to garnish"
+          }
+        ]
+      }
+    ],
+    "zh": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "去骨去皮雞腿肉，切 4 公分塊",
+            "amount": "750 克"
+          },
+          {
+            "item": "奶油，融化",
+            "amount": "20 克"
+          },
+          {
+            "item": "高脂鮮奶油，最後加入",
+            "amount": "50 毫升"
+          }
+        ]
+      },
+      {
+        "name": "醃料",
+        "items": [
+          {
+            "item": "薑，磨泥",
+            "amount": "10 克"
+          },
+          {
+            "item": "蒜，切碎",
+            "amount": "20 克"
+          },
+          {
+            "item": "海鹽",
+            "amount": "5 克"
+          },
+          {
+            "item": "德吉辣椒粉或喀什米爾辣椒粉",
+            "amount": "1 茶匙"
+          },
+          {
+            "item": "孜然粉",
+            "amount": "1½ 茶匙"
+          },
+          {
+            "item": "葛拉姆馬薩拉",
+            "amount": "½ 茶匙"
+          },
+          {
+            "item": "青檸汁",
+            "amount": "2 茶匙"
+          },
+          {
+            "item": "植物油",
+            "amount": "2 茶匙"
+          },
+          {
+            "item": "希臘優格",
+            "amount": "75 克"
+          }
+        ]
+      },
+      {
+        "name": "瑪卡尼醬",
+        "items": [
+          {
+            "item": "植物油",
+            "amount": "175 毫升"
+          },
+          {
+            "item": "蒜，切碎",
+            "amount": "15 克"
+          },
+          {
+            "item": "蒜，磨泥",
+            "amount": "20 克"
+          },
+          {
+            "item": "薑，磨泥",
+            "amount": "20 克"
+          },
+          {
+            "item": "番茄泥（或罐頭番茄打成泥）",
+            "amount": "800 克"
+          },
+          {
+            "item": "月桂葉",
+            "amount": "2 片"
+          },
+          {
+            "item": "黑豆蔻",
+            "amount": "2 顆"
+          },
+          {
+            "item": "綠豆蔻",
+            "amount": "6 顆"
+          },
+          {
+            "item": "肉桂棒",
+            "amount": "2 根"
+          },
+          {
+            "item": "海鹽",
+            "amount": "15 克"
+          },
+          {
+            "item": "德吉辣椒粉",
+            "amount": "1½ 茶匙"
+          },
+          {
+            "item": "奶油",
+            "amount": "30 克"
+          },
+          {
+            "item": "葛拉姆馬薩拉",
+            "amount": "1 茶匙"
+          },
+          {
+            "item": "孜然粉",
+            "amount": "1 茶匙"
+          },
+          {
+            "item": "糖",
+            "amount": "20 克"
+          },
+          {
+            "item": "蜂蜜",
+            "amount": "20 克"
+          },
+          {
+            "item": "乾葫蘆巴葉，搓成粉",
+            "amount": "1 茶匙"
+          },
+          {
+            "item": "蒔蘿",
+            "amount": "½ 茶匙"
+          },
+          {
+            "item": "高脂鮮奶油",
+            "amount": "80 毫升"
+          }
+        ]
+      },
+      {
+        "name": "上桌",
+        "items": [
+          {
+            "item": "白飯",
+            "amount": "配飯"
+          },
+          {
+            "item": "石榴籽、香菜碎、鮮薑絲",
+            "amount": "裝飾"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Mix all the marinade ingredients into a smooth paste, using a blender if needed.",
+      "Add the chicken and turn it until it is all coated. Cover and chill overnight, or for at least 6 hours.",
+      "For the sauce, put the oil in a large pan over gentle heat. Add the chopped garlic and cook until it is browned and crisp. Lift it out onto paper towel and set aside.",
+      "Turn the heat to medium-high, add the bay leaves, both kinds of cardamom and the cinnamon sticks and let them crackle for about a minute.",
+      "Mix the grated ginger and grated garlic into a paste. Lower the heat, add the paste and cook for 5 minutes, stirring so it doesn’t burn.",
+      "Add the passata, salt and deggi mirch. Bring to the boil, then simmer until reduced by half, about 30 minutes.",
+      "Stir in the butter and cook for 5 minutes.",
+      "Add the cumin, garam masala, dill, fenugreek, sugar, honey and the fried garlic. Stir and cook for 15 minutes, then turn off the heat. Take out the bay leaves, cardamom pods and cinnamon sticks.",
+      "Put the chicken on a rack in an oven tray and brush or drip the melted butter over it. Grill (broil) until it is browned and cooked through.",
+      "Put the sauce back on the heat, stir in the 80 ml of cream and cook for 5 minutes. Add the chicken and the 50 ml of cream and cook for 10 minutes more.",
+      "Serve with rice, topped with pomegranate seeds, chopped coriander and sticks of fresh ginger."
+    ],
+    "zh": [
+      "醃料全部材料拌成滑順的醬，需要的話用攪拌機打勻。",
+      "放入雞肉拌勻，讓每塊都沾滿醃料。蓋上保鮮膜冷藏一晚，至少 6 小時。",
+      "醬汁：大鍋倒入植物油，小火加熱，放入切碎的蒜炒到金黃酥脆，撈到廚房紙巾上備用。",
+      "轉中大火，放入月桂葉、兩種豆蔻和肉桂棒，爆香約 1 分鐘。",
+      "把薑泥和蒜泥拌成醬，轉小火下鍋，炒 5 分鐘，期間不停攪拌，不要燒焦。",
+      "加入番茄泥、海鹽和德吉辣椒粉，煮滾後小火慢煮，至醬汁收到一半，約 30 分鐘。",
+      "加入奶油拌勻，煮 5 分鐘。",
+      "加入孜然粉、葛拉姆馬薩拉、蒔蘿、葫蘆巴葉粉、糖、蜂蜜和炸好的蒜，拌勻煮 15 分鐘後關火。取出月桂葉、豆蔻和肉桂棒。",
+      "雞肉放在烤架上，置於烤盤，刷上或淋上融化的奶油。放在烤箱上火（炙烤）下，烤到表面上色、全熟。",
+      "醬汁重新開火，拌入 80 毫升鮮奶油，煮 5 分鐘。放入雞肉和 50 毫升鮮奶油，再煮 10 分鐘。",
+      "配白飯享用，撒上石榴籽、香菜碎和鮮薑絲。"
+    ]
+  },
+  "stepImages": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "media/chicken-ruby-step-01.jpg"
+    ],
+    [
+      "media/chicken-ruby-step-02.jpg"
+    ],
+    [
+      "media/chicken-ruby-step-03.jpg"
+    ],
+    []
+  ],
+  "notes": {
+    "en": [
+      "From Dishoom’s cookbook, as made by Geoff’s Baking Blog. Deggi mirch is a mild, warm chilli powder; Kashmiri chilli powder works in its place."
+    ],
+    "zh": [
+      "出自 Dishoom 食譜書，Geoff’s Baking Blog 的做法。德吉辣椒粉是溫和帶暖香的辣椒粉，可用喀什米爾辣椒粉代替。"
+    ]
+  }
+}
