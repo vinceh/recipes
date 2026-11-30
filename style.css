@@ -175,3 +175,4 @@ html:not([data-lang]) .switch { display: none !important; }
   .method { padding-left: 24px; padding-right: 24px; }
 }
 .meta > span:nth-child(2) { white-space: nowrap; }
+.meta a { white-space: nowrap; }
