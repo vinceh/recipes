@@ -20,6 +20,19 @@
     "en": "40 min",
     "zh": "40 分鐘"
   },
+  "minutes": 40,
+  "tags": {
+    "cuisine": [
+      "taiwanese"
+    ],
+    "main": [
+      "chicken"
+    ],
+    "type": [
+      "braise",
+      "rice-bowl"
+    ]
+  },
   "ingredients": {
     "en": [
       {

@@ -20,6 +20,19 @@
     "en": "15 min",
     "zh": "15 分鐘"
   },
+  "minutes": 15,
+  "tags": {
+    "cuisine": [
+      "taiwanese"
+    ],
+    "main": [
+      "pork",
+      "tofu-egg"
+    ],
+    "type": [
+      "stir-fry"
+    ]
+  },
   "ingredients": {
     "en": [
       {

@@ -20,6 +20,20 @@
     "en": "2 hr, plus freezing the tofu overnight",
     "zh": "2 小時，豆乾需前一晚冷凍"
   },
+  "minutes": 120,
+  "tags": {
+    "cuisine": [
+      "taiwanese"
+    ],
+    "main": [
+      "pork",
+      "tofu-egg"
+    ],
+    "type": [
+      "braise",
+      "rice-bowl"
+    ]
+  },
   "ingredients": {
     "en": [
       {

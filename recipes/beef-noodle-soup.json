@@ -20,6 +20,19 @@
     "en": "About 4 hr, with a pressure cooker for the stock",
     "zh": "約 4 小時（高湯用壓力鍋）"
   },
+  "minutes": 240,
+  "tags": {
+    "cuisine": [
+      "taiwanese"
+    ],
+    "main": [
+      "beef"
+    ],
+    "type": [
+      "noodles-soup",
+      "braise"
+    ]
+  },
   "ingredients": {
     "en": [
       {

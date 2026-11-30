@@ -16,6 +16,19 @@
     "en": "20 min",
     "zh": "20 分鐘"
   },
+  "minutes": 20,
+  "tags": {
+    "cuisine": [
+      "japanese"
+    ],
+    "main": [
+      "chicken",
+      "tofu-egg"
+    ],
+    "type": [
+      "rice-bowl"
+    ]
+  },
   "ingredients": {
     "en": [
       {

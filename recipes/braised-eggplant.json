@@ -20,6 +20,18 @@
     "en": "25 min",
     "zh": "25 分鐘"
   },
+  "minutes": 25,
+  "tags": {
+    "cuisine": [
+      "chinese"
+    ],
+    "main": [
+      "pork"
+    ],
+    "type": [
+      "braise"
+    ]
+  },
   "ingredients": {
     "en": [
       {

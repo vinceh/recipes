@@ -20,6 +20,18 @@
     "en": "30 min",
     "zh": "30 分鐘"
   },
+  "minutes": 30,
+  "tags": {
+    "cuisine": [
+      "chinese"
+    ],
+    "main": [
+      "pork"
+    ],
+    "type": [
+      "stir-fry"
+    ]
+  },
   "ingredients": {
     "en": [
       {

@@ -20,6 +20,18 @@
     "en": "About 1 hr 30 min, plus marinating overnight",
     "zh": "約 1 小時 30 分鐘，另需醃一晚"
   },
+  "minutes": 90,
+  "tags": {
+    "cuisine": [
+      "indian"
+    ],
+    "main": [
+      "chicken"
+    ],
+    "type": [
+      "curry"
+    ]
+  },
   "ingredients": {
     "en": [
       {

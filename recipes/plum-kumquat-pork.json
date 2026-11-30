@@ -20,6 +20,18 @@
     "en": "1 hr, including marinating",
     "zh": "1 小時（含醃製）"
   },
+  "minutes": 60,
+  "tags": {
+    "cuisine": [
+      "taiwanese"
+    ],
+    "main": [
+      "pork"
+    ],
+    "type": [
+      "fried"
+    ]
+  },
   "ingredients": {
     "en": [
       {
