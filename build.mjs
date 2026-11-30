@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { scaleAmount } from './scale.mjs';
 
 const root = path.dirname(fileURLToPath(import.meta.url));
 const src = path.join(root, 'recipes');
@@ -25,6 +26,11 @@ const UI = {
   // Search wording is Provisions' own (frontend/src/locales).
   search: { en: 'search for recipes...', zh: '搜尋食譜...' },
   noRecipes: { en: 'No recipes found', zh: '找不到食譜' },
+  // The portion stepper's words are Provisions' own ("3 Servings", "3 份").
+  serving: { en: 'Serving', zh: '份' },
+  servings: { en: 'Servings', zh: '份' },
+  fewer: { en: 'Fewer servings', zh: '減少份量' },
+  more: { en: 'More servings', zh: '增加份量' },
 };
 
 const esc = (s) =>
@@ -66,6 +72,17 @@ function run() {
 q.addEventListener('input', run);
 if (q.value) run();`;
 
+// Portions a reader can pick on a recipe page.
+const MAX = 8;
+
+// The stepper swaps each amount for its version at the chosen portions, worked out at build time.
+const PORTIONS = `(function(){var box=document.querySelector('.portions');if(!box)return;
+var n=+box.dataset.base,num=box.querySelector('.n'),minus=box.querySelector('.minus'),plus=box.querySelector('.plus');
+var amts=[].slice.call(document.querySelectorAll('.amt')).map(function(e){return [e,JSON.parse(e.dataset.s)]});
+function set(v){n=Math.max(1,Math.min(${MAX},v));num.textContent=n;box.classList.toggle('one',n===1);
+minus.disabled=n===1;plus.disabled=n===${MAX};amts.forEach(function(a){a[0].textContent=a[1][n-1]})}
+minus.addEventListener('click',function(){set(n-1)});plus.addEventListener('click',function(){set(n+1)});set(n)})()`;
+
 function fail(file, message) {
   throw new Error(`${file}: ${message}`);
 }
@@ -86,6 +103,7 @@ function check(r, file) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(r.added ?? '')) fail(file, `added must be a date like 2026-11-30`);
   text(r.title, 'title');
   text(r.serves, 'serves');
+  if (!Number.isInteger(r.portions) || r.portions < 1 || r.portions > MAX) fail(file, `portions must be a whole number from 1 to ${MAX}: the portions the amounts are written for`);
   text(r.time, 'time');
   list(r.ingredients, 'ingredients');
   for (const { key } of LANGS) {
@@ -222,6 +240,17 @@ function indexPage(recipes) {
   });
 }
 
+// "− 3 Servings +", as on Provisions' recipe page. One stepper for both languages.
+function portions(r) {
+  const word = both((l, attrs) => `<span ${attrs}><span class="many">${esc(UI.servings[l])}</span><span class="single">${esc(UI.serving[l])}</span></span>`);
+  const label = (k) => both((l, attrs) => `<span ${attrs.replace('class="', 'class="sr ')}>${esc(UI[k][l])}</span>`);
+  return `<div class="portions" data-base="${r.portions}">
+<button type="button" class="minus"><span aria-hidden="true">−</span>${label('fewer')}</button>
+<span class="count" aria-live="polite"><span class="n">${r.portions}</span> ${word}</span>
+<button type="button" class="plus"><span aria-hidden="true">+</span>${label('more')}</button>
+</div>`;
+}
+
 function recipePage(r) {
   const size = r.video && path.extname(r.video) === '.mp4' ? videoSize(path.join(out, r.video)) : null;
 
@@ -245,11 +274,13 @@ function recipePage(r) {
 
   const ingredients = bothIn('ingredients', (l, attrs) => {
     const groups = r.ingredients[l].map((g) => {
-      const items = g.items.map((i) =>
-        /^[\d½¼¾⅓⅔]/.test(i.amount)
-          ? `<li><b>${esc(i.amount)}</b> ${esc(i.item)}</li>`
-          : `<li>${esc(i.item)}${l === 'zh' ? '，' : ', '}${esc(i.amount)}</li>`,
-      );
+      const items = g.items.map((i) => {
+        const all = Array.from({ length: MAX }, (_, k) => scaleAmount(i.amount, (k + 1) / r.portions, l));
+        const scaled = all.some((a) => a !== i.amount) ? ` class="amt" data-s="${esc(JSON.stringify(all))}"` : '';
+        return /^[\d½¼¾⅓⅔]/.test(i.amount)
+          ? `<li><b${scaled}>${esc(i.amount)}</b> ${esc(i.item)}</li>`
+          : `<li>${esc(i.item)}${l === 'zh' ? '，' : ', '}<span${scaled}>${esc(i.amount)}</span></li>`;
+      });
       return `${g.name ? `<h3>${esc(g.name)}</h3>\n` : ''}<ul>\n${items.join('\n')}\n</ul>`;
     });
     return `<section ${attrs}>
@@ -276,7 +307,9 @@ ${steps.join('\n')}
 
   return page({
     title: r.title,
-    body: ['<main class="recipe">', media, head, ingredients, method, '</main>'].filter(Boolean).join('\n'),
+    body: ['<main class="recipe">', media, head, portions(r), ingredients, method, '</main>', `<script>${PORTIONS}</script>`]
+      .filter(Boolean)
+      .join('\n'),
   });
 }
 

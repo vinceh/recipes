@@ -29,60 +29,65 @@ document.addEventListener('click',function(e){if(e.target.closest('.switch')){sh
 <h1>紅燒茄子</h1>
 <p class="meta"><span>25 分鐘</span><span>2–3 人份</span><a href="https://www.youtube.com/watch?v=J9hpuQN91rE">Chef Wang 美食作家王剛</a></p>
 </header>
+<div class="portions" data-base="2">
+<button type="button" class="minus"><span aria-hidden="true">−</span><span class="sr en" lang="en">Fewer servings</span> <span class="sr zh" lang="zh-Hant">減少份量</span></button>
+<span class="count" aria-live="polite"><span class="n">2</span> <span class="en" lang="en"><span class="many">Servings</span><span class="single">Serving</span></span> <span class="zh" lang="zh-Hant"><span class="many">份</span><span class="single">份</span></span></span>
+<button type="button" class="plus"><span aria-hidden="true">+</span><span class="sr en" lang="en">More servings</span> <span class="sr zh" lang="zh-Hant">增加份量</span></button>
+</div>
 <section class="ingredients en" lang="en">
 <h2 class="sr">Ingredients</h2>
 <ul>
-<li><b>2</b> Long eggplants, slightly mature</li>
-<li><b>100 g</b> Pork belly, half fat, half lean</li>
-<li>Garlic, smashed, a few cloves</li>
-<li><b>2</b> Scallions (thick), cut into lengths</li>
-<li><b>½</b> Red bell pepper</li>
-<li>White vinegar, a few drops</li>
-<li>Cornstarch, a little, to coat</li>
-<li>Oil for frying, enough to cover the eggplant</li>
+<li><b class="amt" data-s="[&quot;1&quot;,&quot;2&quot;,&quot;3&quot;,&quot;4&quot;,&quot;5&quot;,&quot;6&quot;,&quot;7&quot;,&quot;8&quot;]">2</b> Long eggplants, slightly mature</li>
+<li><b class="amt" data-s="[&quot;50 g&quot;,&quot;100 g&quot;,&quot;150 g&quot;,&quot;200 g&quot;,&quot;250 g&quot;,&quot;300 g&quot;,&quot;350 g&quot;,&quot;400 g&quot;]">100 g</b> Pork belly, half fat, half lean</li>
+<li>Garlic, smashed, <span>a few cloves</span></li>
+<li><b class="amt" data-s="[&quot;1&quot;,&quot;2&quot;,&quot;3&quot;,&quot;4&quot;,&quot;5&quot;,&quot;6&quot;,&quot;7&quot;,&quot;8&quot;]">2</b> Scallions (thick), cut into lengths</li>
+<li><b class="amt" data-s="[&quot;¼&quot;,&quot;½&quot;,&quot;¾&quot;,&quot;1&quot;,&quot;1½&quot;,&quot;1½&quot;,&quot;2&quot;,&quot;2&quot;]">½</b> Red bell pepper</li>
+<li>White vinegar, <span>a few drops</span></li>
+<li>Cornstarch, <span>a little, to coat</span></li>
+<li>Oil for frying, <span>enough to cover the eggplant</span></li>
 </ul>
 <h3>Seasoning</h3>
 <ul>
-<li>Salt, a little</li>
-<li>Sugar, a little</li>
-<li>MSG, a little</li>
-<li>Dark soy sauce, a little, for colour</li>
-<li>Oyster sauce, a little</li>
-<li>Light soy sauce, a little</li>
-<li>Water, see step 7</li>
-<li>Cornstarch slurry, to thicken</li>
+<li>Salt, <span>a little</span></li>
+<li>Sugar, <span>a little</span></li>
+<li>MSG, <span>a little</span></li>
+<li>Dark soy sauce, <span>a little, for colour</span></li>
+<li>Oyster sauce, <span>a little</span></li>
+<li>Light soy sauce, <span>a little</span></li>
+<li>Water, <span>see method</span></li>
+<li>Cornstarch slurry, <span>to thicken</span></li>
 </ul>
 <ul>
-<li>Scallion oil, a little, to finish</li>
-<li>Chopped spring onion, to finish</li>
+<li>Scallion oil, <span>a little, to finish</span></li>
+<li>Chopped spring onion, <span>to finish</span></li>
 </ul>
 </section>
 <section class="ingredients zh" lang="zh-Hant">
 <h2 class="sr">材料</h2>
 <ul>
-<li><b>2 條</b> 長茄子（稍老一點）</li>
-<li><b>100 克</b> 下五花肉（肥瘦各半）</li>
-<li>蒜頭，拍碎，幾瓣</li>
-<li><b>2 根</b> 大蔥，切段</li>
-<li>紅甜椒，半個</li>
-<li>白醋，幾滴</li>
-<li>玉米澱粉，少許，薄薄一層</li>
-<li>炸油，能蓋過茄子</li>
+<li><b class="amt" data-s="[&quot;1 條&quot;,&quot;2 條&quot;,&quot;3 條&quot;,&quot;4 條&quot;,&quot;5 條&quot;,&quot;6 條&quot;,&quot;7 條&quot;,&quot;8 條&quot;]">2 條</b> 長茄子（稍老一點）</li>
+<li><b class="amt" data-s="[&quot;50 克&quot;,&quot;100 克&quot;,&quot;150 克&quot;,&quot;200 克&quot;,&quot;250 克&quot;,&quot;300 克&quot;,&quot;350 克&quot;,&quot;400 克&quot;]">100 克</b> 下五花肉（肥瘦各半）</li>
+<li>蒜頭，拍碎，<span>幾瓣</span></li>
+<li><b class="amt" data-s="[&quot;1 根&quot;,&quot;2 根&quot;,&quot;3 根&quot;,&quot;4 根&quot;,&quot;5 根&quot;,&quot;6 根&quot;,&quot;7 根&quot;,&quot;8 根&quot;]">2 根</b> 大蔥，切段</li>
+<li><b class="amt" data-s="[&quot;¼ 個&quot;,&quot;½ 個&quot;,&quot;¾ 個&quot;,&quot;1 個&quot;,&quot;1½ 個&quot;,&quot;1½ 個&quot;,&quot;2 個&quot;,&quot;2 個&quot;]">½ 個</b> 紅甜椒</li>
+<li>白醋，<span>幾滴</span></li>
+<li>玉米澱粉，<span>少許，薄薄一層</span></li>
+<li>炸油，<span>能蓋過茄子</span></li>
 </ul>
 <h3>調味</h3>
 <ul>
-<li>鹽，少許</li>
-<li>糖，少許</li>
-<li>味精，少許</li>
-<li>老抽，少許，調色</li>
-<li>蠔油，少許</li>
-<li>生抽，少許</li>
-<li>水，見第 7 步</li>
-<li>水澱粉，勾芡</li>
+<li>鹽，<span>少許</span></li>
+<li>糖，<span>少許</span></li>
+<li>味精，<span>少許</span></li>
+<li>老抽，<span>少許，調色</span></li>
+<li>蠔油，<span>少許</span></li>
+<li>生抽，<span>少許</span></li>
+<li>水，<span>見做法</span></li>
+<li>水澱粉，<span>勾芡</span></li>
 </ul>
 <ul>
-<li>蔥油（明油），少許</li>
-<li>蔥花，少許</li>
+<li>蔥油（明油），<span>少許</span></li>
+<li>蔥花，<span>少許</span></li>
 </ul>
 </section>
 <section class="method en" lang="en">
@@ -130,5 +135,11 @@ document.addEventListener('click',function(e){if(e.target.closest('.switch')){sh
 <p>影片沒有註明調味料的份量。</p>
 </section>
 </main>
+<script>(function(){var box=document.querySelector('.portions');if(!box)return;
+var n=+box.dataset.base,num=box.querySelector('.n'),minus=box.querySelector('.minus'),plus=box.querySelector('.plus');
+var amts=[].slice.call(document.querySelectorAll('.amt')).map(function(e){return [e,JSON.parse(e.dataset.s)]});
+function set(v){n=Math.max(1,Math.min(8,v));num.textContent=n;box.classList.toggle('one',n===1);
+minus.disabled=n===1;plus.disabled=n===8;amts.forEach(function(a){a[0].textContent=a[1][n-1]})}
+minus.addEventListener('click',function(){set(n-1)});plus.addEventListener('click',function(){set(n+1)});set(n)})()</script>
 </body>
 </html>

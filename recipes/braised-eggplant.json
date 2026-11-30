@@ -15,6 +15,7 @@
     "en": "2–3",
     "zh": "2–3 人份"
   },
+  "portions": 2,
   "time": {
     "en": "25 min",
     "zh": "25 分鐘"
@@ -87,7 +88,7 @@
           },
           {
             "item": "Water",
-            "amount": "see step 7"
+            "amount": "see method"
           },
           {
             "item": "Cornstarch slurry",
@@ -131,7 +132,7 @@
           },
           {
             "item": "紅甜椒",
-            "amount": "半個"
+            "amount": "½ 個"
           },
           {
             "item": "白醋",
@@ -176,7 +177,7 @@
           },
           {
             "item": "水",
-            "amount": "見第 7 步"
+            "amount": "見做法"
           },
           {
             "item": "水澱粉",

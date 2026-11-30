@@ -196,3 +196,36 @@ html:not([data-lang]) .switch { display: none !important; }
 .search input:focus { outline: none; }
 .index li[hidden] { display: none; }
 .none { margin: 0; padding: 40px 25px; color: var(--muted); }
+
+/* Portion stepper, as on Provisions' recipe page: a ruled box, red − and + buttons */
+.portions {
+  display: flex;
+  align-items: center;
+  height: 50px;
+  margin: 0 40px 40px;
+  border: 1px solid var(--text);
+  border-radius: 4px;
+}
+.portions button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  margin: 5px;
+  border: 0;
+  border-radius: 4px;
+  background: #c25450;
+  color: #fff;
+  font: 700 28px/1 var(--sans);
+  cursor: pointer;
+}
+.portions button:hover { background: #a8443f; }
+.portions button:disabled { opacity: 0.35; cursor: default; background: #c25450; }
+.portions .count { flex: 1; text-align: center; font: 18px var(--sans); }
+.portions .single,
+.portions.one .many { display: none; }
+.portions.one .single { display: inline; }
+@media (max-width: 640px) {
+  .portions { margin-left: 24px; margin-right: 24px; }
+}

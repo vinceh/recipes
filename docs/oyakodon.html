@@ -28,48 +28,53 @@ document.addEventListener('click',function(e){if(e.target.closest('.switch')){sh
 <h1>親子丼</h1>
 <p class="meta"><span>20 分鐘</span><span>1 人份</span></p>
 </header>
+<div class="portions" data-base="1">
+<button type="button" class="minus"><span aria-hidden="true">−</span><span class="sr en" lang="en">Fewer servings</span> <span class="sr zh" lang="zh-Hant">減少份量</span></button>
+<span class="count" aria-live="polite"><span class="n">1</span> <span class="en" lang="en"><span class="many">Servings</span><span class="single">Serving</span></span> <span class="zh" lang="zh-Hant"><span class="many">份</span><span class="single">份</span></span></span>
+<button type="button" class="plus"><span aria-hidden="true">+</span><span class="sr en" lang="en">More servings</span> <span class="sr zh" lang="zh-Hant">增加份量</span></button>
+</div>
 <section class="ingredients en" lang="en">
 <h2 class="sr">Ingredients</h2>
 <ul>
-<li><b>140 g</b> Boneless, skinless chicken thigh</li>
-<li><b>7.5 ml (½ tbsp)</b> Sake, for marinating</li>
-<li><b>¼</b> Onion, sliced lengthwise about 6 mm wide</li>
-<li><b>2</b> Large eggs, at room temperature</li>
-<li><b>2 sprigs</b> Mitsuba or green onion, chopped</li>
+<li><b class="amt" data-s="[&quot;140 g&quot;,&quot;280 g&quot;,&quot;420 g&quot;,&quot;560 g&quot;,&quot;700 g&quot;,&quot;840 g&quot;,&quot;980 g&quot;,&quot;1100 g&quot;]">140 g</b> Boneless, skinless chicken thigh</li>
+<li><b class="amt" data-s="[&quot;7.5 ml (½ tbsp)&quot;,&quot;15 ml (1 tbsp)&quot;,&quot;25 ml (1½ tbsp)&quot;,&quot;30 ml (2 tbsp)&quot;,&quot;40 ml (2½ tbsp)&quot;,&quot;45 ml (3 tbsp)&quot;,&quot;55 ml (3½ tbsp)&quot;,&quot;60 ml (4 tbsp)&quot;]">7.5 ml (½ tbsp)</b> Sake, for marinating</li>
+<li><b class="amt" data-s="[&quot;¼&quot;,&quot;½&quot;,&quot;¾&quot;,&quot;1&quot;,&quot;1½&quot;,&quot;1½&quot;,&quot;2&quot;,&quot;2&quot;]">¼</b> Onion, sliced lengthwise about 6 mm wide</li>
+<li><b class="amt" data-s="[&quot;2&quot;,&quot;4&quot;,&quot;6&quot;,&quot;8&quot;,&quot;10&quot;,&quot;12&quot;,&quot;14&quot;,&quot;16&quot;]">2</b> Large eggs, at room temperature</li>
+<li><b class="amt" data-s="[&quot;2 sprigs&quot;,&quot;4 sprigs&quot;,&quot;6 sprigs&quot;,&quot;8 sprigs&quot;,&quot;10 sprigs&quot;,&quot;12 sprigs&quot;,&quot;14 sprigs&quot;,&quot;16 sprigs&quot;]">2 sprigs</b> Mitsuba or green onion, chopped</li>
 </ul>
 <h3>Seasoning</h3>
 <ul>
-<li><b>60 ml</b> Dashi</li>
-<li><b>15 ml</b> Soy sauce</li>
-<li><b>15 ml</b> Mirin</li>
-<li><b>5 ml (1 tsp)</b> Sugar</li>
+<li><b class="amt" data-s="[&quot;60 ml&quot;,&quot;120 ml&quot;,&quot;180 ml&quot;,&quot;240 ml&quot;,&quot;300 ml&quot;,&quot;360 ml&quot;,&quot;420 ml&quot;,&quot;480 ml&quot;]">60 ml</b> Dashi</li>
+<li><b class="amt" data-s="[&quot;15 ml&quot;,&quot;30 ml&quot;,&quot;45 ml&quot;,&quot;60 ml&quot;,&quot;75 ml&quot;,&quot;90 ml&quot;,&quot;110 ml&quot;,&quot;120 ml&quot;]">15 ml</b> Soy sauce</li>
+<li><b class="amt" data-s="[&quot;15 ml&quot;,&quot;30 ml&quot;,&quot;45 ml&quot;,&quot;60 ml&quot;,&quot;75 ml&quot;,&quot;90 ml&quot;,&quot;110 ml&quot;,&quot;120 ml&quot;]">15 ml</b> Mirin</li>
+<li><b class="amt" data-s="[&quot;5 ml (1 tsp)&quot;,&quot;10 ml (2 tsp)&quot;,&quot;15 ml (3 tsp)&quot;,&quot;20 ml (4 tsp)&quot;,&quot;25 ml (5 tsp)&quot;,&quot;30 ml (2 tbsp)&quot;,&quot;35 ml (2½ tbsp)&quot;,&quot;40 ml (2½ tbsp)&quot;]">5 ml (1 tsp)</b> Sugar</li>
 </ul>
 <h3>To serve</h3>
 <ul>
-<li><b>250 g (about 400 ml)</b> Cooked Japanese short-grain rice</li>
-<li>Shichimi togarashi, optional</li>
+<li><b class="amt" data-s="[&quot;250 g (about 400 ml)&quot;,&quot;500 g (about 800 ml)&quot;,&quot;750 g (about 1200 ml)&quot;,&quot;1000 g (about 1600 ml)&quot;,&quot;1250 g (about 2000 ml)&quot;,&quot;1500 g (about 2400 ml)&quot;,&quot;1750 g (about 2800 ml)&quot;,&quot;2000 g (about 3200 ml)&quot;]">250 g (about 400 ml)</b> Cooked Japanese short-grain rice</li>
+<li>Shichimi togarashi, <span>optional</span></li>
 </ul>
 </section>
 <section class="ingredients zh" lang="zh-Hant">
 <h2 class="sr">材料</h2>
 <ul>
-<li><b>140 克</b> 去骨去皮雞腿肉</li>
-<li><b>7.5 毫升（½ 湯匙）</b> 清酒（醃雞用）</li>
-<li><b>¼ 個</b> 洋蔥，順紋切約 6 毫米寬</li>
-<li><b>2 顆</b> 大雞蛋，室溫</li>
-<li><b>2 枝</b> 鴨兒芹或青蔥，切碎</li>
+<li><b class="amt" data-s="[&quot;140 克&quot;,&quot;280 克&quot;,&quot;420 克&quot;,&quot;560 克&quot;,&quot;700 克&quot;,&quot;840 克&quot;,&quot;980 克&quot;,&quot;1100 克&quot;]">140 克</b> 去骨去皮雞腿肉</li>
+<li><b class="amt" data-s="[&quot;7.5 毫升（½ 湯匙）&quot;,&quot;15 毫升（1 湯匙）&quot;,&quot;25 毫升（1½ 湯匙）&quot;,&quot;30 毫升（2 湯匙）&quot;,&quot;40 毫升（2½ 湯匙）&quot;,&quot;45 毫升（3 湯匙）&quot;,&quot;55 毫升（3½ 湯匙）&quot;,&quot;60 毫升（4 湯匙）&quot;]">7.5 毫升（½ 湯匙）</b> 清酒（醃雞用）</li>
+<li><b class="amt" data-s="[&quot;¼ 個&quot;,&quot;½ 個&quot;,&quot;¾ 個&quot;,&quot;1 個&quot;,&quot;1½ 個&quot;,&quot;1½ 個&quot;,&quot;2 個&quot;,&quot;2 個&quot;]">¼ 個</b> 洋蔥，順紋切約 6 毫米寬</li>
+<li><b class="amt" data-s="[&quot;2 顆&quot;,&quot;4 顆&quot;,&quot;6 顆&quot;,&quot;8 顆&quot;,&quot;10 顆&quot;,&quot;12 顆&quot;,&quot;14 顆&quot;,&quot;16 顆&quot;]">2 顆</b> 大雞蛋，室溫</li>
+<li><b class="amt" data-s="[&quot;2 枝&quot;,&quot;4 枝&quot;,&quot;6 枝&quot;,&quot;8 枝&quot;,&quot;10 枝&quot;,&quot;12 枝&quot;,&quot;14 枝&quot;,&quot;16 枝&quot;]">2 枝</b> 鴨兒芹或青蔥，切碎</li>
 </ul>
 <h3>調味</h3>
 <ul>
-<li><b>60 毫升</b> 日式高湯</li>
-<li><b>15 毫升</b> 醬油</li>
-<li><b>15 毫升</b> 味醂</li>
-<li><b>5 毫升（1 茶匙）</b> 糖</li>
+<li><b class="amt" data-s="[&quot;60 毫升&quot;,&quot;120 毫升&quot;,&quot;180 毫升&quot;,&quot;240 毫升&quot;,&quot;300 毫升&quot;,&quot;360 毫升&quot;,&quot;420 毫升&quot;,&quot;480 毫升&quot;]">60 毫升</b> 日式高湯</li>
+<li><b class="amt" data-s="[&quot;15 毫升&quot;,&quot;30 毫升&quot;,&quot;45 毫升&quot;,&quot;60 毫升&quot;,&quot;75 毫升&quot;,&quot;90 毫升&quot;,&quot;110 毫升&quot;,&quot;120 毫升&quot;]">15 毫升</b> 醬油</li>
+<li><b class="amt" data-s="[&quot;15 毫升&quot;,&quot;30 毫升&quot;,&quot;45 毫升&quot;,&quot;60 毫升&quot;,&quot;75 毫升&quot;,&quot;90 毫升&quot;,&quot;110 毫升&quot;,&quot;120 毫升&quot;]">15 毫升</b> 味醂</li>
+<li><b class="amt" data-s="[&quot;5 毫升（1 茶匙）&quot;,&quot;10 毫升（2 茶匙）&quot;,&quot;15 毫升（3 茶匙）&quot;,&quot;20 毫升（4 茶匙）&quot;,&quot;25 毫升（5 茶匙）&quot;,&quot;30 毫升（2 湯匙）&quot;,&quot;35 毫升（2½ 湯匙）&quot;,&quot;40 毫升（2½ 湯匙）&quot;]">5 毫升（1 茶匙）</b> 糖</li>
 </ul>
 <h3>上桌</h3>
 <ul>
-<li><b>250 克（約 400 毫升）</b> 煮好的日本短米飯</li>
-<li>七味粉，隨意</li>
+<li><b class="amt" data-s="[&quot;250 克（約 400 毫升）&quot;,&quot;500 克（約 800 毫升）&quot;,&quot;750 克（約 1200 毫升）&quot;,&quot;1000 克（約 1600 毫升）&quot;,&quot;1250 克（約 2000 毫升）&quot;,&quot;1500 克（約 2400 毫升）&quot;,&quot;1750 克（約 2800 毫升）&quot;,&quot;2000 克（約 3200 毫升）&quot;]">250 克（約 400 毫升）</b> 煮好的日本短米飯</li>
+<li>七味粉，<span>隨意</span></li>
 </ul>
 </section>
 <section class="method en" lang="en">
@@ -101,5 +106,11 @@ document.addEventListener('click',function(e){if(e.target.closest('.switch')){sh
 </ol>
 </section>
 </main>
+<script>(function(){var box=document.querySelector('.portions');if(!box)return;
+var n=+box.dataset.base,num=box.querySelector('.n'),minus=box.querySelector('.minus'),plus=box.querySelector('.plus');
+var amts=[].slice.call(document.querySelectorAll('.amt')).map(function(e){return [e,JSON.parse(e.dataset.s)]});
+function set(v){n=Math.max(1,Math.min(8,v));num.textContent=n;box.classList.toggle('one',n===1);
+minus.disabled=n===1;plus.disabled=n===8;amts.forEach(function(a){a[0].textContent=a[1][n-1]})}
+minus.addEventListener('click',function(){set(n-1)});plus.addEventListener('click',function(){set(n+1)});set(n)})()</script>
 </body>
 </html>

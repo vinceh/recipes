@@ -15,6 +15,7 @@
     "en": "6",
     "zh": "6 人份"
   },
+  "portions": 6,
   "time": {
     "en": "About 4 hr, with a pressure cooker for the stock",
     "zh": "約 4 小時（高湯用壓力鍋）"
@@ -30,7 +31,7 @@
           },
           {
             "item": "Water",
-            "amount": "a little over 3.5 L"
+            "amount": "3500 ml, plus a little"
           },
           {
             "item": "Ginger, sliced",
@@ -103,7 +104,7 @@
           },
           {
             "item": "Beef bone stock",
-            "amount": "3.5 L"
+            "amount": "3500 ml"
           },
           {
             "item": "Salt",
@@ -149,7 +150,7 @@
         "items": [
           {
             "item": "Noodles",
-            "amount": "for 6"
+            "amount": "6 portions"
           },
           {
             "item": "Pickled mustard greens",
@@ -316,7 +317,7 @@
   "steps": {
     "en": [
       "Stock: roast the bones, onion and ginger at 200°C (400°F) for 30 minutes.",
-      "Put them in a pot with the water, bay leaves and peppercorns. Cook for 1½ hours in a pressure cooker, or 5 hours in a regular pot. If too much boils off, top up with water to about 3.5 L.",
+      "Put them in a pot with the water, bay leaves and peppercorns. Cook for 1½ hours in a pressure cooker, or 5 hours in a regular pot. If too much boils off, top up with water to the amount in the ingredients.",
       "Cut the beef into large pieces; they shrink as they cook. Put them in cold water, bring to the boil to draw out the blood, then rinse.",
       "Dry-toast the spices in a pan until fragrant, then tie them in a cloth or tea bag.",
       "Heat a little oil in a large pot and fry the ginger, onion and garlic until fragrant.",
@@ -328,7 +329,7 @@
     ],
     "zh": [
       "高湯：牛骨、洋蔥和薑片放入烤箱，以 200°C（400°F）烤 30 分鐘。",
-      "放入鍋中，加水、月桂葉和黑胡椒粒。壓力鍋煮 1.5 小時，或一般鍋子煮 5 小時。水分蒸發太多的話，補水至約 3500 毫升。",
+      "放入鍋中，加水、月桂葉和黑胡椒粒。壓力鍋煮 1.5 小時，或一般鍋子煮 5 小時。水分蒸發太多的話，補水至材料表的份量。",
       "牛肉切大塊（煮後會縮），冷水下鍋煮滾去血水，再沖洗乾淨。",
       "香料乾鍋炒香，裝入棉布袋或茶包袋。",
       "大鍋下少許油，爆香薑、洋蔥和蒜頭。",
