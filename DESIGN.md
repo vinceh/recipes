@@ -132,7 +132,7 @@ Every recipe carries `minutes` and `tags` (cuisine, main ingredient, type). The 
 - Values in one group widen the list (any of them); values in different groups narrow it (all groups). Filters apply on top of search, in search's order.
 - A toggle is a ruled box in Gill Sans; pressed, it is filled with the text colour. Groups are told apart by a rule, not a heading: the values already say what they are. Words are Provisions' own: "Filter" / "篩選", "Clear" / "清除".
 - Index cards carry a second meta line, cuisine · type, as Provisions' cards carry cuisine · diet.
-- Two ways to offer them, picked by `FILTER_UI` in `build.mjs` while Vin chooses: `sheet`, a ruled Filter button beside the food wheel's that shows the count, "Filter (2)", and opens an overlay like the wheel's with Clear and the toggles; or `chips`, one row of all toggles under search that scrolls sideways.
+- Vin, 2026-12-01, chose the Filter button over a chip row: "a but probably show many results there are with the filter". A ruled Filter button beside the food wheel's shows the count of filters on, "Filter (2)", and opens an overlay like the wheel's with Clear and the toggles. At the bottom, a red button says how many recipes the search and filters leave, "Show 7 recipes" / "顯示 7 道食譜" ("No recipes found" / "找不到食譜" when none), and closes the overlay.
 
 ## Checked against the list
 

@@ -12,7 +12,7 @@ document.addEventListener('click',function(e){if(e.target.closest('.switch')){sh
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Libre+Baskerville:wght@400;700&family=Noto+Serif+TC:wght@400;600&family=Noto+Sans+TC:wght@300;400&display=swap">
-<link rel="stylesheet" href="style.css?v=d26d22a9">
+<link rel="stylesheet" href="style.css?v=37510745">
 </head>
 <body>
 <header class="top">
@@ -48,6 +48,12 @@ const none = document.querySelector('.none');
 const toggles = [...document.querySelectorAll('.toggle')];
 const count = document.querySelector('.filter-open .count');
 const clear = document.querySelector('.clear');
+const showButton = document.querySelector('.filters .show');
+// The sheet's button says how many recipes the search and filters leave.
+const showText = {
+  en: (n) => (n ? 'Show ' + n + (n === 1 ? ' recipe' : ' recipes') : 'No recipes found'),
+  zh: (n) => (n ? '顯示 ' + n + ' 道食譜' : '找不到食譜'),
+};
 const items = [...list.children];
 const bySlug = new Map(items.map((li) => [li.dataset.slug, li]));
 const fuse = new Fuse(JSON.parse(document.getElementById('recipe-data').textContent), {
@@ -71,8 +77,10 @@ function run() {
   for (const li of items) li.hidden = !shown.includes(li);
   list.append(...shown);
   none.hidden = shown.length > 0;
-  if (count) count.textContent = on.length ? ' (' + on.length + ')' : '';
-  if (clear) clear.disabled = !on.length;
+  count.textContent = on.length ? ' (' + on.length + ')' : '';
+  clear.disabled = !on.length;
+  showButton.disabled = !shown.length;
+  for (const l of ['en', 'zh']) showButton.querySelector('.' + l).textContent = showText[l](shown.length);
 }
 q.addEventListener('input', run);
 for (const b of toggles) {
@@ -81,20 +89,22 @@ for (const b of toggles) {
     run();
   });
 }
-clear?.addEventListener('click', () => {
+clear.addEventListener('click', () => {
   for (const b of toggles) b.setAttribute('aria-pressed', 'false');
   run();
 });
-if (q.value) run();</script>
+run();</script>
 <dialog class="filters" aria-labelledby="filters-name">
 <h2 class="sr" id="filters-name"><span class="en" lang="en">Filter</span> <span class="zh" lang="zh-Hant">篩選</span></h2>
 <div class="filters-bar"><button class="clear" type="button" disabled><span class="en" lang="en">Clear</span> <span class="zh" lang="zh-Hant">清除</span></button><button class="filters-close" type="button" autofocus><span class="sr en" lang="en">Close</span>
 <span class="sr zh" lang="zh-Hant">關閉</span></button></div>
 <div class="fgroup" role="group" aria-labelledby="fg-cuisine"><span class="sr" id="fg-cuisine"><span class="en" lang="en">Cuisine</span> <span class="zh" lang="zh-Hant">菜系</span></span><button class="toggle" type="button" aria-pressed="false" data-group="cuisine" data-value="taiwanese"><span class="en" lang="en">Taiwanese</span> <span class="zh" lang="zh-Hant">台式</span></button><button class="toggle" type="button" aria-pressed="false" data-group="cuisine" data-value="chinese"><span class="en" lang="en">Chinese</span> <span class="zh" lang="zh-Hant">中式</span></button><button class="toggle" type="button" aria-pressed="false" data-group="cuisine" data-value="japanese"><span class="en" lang="en">Japanese</span> <span class="zh" lang="zh-Hant">日式</span></button><button class="toggle" type="button" aria-pressed="false" data-group="cuisine" data-value="korean"><span class="en" lang="en">Korean</span> <span class="zh" lang="zh-Hant">韓式</span></button><button class="toggle" type="button" aria-pressed="false" data-group="cuisine" data-value="indian"><span class="en" lang="en">Indian</span> <span class="zh" lang="zh-Hant">印度</span></button><button class="toggle" type="button" aria-pressed="false" data-group="cuisine" data-value="western"><span class="en" lang="en">Western</span> <span class="zh" lang="zh-Hant">西式</span></button></div><div class="fgroup" role="group" aria-labelledby="fg-main"><span class="sr" id="fg-main"><span class="en" lang="en">Main ingredient</span> <span class="zh" lang="zh-Hant">主食材</span></span><button class="toggle" type="button" aria-pressed="false" data-group="main" data-value="pork"><span class="en" lang="en">Pork</span> <span class="zh" lang="zh-Hant">豬肉</span></button><button class="toggle" type="button" aria-pressed="false" data-group="main" data-value="chicken"><span class="en" lang="en">Chicken</span> <span class="zh" lang="zh-Hant">雞肉</span></button><button class="toggle" type="button" aria-pressed="false" data-group="main" data-value="beef"><span class="en" lang="en">Beef</span> <span class="zh" lang="zh-Hant">牛肉</span></button><button class="toggle" type="button" aria-pressed="false" data-group="main" data-value="fish"><span class="en" lang="en">Fish</span> <span class="zh" lang="zh-Hant">魚</span></button><button class="toggle" type="button" aria-pressed="false" data-group="main" data-value="seafood"><span class="en" lang="en">Seafood</span> <span class="zh" lang="zh-Hant">海鮮</span></button><button class="toggle" type="button" aria-pressed="false" data-group="main" data-value="tofu-egg"><span class="en" lang="en">Tofu &amp; egg</span> <span class="zh" lang="zh-Hant">豆腐・蛋</span></button><button class="toggle" type="button" aria-pressed="false" data-group="main" data-value="vegetables"><span class="en" lang="en">Vegetables</span> <span class="zh" lang="zh-Hant">蔬菜</span></button></div><div class="fgroup" role="group" aria-labelledby="fg-type"><span class="sr" id="fg-type"><span class="en" lang="en">Type</span> <span class="zh" lang="zh-Hant">類型</span></span><button class="toggle" type="button" aria-pressed="false" data-group="type" data-value="rice-bowl"><span class="en" lang="en">Rice bowl</span> <span class="zh" lang="zh-Hant">蓋飯</span></button><button class="toggle" type="button" aria-pressed="false" data-group="type" data-value="noodles-soup"><span class="en" lang="en">Noodles &amp; soup</span> <span class="zh" lang="zh-Hant">麵・湯</span></button><button class="toggle" type="button" aria-pressed="false" data-group="type" data-value="stir-fry"><span class="en" lang="en">Stir-fry</span> <span class="zh" lang="zh-Hant">熱炒</span></button><button class="toggle" type="button" aria-pressed="false" data-group="type" data-value="braise"><span class="en" lang="en">Braise</span> <span class="zh" lang="zh-Hant">燉滷</span></button><button class="toggle" type="button" aria-pressed="false" data-group="type" data-value="fried"><span class="en" lang="en">Fried</span> <span class="zh" lang="zh-Hant">炸物</span></button><button class="toggle" type="button" aria-pressed="false" data-group="type" data-value="curry"><span class="en" lang="en">Curry</span> <span class="zh" lang="zh-Hant">咖哩</span></button><button class="toggle" type="button" aria-pressed="false" data-group="type" data-value="baked"><span class="en" lang="en">Baked</span> <span class="zh" lang="zh-Hant">焗烤</span></button></div><div class="fgroup" role="group" aria-labelledby="fg-time"><span class="sr" id="fg-time"><span class="en" lang="en">Time</span> <span class="zh" lang="zh-Hant">時間</span></span><button class="toggle" type="button" aria-pressed="false" data-group="time" data-value="under-30"><span class="en" lang="en">Under 30 min</span> <span class="zh" lang="zh-Hant">30 分鐘內</span></button><button class="toggle" type="button" aria-pressed="false" data-group="time" data-value="30-60"><span class="en" lang="en">30–60 min</span> <span class="zh" lang="zh-Hant">30–60 分鐘</span></button><button class="toggle" type="button" aria-pressed="false" data-group="time" data-value="over-60"><span class="en" lang="en">Over 1 hr</span> <span class="zh" lang="zh-Hant">1 小時以上</span></button></div>
+<div class="filters-actions"><button class="show" type="button" aria-live="polite"><span class="en" lang="en"></span> <span class="zh" lang="zh-Hant"></span></button></div>
 </dialog>
 <script>(function(){var sheet=document.querySelector('.filters'),outside=false;
 document.querySelector('.filter-open').addEventListener('click',function(){sheet.showModal()});
 sheet.querySelector('.filters-close').addEventListener('click',function(){sheet.close()});
+sheet.querySelector('.show').addEventListener('click',function(){sheet.close()});
 sheet.addEventListener('pointerdown',function(e){outside=e.target===sheet});
 sheet.addEventListener('click',function(e){if(e.target===sheet&&outside)sheet.close()})})()</script>
 <dialog class="wheel" aria-labelledby="wheel-name">

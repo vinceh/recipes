@@ -41,8 +41,7 @@ html[data-lang="en"] .zh,
 html[data-lang="zh"] .en,
 html:not([data-lang]) .switch,
 html:not([data-lang]) .wheel-open,
-html:not([data-lang]) .filter-open,
-html:not([data-lang]) .chips { display: none !important; }
+html:not([data-lang]) .filter-open { display: none !important; }
 
 .sr {
   position: absolute;
@@ -241,7 +240,8 @@ html:not([data-lang]) .chips { display: none !important; }
 /* Food wheel. Buttons are Provisions' own: its red, filled, or ruled and empty. */
 .wheel-open,
 .wheel .spin,
-.wheel .go {
+.wheel .go,
+.filters .show {
   border: 0;
   border-radius: 0;
   background: var(--button);
@@ -252,9 +252,11 @@ html:not([data-lang]) .chips { display: none !important; }
   cursor: pointer;
 }
 .wheel-open:hover,
-.wheel .go:hover { background: var(--button-hover); }
+.wheel .go:hover,
+.filters .show:hover:enabled { background: var(--button-hover); }
 .wheel-open:focus-visible,
-.wheel .go:focus-visible { outline-color: #fff; outline-offset: -5px; }
+.wheel .go:focus-visible,
+.filters .show:focus-visible { outline-color: #fff; outline-offset: -5px; }
 .wheel-open { padding: 0 22px; border-left: 1px solid var(--rule); }
 
 html:has(.wheel[open], .filters[open]) { overflow: hidden; }
@@ -389,7 +391,7 @@ html:has(.wheel[open], .filters[open]) { overflow: hidden; }
 }
 .fgroup { display: flex; gap: 8px; }
 
-/* Option A: a Filter button beside the food wheel's, opening an overlay like the wheel's. */
+/* The Filter button sits beside the food wheel's and opens an overlay like the wheel's. */
 .filter-open {
   padding: 0 18px;
   border: 0;
@@ -436,26 +438,9 @@ html:has(.wheel[open], .filters[open]) { overflow: hidden; }
   padding: 20px 28px;
   border-top: 1px solid var(--rule);
 }
-.filters .fgroup:last-child { padding-bottom: 28px; }
-
-/* Option B: every toggle in one row under search, a rule between the groups. */
-.chips {
-  display: flex;
-  align-items: center;
-  height: 54px;
-  padding: 0 25px;
-  overflow-x: auto;
-  border-bottom: 1px solid var(--rule);
-  scrollbar-width: none;
-}
-.chips .fgroup + .fgroup {
-  margin-left: 12px;
-  padding-left: 12px;
-  border-left: 1px solid var(--rule);
-}
-@media (pointer: fine) {
-  .chips { scrollbar-width: thin; scrollbar-color: var(--rule) transparent; }
-}
+.filters-actions { padding: 20px 28px 28px; border-top: 1px solid var(--rule); }
+.filters .show { width: 100%; padding: 16px 8px; }
+.filters .show:disabled { opacity: 0.5; cursor: default; }
 
 @media (max-width: 640px) {
   .filters {
@@ -465,8 +450,7 @@ html:has(.wheel[open], .filters[open]) { overflow: hidden; }
   }
   .filters-bar { padding-left: 20px; }
   .filters .fgroup { padding-left: 20px; padding-right: 20px; }
-  .filters .fgroup:last-child { padding-bottom: max(28px, env(safe-area-inset-bottom)); }
-  .chips { padding: 0 20px; }
+  .filters-actions { padding: 20px 20px max(20px, env(safe-area-inset-bottom)); }
 }
 @media (prefers-reduced-motion: no-preference) {
   .filters[open] { animation: wheel-in 0.18s ease-out; }

@@ -41,11 +41,6 @@ const UI = {
   clear: { en: 'Clear', zh: '清除' },
 };
 
-// How the index offers the filters: 'sheet', a Filter button that opens an overlay, or
-// 'chips', one always-visible row of toggles under search. Two options for Vin to choose between.
-const FILTER_UI = process.env.FILTER_UI ?? 'sheet';
-if (!['sheet', 'chips'].includes(FILTER_UI)) throw new Error(`FILTER_UI must be 'sheet' or 'chips', not '${FILTER_UI}'`);
-
 // What a recipe can be tagged with, in the order the filters show them. A recipe's tags must come
 // from these lists. Time is not stored: it comes from the recipe's minutes.
 const TAGS = {
@@ -117,6 +112,12 @@ const none = document.querySelector('.none');
 const toggles = [...document.querySelectorAll('.toggle')];
 const count = document.querySelector('.filter-open .count');
 const clear = document.querySelector('.clear');
+const showButton = document.querySelector('.filters .show');
+// The sheet's button says how many recipes the search and filters leave.
+const showText = {
+  en: (n) => (n ? 'Show ' + n + (n === 1 ? ' recipe' : ' recipes') : 'No recipes found'),
+  zh: (n) => (n ? '顯示 ' + n + ' 道食譜' : '找不到食譜'),
+};
 const items = [...list.children];
 const bySlug = new Map(items.map((li) => [li.dataset.slug, li]));
 const fuse = new Fuse(JSON.parse(document.getElementById('recipe-data').textContent), {
@@ -140,8 +141,10 @@ function run() {
   for (const li of items) li.hidden = !shown.includes(li);
   list.append(...shown);
   none.hidden = shown.length > 0;
-  if (count) count.textContent = on.length ? ' (' + on.length + ')' : '';
-  if (clear) clear.disabled = !on.length;
+  count.textContent = on.length ? ' (' + on.length + ')' : '';
+  clear.disabled = !on.length;
+  showButton.disabled = !shown.length;
+  for (const l of ['en', 'zh']) showButton.querySelector('.' + l).textContent = showText[l](shown.length);
 }
 q.addEventListener('input', run);
 for (const b of toggles) {
@@ -150,16 +153,17 @@ for (const b of toggles) {
     run();
   });
 }
-clear?.addEventListener('click', () => {
+clear.addEventListener('click', () => {
   for (const b of toggles) b.setAttribute('aria-pressed', 'false');
   run();
 });
-if (q.value) run();`;
+run();`;
 
-// Option A's overlay: opened by the Filter button, closed by the cross, Escape or a press outside.
+// The filter sheet: opened by the Filter button, closed by the cross, Escape, a press outside, or its Show button.
 const FILTER_SHEET = `(function(){var sheet=document.querySelector('.filters'),outside=false;
 document.querySelector('.filter-open').addEventListener('click',function(){sheet.showModal()});
 sheet.querySelector('.filters-close').addEventListener('click',function(){sheet.close()});
+sheet.querySelector('.show').addEventListener('click',function(){sheet.close()});
 sheet.addEventListener('pointerdown',function(e){outside=e.target===sheet});
 sheet.addEventListener('click',function(e){if(e.target===sheet&&outside)sheet.close()})})()`;
 
@@ -350,18 +354,15 @@ function indexPage(recipes) {
     const data = Object.entries(tagsOf(r)).map(([g, v]) => ` data-${g}="${v.join(' ')}"`).join('');
     return `<li data-slug="${r.slug}"${data}><a href="${r.slug}.html">${img}${text}</a></li>`;
   });
-  const filterOpen = FILTER_UI === 'sheet' ? `<button class="filter-open" type="button" aria-haspopup="dialog">${words(UI.filter)}<span class="count"></span></button>` : '';
+  const filterOpen = `<button class="filter-open" type="button" aria-haspopup="dialog">${words(UI.filter)}<span class="count"></span></button>`;
   const search = `<div class="search"><input id="q" type="search" autocomplete="off" aria-label="${esc(UI.search.en)}" data-en="${esc(UI.search.en)}" data-zh="${esc(UI.search.zh)}">${filterOpen}<button class="wheel-open" type="button">${words(UI.wheel)}</button></div>`;
-  const filters =
-    FILTER_UI === 'sheet'
-      ? `<dialog class="filters" aria-labelledby="filters-name">
+  const filters = `<dialog class="filters" aria-labelledby="filters-name">
 <h2 class="sr" id="filters-name">${words(UI.filter)}</h2>
 <div class="filters-bar"><button class="clear" type="button" disabled>${words(UI.clear)}</button><button class="filters-close" type="button" autofocus>${bothIn('sr', (l, attrs) => `<span ${attrs}>${esc(UI.close[l])}</span>`)}</button></div>
 ${filterGroups(recipes)}
+<div class="filters-actions"><button class="show" type="button" aria-live="polite">${both((l, attrs) => `<span ${attrs}></span>`)}</button></div>
 </dialog>
-<script>${FILTER_SHEET}</script>`
-      : '';
-  const chips = FILTER_UI === 'chips' ? `<div class="chips">${filterGroups(recipes)}</div>` : '';
+<script>${FILTER_SHEET}</script>`;
   // The food wheel's overlay. wheel.js fills the drum from the recipe data below.
   const wheel = `<dialog class="wheel" aria-labelledby="wheel-name">
 <h2 class="sr" id="wheel-name">${words(UI.wheel)}</h2>
@@ -382,7 +383,7 @@ ${filterGroups(recipes)}
   return page({
     title: UI.site,
     home: true,
-    body: `${search}${chips}\n<ul class="index">\n${rows.join('\n')}\n</ul>\n${none}
+    body: `${search}\n<ul class="index">\n${rows.join('\n')}\n</ul>\n${none}
 <script type="application/json" id="recipe-data">${json}</script>
 <script type="module">${SEARCH}</script>
 ${filters}
