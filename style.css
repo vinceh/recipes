@@ -6,6 +6,8 @@
   --text: #3e2d28;
   --muted: #6b5b54;
   --card: #f5ebe0;
+  --button: #c25450;
+  --button-hover: #a8443f;
   --col: 600px;
   --serif: "Libre Baskerville", "Noto Serif TC", serif;
   --sans: "Gill Sans", "Gill Sans MT", "Noto Sans TC", "Trebuchet MS", sans-serif;
@@ -37,7 +39,8 @@ a { color: inherit; }
 /* One language at a time. With scripts off neither rule matches and both show. */
 html[data-lang="en"] .zh,
 html[data-lang="zh"] .en,
-html:not([data-lang]) .switch { display: none !important; }
+html:not([data-lang]) .switch,
+html:not([data-lang]) .wheel-open { display: none !important; }
 
 .sr {
   position: absolute;
@@ -179,9 +182,10 @@ html:not([data-lang]) .switch { display: none !important; }
 .method li img { display: block; width: 100%; height: auto; margin-top: 12px; }
 
 /* Search: a full-width row under the top bar, as on Provisions at phone width */
-.search { height: 50px; border-bottom: 1px solid var(--rule); }
+.search { display: flex; height: 50px; border-bottom: 1px solid var(--rule); }
 .search input {
-  width: 100%;
+  flex: 1;
+  min-width: 0;
   height: 100%;
   padding: 0 25px;
   border: 0;
@@ -196,3 +200,129 @@ html:not([data-lang]) .switch { display: none !important; }
 .search input:focus { outline: none; }
 .index li[hidden] { display: none; }
 .none { margin: 0; padding: 40px 25px; color: var(--muted); }
+
+/* Food wheel. Buttons are Provisions' own: its red, filled, or ruled and empty. */
+.wheel-open,
+.wheel .spin,
+.wheel .go {
+  border: 0;
+  border-radius: 0;
+  background: var(--button);
+  color: #fff;
+  font: 700 15px/1 var(--serif);
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+.wheel-open:hover,
+.wheel .go:hover { background: var(--button-hover); }
+.wheel-open:focus-visible,
+.wheel .go:focus-visible { outline-color: #fff; outline-offset: -5px; }
+.wheel-open { padding: 0 22px; border-left: 1px solid var(--rule); }
+
+html:has(.wheel[open]) { overflow: hidden; }
+.wheel {
+  width: 100%;
+  max-width: 410px;
+  padding: 0;
+  border: 1px solid var(--rule);
+  background: var(--bg);
+  color: var(--text);
+  touch-action: none;
+}
+.wheel::backdrop { background: rgba(0, 0, 0, 0.4); }
+.wheel-close {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  z-index: 1;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+/* The cross is two rules, so it is the same in both languages. */
+.wheel-close::before,
+.wheel-close::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 11px;
+  width: 18px;
+  border-top: 1px solid var(--rule);
+  transform: rotate(45deg);
+}
+.wheel-close::after { transform: rotate(-45deg); }
+
+/* The drum. wheel.js turns each row round the cylinder; the band is the two rules. */
+.drum {
+  position: relative;
+  height: 236px;
+  overflow: hidden;
+  font-size: 17px;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.drum:active { cursor: grabbing; }
+.drum:focus-visible { outline-offset: -2px; }
+.drum::before,
+.drum .row {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 44px;
+  margin-top: -22px;
+}
+.drum::before {
+  content: "";
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  background: var(--card);
+}
+.drum .row {
+  left: 20px;
+  right: 20px;
+  overflow: hidden;
+  line-height: 44px;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.wheel-actions {
+  display: flex;
+  gap: 15px;
+  padding: 20px 28px 28px;
+  border-top: 1px solid var(--rule);
+}
+.wheel .spin,
+.wheel .go { flex: 1 1 0; padding: 16px 8px; }
+.wheel .spin {
+  border: 1px solid var(--rule);
+  background: none;
+  color: var(--text);
+}
+
+@media (max-width: 640px) {
+  .wheel {
+    max-width: none;
+    margin: auto 0 0;
+    border-width: 1px 0 0;
+  }
+  .wheel-actions { padding: 20px 20px max(20px, env(safe-area-inset-bottom)); }
+}
+@media (max-width: 360px) {
+  .search input { padding: 0 0 0 20px; }
+  .wheel-open { padding: 0 10px; font-size: 13px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .wheel[open] { animation: wheel-in 0.18s ease-out; }
+}
+@keyframes wheel-in {
+  from { transform: translateY(16px); opacity: 0; }
+}

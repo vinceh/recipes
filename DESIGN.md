@@ -111,6 +111,19 @@ Vin, 2026-11-30: "add search functionality that also fuzzy searches so we get re
 - Fuse.js 7.1.0 (`vendor/fuse.min.mjs`, copied into `docs/`) matches typos and searches both languages whichever is showing.
 - Results are ordered by where the match is (title, then ingredients, then steps and notes), then by closeness. Near-misses (score 0.5 or worse) are left out. An empty box restores newest first.
 
+## Food wheel
+
+Vin, 2026-11-30: "on the homepage create a "food wheel" button that will overlay a random recipe picker, on the phone make it kind of like the ios scroller".
+
+- The button is the right-hand cell of the search row, on the index only: Provisions' button red (`#c25450`, hover `#a8443f`), flush to the rules, square like everything else here. "Food wheel" / "美食轉盤".
+- Pressing it opens the overlay and the drum is already turning; it stops on a recipe picked at random, never the one it started on. "Spin" / "轉一下" turns it again, "Open recipe" / "看食譜" goes to the recipe in the band.
+- The drum is the iOS picker: every title on a cylinder that goes all the way round, the row in the band flat and at full strength, the rows above and below turned away, shorter, smaller and fainter. The band is two rules across the panel with Provisions' cream between them. Rows are shrunk whole instead of drawn in true perspective, which slants the letters at the ends of a row.
+- It follows a finger or a mouse drag and keeps its speed when let go; a mouse wheel, the arrow keys and a tap on a row move it too. It always comes to rest on a row. Enter opens the recipe.
+- One type size for all rows, reduced on a narrow screen until the longest title fits.
+- The overlay is Provisions' modal: its panel, its 1px border, its 40% black behind, no blur. On a phone it sits at the bottom of the screen, where the thumb is. The cross, Escape and a tap outside close it.
+- With reduced motion set, nothing spins: the drum is simply on the picked recipe.
+- `wheel.js`, copied into `docs/`, no library. The titles come from the recipe data the search already embeds.
+
 ## Checked against the list
 
-Provisions brings its own ruled cards, serif text and middle dots in the meta line; those are Vin's app's look and stay. Still absent: gradients, glass, shadows, radius, pills, badges, icons, emoji, eyebrow labels, captions under headings, all caps, motion. "Ingredients" and "Steps" stay hidden headings for screen readers.
+Provisions brings its own ruled cards, serif text and middle dots in the meta line; those are Vin's app's look and stay. Still absent: gradients, glass, shadows, radius, pills, badges, icons, emoji, eyebrow labels, captions under headings, all caps. The only motion is the food wheel's drum and its overlay rising in, both answers to a press. "Ingredients" and "Steps" stay hidden headings for screen readers.

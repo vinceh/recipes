@@ -25,6 +25,10 @@ const UI = {
   // Search wording is Provisions' own (frontend/src/locales).
   search: { en: 'search for recipes...', zh: '搜尋食譜...' },
   noRecipes: { en: 'No recipes found', zh: '找不到食譜' },
+  wheel: { en: 'Food wheel', zh: '美食轉盤' },
+  spin: { en: 'Spin', zh: '轉一下' },
+  open: { en: 'Open recipe', zh: '看食譜' },
+  close: { en: 'Close', zh: '關閉' },
 };
 
 const esc = (s) =>
@@ -165,6 +169,9 @@ const both = (render) => LANGS.map(({ key, tag }) => render(key, `class="${key}"
 const bothIn = (cls, render) =>
   LANGS.map(({ key, tag }) => render(key, `class="${cls} ${key}" lang="${tag}"`)).join('\n');
 
+// One of the site's own words, in both languages.
+const words = (w) => both((l, attrs) => `<span ${attrs}>${esc(w[l])}</span>`);
+
 function page({ title, home, body }) {
   const site = both((l, attrs) => `<span ${attrs}>${esc(UI.site[l])}</span>`);
   return `<!doctype html>
@@ -202,7 +209,14 @@ function indexPage(recipes) {
     const img = r.poster ? `<img src="${esc(r.poster)}" alt="" loading="lazy">` : '<span class="blank"></span>';
     return `<li data-slug="${r.slug}"><a href="${r.slug}.html">${img}${text}</a></li>`;
   });
-  const search = `<div class="search"><input id="q" type="search" autocomplete="off" aria-label="${esc(UI.search.en)}" data-en="${esc(UI.search.en)}" data-zh="${esc(UI.search.zh)}"></div>`;
+  const search = `<div class="search"><input id="q" type="search" autocomplete="off" aria-label="${esc(UI.search.en)}" data-en="${esc(UI.search.en)}" data-zh="${esc(UI.search.zh)}"><button class="wheel-open" type="button">${words(UI.wheel)}</button></div>`;
+  // The food wheel's overlay. wheel.js fills the drum from the recipe data below.
+  const wheel = `<dialog class="wheel" aria-labelledby="wheel-name">
+<h2 class="sr" id="wheel-name">${words(UI.wheel)}</h2>
+<button class="wheel-close" type="button">${bothIn('sr', (l, attrs) => `<span ${attrs}>${esc(UI.close[l])}</span>`)}</button>
+<div class="drum" role="listbox" tabindex="0" autofocus aria-labelledby="wheel-name"></div>
+<div class="wheel-actions"><button class="spin" type="button">${words(UI.spin)}</button><a class="go" href="./">${words(UI.open)}</a></div>
+</dialog>`;
   const none = `<p class="none" hidden>${both((l, attrs) => `<span ${attrs}>${esc(UI.noRecipes[l])}</span>`)}</p>`;
   // Everything search looks at, both languages, so either language finds a recipe whichever is showing.
   const flat = (r, k) => LANGS.map(({ key }) => r[k][key].flatMap((x) => (typeof x === 'string' ? [x] : x.items.map((i) => i.item)))).flat();
@@ -218,7 +232,9 @@ function indexPage(recipes) {
     home: true,
     body: `${search}\n<ul class="index">\n${rows.join('\n')}\n</ul>\n${none}
 <script type="application/json" id="recipe-data">${json}</script>
-<script type="module">${SEARCH}</script>`,
+<script type="module">${SEARCH}</script>
+${wheel}
+<script type="module" src="wheel.js"></script>`,
   });
 }
 
@@ -305,6 +321,7 @@ for (const f of fs.readdirSync(out)) {
 for (const [name, html] of pages) fs.writeFileSync(path.join(out, name), html);
 fs.copyFileSync(path.join(root, 'style.css'), path.join(out, 'style.css'));
 fs.copyFileSync(path.join(root, 'vendor', 'fuse.min.mjs'), path.join(out, 'fuse.min.mjs'));
+fs.copyFileSync(path.join(root, 'wheel.js'), path.join(out, 'wheel.js'));
 fs.writeFileSync(path.join(out, '.nojekyll'), '');
 
 console.log(`${recipes.length} recipes written to docs/`);

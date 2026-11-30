@@ -19,7 +19,7 @@ document.addEventListener('click',function(e){if(e.target.closest('.switch')){sh
 <h1><span class="en" lang="en">Recipes</span> <span class="zh" lang="zh-Hant">食譜</span></h1>
 <button class="switch" type="button"><span class="en" lang="zh-Hant">中文</span><span class="zh" lang="en">English</span></button>
 </header>
-<div class="search"><input id="q" type="search" autocomplete="off" aria-label="search for recipes..." data-en="search for recipes..." data-zh="搜尋食譜..."></div>
+<div class="search"><input id="q" type="search" autocomplete="off" aria-label="search for recipes..." data-en="search for recipes..." data-zh="搜尋食譜..."><button class="wheel-open" type="button"><span class="en" lang="en">Food wheel</span> <span class="zh" lang="zh-Hant">美食轉盤</span></button></div>
 <ul class="index">
 <li data-slug="beef-noodle-soup"><a href="beef-noodle-soup.html"><img src="media/beef-noodle-soup.jpg" alt="" loading="lazy"><span class="en" lang="en"><span class="name">Taiwanese Braised Beef Noodle Soup</span><span class="meta"><span>About 4 hr, with a pressure cooker for the stock</span><span>Serves 6</span></span></span> <span class="zh" lang="zh-Hant"><span class="name">紅燒牛肉麵</span><span class="meta"><span>約 4 小時（高湯用壓力鍋）</span><span>6 人份</span></span></span></a></li>
 <li data-slug="braised-eggplant"><a href="braised-eggplant.html"><img src="media/braised-eggplant.jpg" alt="" loading="lazy"><span class="en" lang="en"><span class="name">Braised Eggplant with Minced Pork</span><span class="meta"><span>25 min</span><span>Serves 2–3</span></span></span> <span class="zh" lang="zh-Hant"><span class="name">紅燒茄子</span><span class="meta"><span>25 分鐘</span><span>2–3 人份</span></span></span></a></li>
@@ -57,5 +57,13 @@ function run() {
 }
 q.addEventListener('input', run);
 if (q.value) run();</script>
+<dialog class="wheel" aria-labelledby="wheel-name">
+<h2 class="sr" id="wheel-name"><span class="en" lang="en">Food wheel</span> <span class="zh" lang="zh-Hant">美食轉盤</span></h2>
+<button class="wheel-close" type="button"><span class="sr en" lang="en">Close</span>
+<span class="sr zh" lang="zh-Hant">關閉</span></button>
+<div class="drum" role="listbox" tabindex="0" autofocus aria-labelledby="wheel-name"></div>
+<div class="wheel-actions"><button class="spin" type="button"><span class="en" lang="en">Spin</span> <span class="zh" lang="zh-Hant">轉一下</span></button><a class="go" href="./"><span class="en" lang="en">Open recipe</span> <span class="zh" lang="zh-Hant">看食譜</span></a></div>
+</dialog>
+<script type="module" src="wheel.js"></script>
 </body>
 </html>
