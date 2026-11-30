@@ -1,0 +1,173 @@
+{
+  "slug": "shiso-yam-somen",
+  "added": "2026-12-01",
+  "title": {
+    "en": "Cold Somen with Shiso and Grated Yam",
+    "zh": "紫蘇山藥素麵"
+  },
+  "source": {
+    "name": "Lisa 莉莎飯",
+    "url": "https://www.instagram.com/reel/DbHwVBFvIZl/"
+  },
+  "video": "media/shiso-yam-somen.mp4",
+  "poster": "media/shiso-yam-somen.jpg",
+  "serves": {
+    "en": "2",
+    "zh": "2 人份"
+  },
+  "portions": 2,
+  "time": {
+    "en": "20 min, plus cooling the dipping sauce",
+    "zh": "20 分鐘，另需放涼冷麵汁"
+  },
+  "minutes": 20,
+  "tags": {
+    "cuisine": [
+      "japanese"
+    ],
+    "main": [
+      "chicken"
+    ],
+    "type": [
+      "noodles-soup"
+    ]
+  },
+  "ingredients": {
+    "en": [
+      {
+        "name": "Cold noodle sauce",
+        "items": [
+          {
+            "item": "Sugar",
+            "amount": "½ tsp"
+          },
+          {
+            "item": "Bonito stock powder (hondashi)",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "Soy sauce",
+            "amount": "20 g"
+          },
+          {
+            "item": "Water",
+            "amount": "250 ml"
+          }
+        ]
+      },
+      {
+        "name": "Shiso and yam",
+        "items": [
+          {
+            "item": "Japanese yam (nagaimo), it must be Japanese to eat raw",
+            "amount": "200 g"
+          },
+          {
+            "item": "Shiso leaves",
+            "amount": "10"
+          }
+        ]
+      },
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "Somen noodles",
+            "amount": "2 bundles, about 200 g"
+          },
+          {
+            "item": "Ready-to-eat chicken breast, sliced",
+            "amount": "110 g"
+          },
+          {
+            "item": "Lemon",
+            "amount": "a few wedges"
+          },
+          {
+            "item": "White sesame seeds",
+            "amount": "a pinch"
+          }
+        ]
+      }
+    ],
+    "zh": [
+      {
+        "name": "冷麵汁",
+        "items": [
+          {
+            "item": "糖",
+            "amount": "½ 茶匙"
+          },
+          {
+            "item": "鰹魚風味調味粉（烹大師）",
+            "amount": "1 茶匙"
+          },
+          {
+            "item": "醬油",
+            "amount": "20 克"
+          },
+          {
+            "item": "水",
+            "amount": "250 毫升"
+          }
+        ]
+      },
+      {
+        "name": "紫蘇山藥泥",
+        "items": [
+          {
+            "item": "日本山藥（生食一定要日本山藥）",
+            "amount": "200 克"
+          },
+          {
+            "item": "紫蘇葉",
+            "amount": "10 片"
+          }
+        ]
+      },
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "素麵",
+            "amount": "2 束，約 200 克"
+          },
+          {
+            "item": "即食嫩雞胸，切片",
+            "amount": "110 克"
+          },
+          {
+            "item": "黃檸檬",
+            "amount": "數片"
+          },
+          {
+            "item": "白芝麻",
+            "amount": "少許"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Cold noodle sauce: bring the water to the boil, stir in the sugar, bonito powder and soy sauce, then let it cool. Chilling it over ice speeds this up.",
+      "Peel the yam and cut it into chunks. Blend it with the shiso leaves to a fine purée.",
+      "Cook the somen, drain, and plunge into iced drinking water.",
+      "In each bowl, put the noodles, pour over the cold sauce, spoon over the shiso and yam purée, and top with sliced chicken, lemon and sesame seeds."
+    ],
+    "zh": [
+      "冷麵汁：水煮滾，沖入糖、鰹魚粉和醬油拌勻，放涼備用。隔冰水降溫更快。",
+      "山藥去皮切塊，加紫蘇葉一起打成細緻的泥。",
+      "素麵燙好，瀝乾，泡冰塊飲用水。",
+      "碗中依序放入素麵、冷麵汁、紫蘇山藥泥，再放上雞胸片、檸檬和白芝麻即可。"
+    ]
+  },
+  "notes": {
+    "en": [
+      "The recipe is from Lisa’s comment under the reel. Somen amount is an estimate."
+    ],
+    "zh": [
+      "食譜來自 Lisa 在影片下的留言。素麵份量是估計。"
+    ]
+  }
+}
