@@ -177,3 +177,22 @@ html:not([data-lang]) .switch { display: none !important; }
 .meta > span:nth-child(2) { white-space: nowrap; }
 .meta a { white-space: nowrap; }
 .method li img { display: block; width: 100%; height: auto; margin-top: 12px; }
+
+/* Search: a full-width row under the top bar, as on Provisions at phone width */
+.search { height: 50px; border-bottom: 1px solid var(--rule); }
+.search input {
+  width: 100%;
+  height: 100%;
+  padding: 0 25px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--text);
+  font: 16px var(--serif);
+  -webkit-appearance: none;
+  appearance: none;
+}
+.search input::placeholder { color: var(--muted); }
+.search input:focus { outline: none; }
+.index li[hidden] { display: none; }
+.none { margin: 0; padding: 40px 25px; color: var(--muted); }

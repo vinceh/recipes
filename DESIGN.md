@@ -99,10 +99,17 @@ when reading English, English when reading Chinese.
   With no choice made yet, a browser set to Chinese gets Chinese and any other
   gets English.
 - The language is set before the page draws, so the wrong one never flashes.
-  This is the only script on the site.
 - Each block carries `lang="en"` or `lang="zh-Hant"`, and the page's own
   `lang` follows the choice. 
 - With scripts off, both languages show, English first.
+
+## Search
+
+Vin, 2026-11-30: "add search functionality that also fuzzy searches so we get relevance".
+
+- A full-width row under the top bar on the index, as Provisions places search at phone width. Its words are Provisions' own: "search for recipes..." / "搜尋食譜...", and "No recipes found" / "找不到食譜".
+- Fuse.js 7.1.0 (`vendor/fuse.min.mjs`, copied into `docs/`) matches typos and searches both languages whichever is showing.
+- Results are ordered by where the match is (title, then ingredients, then steps and notes), then by closeness. Near-misses (score 0.5 or worse) are left out. An empty box restores newest first.
 
 ## Checked against the list
 

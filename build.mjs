@@ -22,6 +22,9 @@ const UI = {
   notes: { en: 'Notes', zh: '備註' },
   // The switch names the language it switches to.
   other: { en: '中文', zh: 'English' },
+  // Search wording is Provisions' own (frontend/src/locales).
+  search: { en: 'search for recipes...', zh: '搜尋食譜...' },
+  noRecipes: { en: 'No recipes found', zh: '找不到食譜' },
 };
 
 const esc = (s) =>
@@ -30,9 +33,38 @@ const esc = (s) =>
 // Runs before the page draws so the other language never shows first.
 const SWITCH = `(function(){var d=document.documentElement,l;try{l=localStorage.getItem('lang')}catch(e){}
 if(l!=='en'&&l!=='zh')l=/^zh/i.test(navigator.language)?'zh':'en';
-function show(v){l=v;d.setAttribute('data-lang',v);d.lang=v==='zh'?'zh-Hant':'en';document.title=d.getAttribute('data-title-'+v)}
+function show(v){l=v;d.setAttribute('data-lang',v);d.lang=v==='zh'?'zh-Hant':'en';document.title=d.getAttribute('data-title-'+v);var q=document.getElementById('q');if(q)q.placeholder=q.ariaLabel=q.getAttribute('data-'+v)}
 show(l);
 document.addEventListener('click',function(e){if(e.target.closest('.switch')){show(l==='zh'?'en':'zh');try{localStorage.setItem('lang',l)}catch(e){}}})})()`;
+
+// Fuzzy search on the index: titles count most, then ingredients, then steps and notes.
+// Results are re-ordered by relevance; an empty box restores the newest-first order.
+const SEARCH = `import Fuse from './fuse.min.mjs';
+const q = document.getElementById('q');
+const list = document.querySelector('.index');
+const none = document.querySelector('.none');
+const items = [...list.children];
+const bySlug = new Map(items.map((li) => [li.dataset.slug, li]));
+const fuse = new Fuse(JSON.parse(document.getElementById('recipe-data').textContent), {
+  keys: [{ name: 'title', weight: 3 }, { name: 'ingredients', weight: 2 }, { name: 'text', weight: 1 }],
+  ignoreLocation: true, threshold: 0.35, useExtendedSearch: true, includeScore: true, includeMatches: true,
+});
+// Scores of 0.5 and worse are near-misses ("chiken" catching "thicken" in a step), so they are left out.
+// Fuse scores an exact title hit and an exact ingredient hit the same, so rank first by where it matched.
+const WEIGHT = { title: 3, ingredients: 2, text: 1 };
+const rank = (r) => Math.max(...r.matches.map((m) => WEIGHT[m.key]));
+q.placeholder = q.ariaLabel = q.getAttribute('data-' + (document.documentElement.getAttribute('data-lang') || 'en'));
+function run() {
+  const text = q.value.trim();
+  const shown = text
+    ? fuse.search(text).filter((r) => r.score < 0.5).sort((x, y) => rank(y) - rank(x) || x.score - y.score).map((r) => bySlug.get(r.item.slug))
+    : items;
+  for (const li of items) li.hidden = !shown.includes(li);
+  list.append(...shown);
+  none.hidden = shown.length > 0;
+}
+q.addEventListener('input', run);
+if (q.value) run();`;
 
 function fail(file, message) {
   throw new Error(`${file}: ${message}`);
@@ -168,9 +200,26 @@ function indexPage(recipes) {
   const rows = recipes.map((r) => {
     const text = both((l, attrs) => `<span ${attrs}><span class="name">${esc(r.title[l])}</span><span class="meta">${metaSpans(r, l)}</span></span>`);
     const img = r.poster ? `<img src="${esc(r.poster)}" alt="" loading="lazy">` : '<span class="blank"></span>';
-    return `<li><a href="${r.slug}.html">${img}${text}</a></li>`;
+    return `<li data-slug="${r.slug}"><a href="${r.slug}.html">${img}${text}</a></li>`;
   });
-  return page({ title: UI.site, home: true, body: `<ul class="index">\n${rows.join('\n')}\n</ul>` });
+  const search = `<div class="search"><input id="q" type="search" autocomplete="off" aria-label="${esc(UI.search.en)}" data-en="${esc(UI.search.en)}" data-zh="${esc(UI.search.zh)}"></div>`;
+  const none = `<p class="none" hidden>${both((l, attrs) => `<span ${attrs}>${esc(UI.noRecipes[l])}</span>`)}</p>`;
+  // Everything search looks at, both languages, so either language finds a recipe whichever is showing.
+  const flat = (r, k) => LANGS.map(({ key }) => r[k][key].flatMap((x) => (typeof x === 'string' ? [x] : x.items.map((i) => i.item)))).flat();
+  const data = recipes.map((r) => ({
+    slug: r.slug,
+    title: [r.title.en, r.title.zh],
+    ingredients: flat(r, 'ingredients'),
+    text: [...flat(r, 'steps'), ...flat(r, 'notes')],
+  }));
+  const json = JSON.stringify(data).replace(/</g, '\\u003c');
+  return page({
+    title: UI.site,
+    home: true,
+    body: `${search}\n<ul class="index">\n${rows.join('\n')}\n</ul>\n${none}
+<script type="application/json" id="recipe-data">${json}</script>
+<script type="module">${SEARCH}</script>`,
+  });
 }
 
 function recipePage(r) {
@@ -255,6 +304,7 @@ for (const f of fs.readdirSync(out)) {
 }
 for (const [name, html] of pages) fs.writeFileSync(path.join(out, name), html);
 fs.copyFileSync(path.join(root, 'style.css'), path.join(out, 'style.css'));
+fs.copyFileSync(path.join(root, 'vendor', 'fuse.min.mjs'), path.join(out, 'fuse.min.mjs'));
 fs.writeFileSync(path.join(out, '.nojekyll'), '');
 
 console.log(`${recipes.length} recipes written to docs/`);
