@@ -1,0 +1,196 @@
+{
+  "slug": "salted-egg-shrimp-tofu",
+  "added": "2026-12-01",
+  "title": {
+    "en": "Salted Egg Yolk Shrimp and Tofu",
+    "zh": "金沙蝦仁豆腐"
+  },
+  "source": {
+    "name": "Lisa 莉莎飯",
+    "url": "https://www.instagram.com/reel/DgMGC1hBb3L/"
+  },
+  "video": "media/salted-egg-shrimp-tofu.mp4",
+  "poster": "media/salted-egg-shrimp-tofu.jpg",
+  "serves": {
+    "en": "4",
+    "zh": "4 人份"
+  },
+  "portions": 4,
+  "time": {
+    "en": "25 min",
+    "zh": "25 分鐘"
+  },
+  "minutes": 25,
+  "tags": {
+    "cuisine": [
+      "taiwanese"
+    ],
+    "main": [
+      "seafood",
+      "tofu-egg"
+    ],
+    "type": [
+      "braise"
+    ]
+  },
+  "ingredients": {
+    "en": [
+      {
+        "name": "Salted egg paste",
+        "items": [
+          {
+            "item": "Carrot, about ½ medium",
+            "amount": "100 g"
+          },
+          {
+            "item": "Cooked salted duck egg yolks",
+            "amount": "2"
+          },
+          {
+            "item": "Garlic, 2 cloves",
+            "amount": "10 g"
+          }
+        ]
+      },
+      {
+        "name": "Sauce",
+        "items": [
+          {
+            "item": "Water",
+            "amount": "250 ml"
+          },
+          {
+            "item": "Rice wine",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Soy sauce",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Oyster sauce",
+            "amount": "½ tbsp"
+          }
+        ]
+      },
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "Silken tofu, 1 box",
+            "amount": "300 g"
+          },
+          {
+            "item": "Shrimp, about 15",
+            "amount": "150 g"
+          },
+          {
+            "item": "Zucchini, ½",
+            "amount": "125 g"
+          },
+          {
+            "item": "Cornstarch mixed with 18 g drinking water",
+            "amount": "6 g"
+          },
+          {
+            "item": "Chopped spring onion",
+            "amount": "to taste"
+          }
+        ]
+      }
+    ],
+    "zh": [
+      {
+        "name": "金沙醬",
+        "items": [
+          {
+            "item": "紅蘿蔔（約半根）",
+            "amount": "100 克"
+          },
+          {
+            "item": "熟鹹鴨蛋黃",
+            "amount": "2 個"
+          },
+          {
+            "item": "蒜（2 瓣）",
+            "amount": "10 克"
+          }
+        ]
+      },
+      {
+        "name": "醬汁",
+        "items": [
+          {
+            "item": "水",
+            "amount": "250 毫升"
+          },
+          {
+            "item": "米酒",
+            "amount": "1 湯匙"
+          },
+          {
+            "item": "醬油",
+            "amount": "1 湯匙"
+          },
+          {
+            "item": "蠔油",
+            "amount": "½ 湯匙"
+          }
+        ]
+      },
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "嫩豆腐（1 盒）",
+            "amount": "300 克"
+          },
+          {
+            "item": "蝦仁（約 15 尾）",
+            "amount": "150 克"
+          },
+          {
+            "item": "櫛瓜（半根）",
+            "amount": "125 克"
+          },
+          {
+            "item": "玉米粉，加飲用水 18 克調成勾芡水",
+            "amount": "6 克"
+          },
+          {
+            "item": "蔥花",
+            "amount": "適量"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "If the shrimp are frozen, soak them in water for 10 minutes to thaw.",
+      "Blend the carrot, salted egg yolks and garlic in a food processor until fine. Set aside.",
+      "Pat the shrimp dry and pan-fry until half cooked. Take them out and set aside.",
+      "Fry the zucchini until browned. Take it out and set aside.",
+      "Add a little oil to the same pan, add the carrot and egg yolk paste and fry over low heat until fragrant.",
+      "Add the sauce ingredients and bring to the boil. Add the tofu and simmer for 3 minutes, then add the shrimp, zucchini and cornstarch slurry and cook until thick.",
+      "Scatter with spring onion and serve."
+    ],
+    "zh": [
+      "冷凍蝦仁泡水解凍 10 分鐘。",
+      "紅蘿蔔、鹹蛋黃和蒜用調理機打細，備用。",
+      "蝦仁擦乾，下鍋煎半熟，取出備用。",
+      "櫛瓜煎上色，取出備用。",
+      "原鍋加油，加入紅蘿蔔鹹蛋黃醬，小火炒香。",
+      "加入醬汁材料煮滾，放入豆腐燉煮 3 分鐘，再加入蝦仁、櫛瓜和勾芡水，煮至濃稠。",
+      "撒上蔥花即可享用。"
+    ]
+  },
+  "notes": {
+    "en": [
+      "The carrot stands in for crab roe, so it tastes rich without much egg yolk."
+    ],
+    "zh": [
+      "紅蘿蔔偽裝成蟹黃，連不敢吃紅蘿蔔的人也能吃好幾碗。"
+    ]
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "slug": "korean-beef-soup",
+  "added": "2026-12-01",
+  "title": {
+    "en": "10-Minute Korean Beef Soup with Glass Noodles",
+    "zh": "韓式牛排骨湯風味鍋"
+  },
+  "source": {
+    "name": "Lisa 莉莎飯",
+    "url": "https://www.instagram.com/reel/DdnWjOWRP96/"
+  },
+  "video": "media/korean-beef-soup.mp4",
+  "poster": "media/korean-beef-soup.jpg",
+  "serves": {
+    "en": "2",
+    "zh": "2 人份"
+  },
+  "portions": 2,
+  "time": {
+    "en": "15 min, plus soaking the noodles",
+    "zh": "15 分鐘，另需泡冬粉"
+  },
+  "minutes": 15,
+  "tags": {
+    "cuisine": [
+      "korean"
+    ],
+    "main": [
+      "beef"
+    ],
+    "type": [
+      "noodles-soup"
+    ]
+  },
+  "ingredients": {
+    "en": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "Thinly sliced beef (hot-pot cut)",
+            "amount": "200 g"
+          },
+          {
+            "item": "Korean glass noodles (dangmyeon)",
+            "amount": "50 g"
+          },
+          {
+            "item": "Enoki mushrooms",
+            "amount": "1 pack, about 100 g"
+          },
+          {
+            "item": "Rice wine",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Soy sauce",
+            "amount": "1½ tbsp"
+          },
+          {
+            "item": "Water",
+            "amount": "600 ml"
+          },
+          {
+            "item": "Spring onion, chopped",
+            "amount": "1 stalk"
+          },
+          {
+            "item": "White pepper",
+            "amount": "a pinch"
+          },
+          {
+            "item": "Oil",
+            "amount": "a little"
+          }
+        ]
+      }
+    ],
+    "zh": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "牛肉片（火鍋片）",
+            "amount": "200 克"
+          },
+          {
+            "item": "韓國冬粉",
+            "amount": "50 克"
+          },
+          {
+            "item": "金針菇",
+            "amount": "1 包，約 100 克"
+          },
+          {
+            "item": "米酒",
+            "amount": "1 湯匙"
+          },
+          {
+            "item": "醬油",
+            "amount": "1½ 湯匙"
+          },
+          {
+            "item": "水",
+            "amount": "600 毫升"
+          },
+          {
+            "item": "蔥花",
+            "amount": "1 根"
+          },
+          {
+            "item": "白胡椒粉",
+            "amount": "少許"
+          },
+          {
+            "item": "油",
+            "amount": "少許"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Soak the glass noodles in water for at least 30 minutes.",
+      "Heat a little oil in a pot and stir-fry the beef until fragrant.",
+      "Add the rice wine, then the water and soy sauce.",
+      "Bring to the boil, add the drained noodles and the enoki, and cook for 3 minutes.",
+      "Finish with spring onion and white pepper."
+    ],
+    "zh": [
+      "韓國冬粉泡水 30 分鐘以上。",
+      "鍋中加少許油，放入牛肉炒香。",
+      "加入米酒，再加水和醬油。",
+      "煮滾後加入冬粉和金針菇，煮 3 分鐘。",
+      "撒上蔥花和白胡椒粉即可。"
+    ]
+  },
+  "notes": {
+    "en": [
+      "After a recipe by Chef Jung Ho-young from Culinary Class Wars. Frying the beef before adding water gives the broth its rich beef flavour.",
+      "The video gives no amounts; these are estimates."
+    ],
+    "zh": [
+      "源自《黑白大廚》鄭鎬泳主廚的食譜。先炒肉再加水，湯底才有濃郁牛肉香。",
+      "影片沒有註明份量，以上是估計。"
+    ]
+  }
+}
