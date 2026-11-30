@@ -260,6 +260,7 @@ html:has(.wheel[open]) { overflow: hidden; }
 .drum {
   position: relative;
   height: 236px;
+  margin-top: 46px; /* the close cross has this strip to itself, clear of the titles */
   overflow: hidden;
   font-size: 17px;
   cursor: grab;
