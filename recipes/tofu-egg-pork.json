@@ -1,0 +1,181 @@
+{
+  "slug": "tofu-egg-pork",
+  "added": "2026-11-30",
+  "title": {
+    "en": "Silken Tofu and Egg with Minced Pork",
+    "zh": "肉末豆腐抱蛋"
+  },
+  "source": {
+    "name": "Kaidon 開丼",
+    "url": "https://www.facebook.com/reel/1034320996377863"
+  },
+  "video": "media/tofu-egg-pork.mp4",
+  "poster": "media/tofu-egg-pork.jpg",
+  "serves": {
+    "en": "2",
+    "zh": "2 人份"
+  },
+  "portions": 2,
+  "time": {
+    "en": "15 min",
+    "zh": "15 分鐘"
+  },
+  "ingredients": {
+    "en": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "Minced pork",
+            "amount": "200 g"
+          },
+          {
+            "item": "Silken tofu",
+            "amount": "1 block, about 300 g"
+          },
+          {
+            "item": "Eggs, beaten",
+            "amount": "2"
+          },
+          {
+            "item": "Spring onion, chopped",
+            "amount": "2 stalks"
+          },
+          {
+            "item": "Red chilli, sliced",
+            "amount": "1"
+          },
+          {
+            "item": "White pepper",
+            "amount": "a pinch"
+          },
+          {
+            "item": "Oil",
+            "amount": "a little"
+          }
+        ]
+      },
+      {
+        "name": "Sauce",
+        "items": [
+          {
+            "item": "Light soy sauce",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Dark soy sauce",
+            "amount": "½ tsp"
+          },
+          {
+            "item": "Oyster sauce",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Sugar",
+            "amount": "½ tsp"
+          },
+          {
+            "item": "Potato starch or cornstarch",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "Water",
+            "amount": "60 ml"
+          }
+        ]
+      }
+    ],
+    "zh": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "豬絞肉",
+            "amount": "200 克"
+          },
+          {
+            "item": "內酯豆腐",
+            "amount": "1 盒，約 300 克"
+          },
+          {
+            "item": "雞蛋，打散",
+            "amount": "2 顆"
+          },
+          {
+            "item": "蔥花",
+            "amount": "2 根"
+          },
+          {
+            "item": "紅辣椒，切圈",
+            "amount": "1 根"
+          },
+          {
+            "item": "胡椒粉",
+            "amount": "少許"
+          },
+          {
+            "item": "油",
+            "amount": "少許"
+          }
+        ]
+      },
+      {
+        "name": "醬汁",
+        "items": [
+          {
+            "item": "生抽",
+            "amount": "1 湯匙"
+          },
+          {
+            "item": "老抽",
+            "amount": "½ 茶匙"
+          },
+          {
+            "item": "蠔油",
+            "amount": "1 湯匙"
+          },
+          {
+            "item": "糖",
+            "amount": "½ 茶匙"
+          },
+          {
+            "item": "太白粉",
+            "amount": "1 茶匙"
+          },
+          {
+            "item": "清水",
+            "amount": "60 毫升"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Mix the sauce: light soy sauce, dark soy sauce, oyster sauce, sugar, starch and water.",
+      "Fry the minced pork in a pan until it releases its fat, then add half the spring onion.",
+      "Pour in the sauce and stir until it thickens and coats the pork. Take it out and set aside.",
+      "Wipe the pan clean with kitchen paper and add a little oil. Put the tofu in whole and cut it into pieces in the pan with the edge of a spatula.",
+      "Pour the beaten eggs around and over the tofu.",
+      "Spoon the pork back over the tofu. Sprinkle with white pepper, the rest of the spring onion and the chilli.",
+      "Cover and cook over low heat until the egg has set. Serve with rice."
+    ],
+    "zh": [
+      "醬汁：生抽、老抽、蠔油、少許糖、太白粉和清水拌勻。",
+      "鍋中下肉末，炒出油脂，加入一半蔥花。",
+      "淋入醬汁，炒到收汁、裹勻肉末，盛出備用。",
+      "用廚房紙巾擦一下鍋，噴少許油。內酯豆腐整塊放入，用鍋鏟在鍋中切塊。",
+      "倒入 2 顆雞蛋液，淋在豆腐周圍和上面。",
+      "放回肉末，撒胡椒粉、其餘蔥花和紅椒。",
+      "蓋上鍋蓋，小火燜到蛋液凝固。配白飯享用。"
+    ]
+  },
+  "notes": {
+    "en": [
+      "The video only gives the 2 eggs; the other amounts are estimates. Adjust the sauce to taste."
+    ],
+    "zh": [
+      "影片只註明 2 顆雞蛋，其他份量是估計，醬汁按口味調整。"
+    ]
+  }
+}
