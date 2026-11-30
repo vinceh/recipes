@@ -1,0 +1,195 @@
+{
+  "slug": "pepper-onion-pork",
+  "added": "2026-11-30",
+  "title": {
+    "en": "Shredded Pork with Green Pepper and Onion",
+    "zh": "青椒圓蔥肉絲"
+  },
+  "source": {
+    "name": "小白Show厨艺",
+    "url": "https://www.facebook.com/reel/1770614100895794"
+  },
+  "video": "media/pepper-onion-pork.mp4",
+  "poster": "media/pepper-onion-pork.jpg",
+  "serves": {
+    "en": "2–3",
+    "zh": "2–3 人份"
+  },
+  "portions": 2,
+  "time": {
+    "en": "15 min",
+    "zh": "15 分鐘"
+  },
+  "ingredients": {
+    "en": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "Pork loin, cut into thin strips",
+            "amount": "300 g"
+          },
+          {
+            "item": "Green peppers, cut into strips",
+            "amount": "2"
+          },
+          {
+            "item": "Red onion, sliced",
+            "amount": "1"
+          },
+          {
+            "item": "Oil",
+            "amount": "for frying"
+          }
+        ]
+      },
+      {
+        "name": "Marinade",
+        "items": [
+          {
+            "item": "Light soy sauce",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "Dark soy sauce",
+            "amount": "½ tsp"
+          },
+          {
+            "item": "White pepper",
+            "amount": "a pinch"
+          },
+          {
+            "item": "Cornstarch",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Oil",
+            "amount": "1 tbsp"
+          }
+        ]
+      },
+      {
+        "name": "Sauce",
+        "items": [
+          {
+            "item": "Light soy sauce",
+            "amount": "2 tbsp"
+          },
+          {
+            "item": "Dark soy sauce",
+            "amount": "½ tbsp"
+          },
+          {
+            "item": "Oyster sauce",
+            "amount": "½ tbsp"
+          },
+          {
+            "item": "Chicken powder",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "Sugar",
+            "amount": "1 tsp"
+          }
+        ]
+      }
+    ],
+    "zh": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "豬里脊肉，切絲",
+            "amount": "300 克"
+          },
+          {
+            "item": "青椒，切絲",
+            "amount": "2 個"
+          },
+          {
+            "item": "紫洋蔥（圓蔥），切絲",
+            "amount": "1 個"
+          },
+          {
+            "item": "油",
+            "amount": "炒菜用"
+          }
+        ]
+      },
+      {
+        "name": "醃料",
+        "items": [
+          {
+            "item": "生抽",
+            "amount": "1 茶匙"
+          },
+          {
+            "item": "老抽",
+            "amount": "½ 茶匙"
+          },
+          {
+            "item": "胡椒粉",
+            "amount": "少許"
+          },
+          {
+            "item": "澱粉",
+            "amount": "1 湯匙"
+          },
+          {
+            "item": "食用油",
+            "amount": "1 湯匙"
+          }
+        ]
+      },
+      {
+        "name": "料汁",
+        "items": [
+          {
+            "item": "生抽",
+            "amount": "2 湯匙"
+          },
+          {
+            "item": "老抽",
+            "amount": "½ 湯匙"
+          },
+          {
+            "item": "蠔油",
+            "amount": "½ 湯匙"
+          },
+          {
+            "item": "雞精",
+            "amount": "1 茶匙"
+          },
+          {
+            "item": "白糖",
+            "amount": "1 茶匙"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Add the light soy sauce, dark soy sauce and white pepper to the pork, then the cornstarch, and mix well with your hand.",
+      "Stir in the oil and leave to marinate for 10 minutes.",
+      "Heat oil in a wok and stir-fry the pork until it changes colour and is cooked through. Take it out and set aside.",
+      "Heat a little more oil and stir-fry the onion and green pepper until they just start to soften.",
+      "Return the pork, add the sauce ingredients and toss over high heat until everything is evenly coated. Serve with rice."
+    ],
+    "zh": [
+      "肉絲裡加入生抽、老抽和胡椒粉，再加澱粉抓拌均勻。",
+      "加入食用油拌勻，醃製 10 分鐘。",
+      "油熱後下入肉絲，炒至變色、炒熟，盛出備用。",
+      "再起油鍋，下入圓蔥和青椒，炒至斷生。",
+      "再下入肉絲和料汁，大火翻炒均勻即可，配白飯享用。"
+    ]
+  },
+  "notes": {
+    "en": [
+      "The video gives the sauce amounts (a Chinese soup spoon is about 1 tbsp); the pork, vegetables and marinade amounts are estimates."
+    ],
+    "zh": [
+      "影片註明了料汁份量（1 勺約 1 湯匙）；肉絲、蔬菜和醃料的份量是估計。"
+    ]
+  }
+}
