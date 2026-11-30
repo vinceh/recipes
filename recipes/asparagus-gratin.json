@@ -1,0 +1,175 @@
+{
+  "slug": "asparagus-gratin",
+  "added": "2026-11-30",
+  "title": {
+    "en": "Roasted Asparagus and Broccolini with White Sauce and Mullet Roe",
+    "zh": "爐烤綠蘆筍、青花筍與烏魚子白醬"
+  },
+  "source": {
+    "name": "Tenco｜私廚家家酒",
+    "url": "https://www.instagram.com/p/DItjwpPy8so/"
+  },
+  "video": null,
+  "poster": "media/asparagus-gratin.jpg",
+  "serves": {
+    "en": "2",
+    "zh": "2 人份"
+  },
+  "portions": 2,
+  "time": {
+    "en": "20 min",
+    "zh": "20 分鐘"
+  },
+  "minutes": 20,
+  "tags": {
+    "cuisine": [
+      "western"
+    ],
+    "main": [
+      "vegetables"
+    ],
+    "type": [
+      "baked"
+    ]
+  },
+  "ingredients": {
+    "en": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "Green asparagus",
+            "amount": "1 bunch, about 200 g"
+          },
+          {
+            "item": "Broccolini",
+            "amount": "1 bunch, about 150 g"
+          },
+          {
+            "item": "Salt and olive oil, for the blanching water",
+            "amount": "a little"
+          },
+          {
+            "item": "Hard cheese, such as Parmesan, grated",
+            "amount": "a little"
+          },
+          {
+            "item": "Dried mullet roe (karasumi), or crisp-fried bacon",
+            "amount": "a little"
+          }
+        ]
+      },
+      {
+        "name": "White sauce",
+        "items": [
+          {
+            "item": "Butter",
+            "amount": "20 g"
+          },
+          {
+            "item": "Flour",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Milk",
+            "amount": "200 ml"
+          },
+          {
+            "item": "Chicken powder",
+            "amount": "a pinch"
+          },
+          {
+            "item": "Nutmeg",
+            "amount": "a pinch"
+          }
+        ]
+      }
+    ],
+    "zh": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "綠蘆筍",
+            "amount": "1 把，約 200 克"
+          },
+          {
+            "item": "青花筍",
+            "amount": "1 把，約 150 克"
+          },
+          {
+            "item": "鹽、橄欖油（川燙用）",
+            "amount": "少許"
+          },
+          {
+            "item": "硬質起司（如帕瑪森），磨碎",
+            "amount": "少許"
+          },
+          {
+            "item": "烏魚子（或煎脆的培根）",
+            "amount": "少許"
+          }
+        ]
+      },
+      {
+        "name": "白醬",
+        "items": [
+          {
+            "item": "奶油",
+            "amount": "20 克"
+          },
+          {
+            "item": "麵粉",
+            "amount": "1 大匙"
+          },
+          {
+            "item": "牛奶",
+            "amount": "200 毫升"
+          },
+          {
+            "item": "雞粉",
+            "amount": "少許"
+          },
+          {
+            "item": "肉豆蔻",
+            "amount": "少許"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Peel the tough skin off the asparagus. Blanch it with the broccolini for about 1 minute in boiling water with salt and olive oil. Lift them straight into cold water to cool, then pat roughly dry.",
+      "White sauce: cook the butter and flour over medium-low heat until fragrant. Stirring all the time, add the milk a little at a time. Once the sauce is thick, season with chicken powder and nutmeg.",
+      "Lay the vegetables in an ovenproof dish and spoon over the white sauce. Grate over some cheese (Parmesan, or a thin layer of pizza cheese), then bake at 200°C, or in a toaster oven, until golden on top.",
+      "Out of the oven, grate the mullet roe evenly over the top. Finely chopped crisp bacon works instead."
+    ],
+    "zh": [
+      "蘆筍削去粗皮，與青花筍一同放入加了鹽和橄欖油的滾水中川燙約 1 分鐘，立刻撈起沖冷水降溫，再用紙巾粗略拭乾備用。",
+      "炒白醬：奶油和麵粉用中小火炒香，一邊攪拌一邊分次慢慢加入牛奶。白醬煮至濃稠後，加入少許雞粉和肉豆蔻調味。",
+      "蔬菜排入耐熱盤中，淋上白醬，磨上適量起司（推薦帕瑪森，或薄薄撒一些披薩用乳酪絲），以 200°C 烤箱或烤吐司機加熱至表面金黃。",
+      "出爐後在表面均勻磨上烏魚子，增添鮮味。也可改用切細煎脆的培根。"
+    ]
+  },
+  "stepImages": [
+    [
+      "media/asparagus-gratin-step-01.jpg"
+    ],
+    [
+      "media/asparagus-gratin-step-02.jpg"
+    ],
+    [
+      "media/asparagus-gratin-step-03.jpg"
+    ],
+    []
+  ],
+  "notes": {
+    "en": [
+      "The post gives the white sauce amounts (20 g butter, 1 tbsp flour, about 200 ml milk); the vegetable, cheese and mullet roe amounts are estimates."
+    ],
+    "zh": [
+      "原文註明白醬份量（奶油 20 克、麵粉 1 大匙、牛奶約 200 毫升）；蔬菜、起司和烏魚子的份量是估計。"
+    ]
+  }
+}
