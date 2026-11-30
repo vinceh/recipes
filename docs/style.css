@@ -176,3 +176,4 @@ html:not([data-lang]) .switch { display: none !important; }
 }
 .meta > span:nth-child(2) { white-space: nowrap; }
 .meta a { white-space: nowrap; }
+.method li img { display: block; width: 100%; height: auto; margin-top: 12px; }

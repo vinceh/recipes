@@ -65,6 +65,16 @@ function check(r, file) {
     if (typeof r.source.name !== 'string' || !r.source.name.trim()) fail(file, `source.name must be text`);
     if (r.source.url && !/^https?:\/\//.test(r.source.url)) fail(file, `source.url must start with http:// or https://`);
   }
+  if (r.stepImages != null) {
+    if (!Array.isArray(r.stepImages) || r.stepImages.length > r.steps.en.length || r.steps.en.length !== r.steps.zh.length)
+      fail(file, `stepImages must be a list with one entry per step, and both languages need the same number of steps`);
+    for (const list of r.stepImages) {
+      if (!Array.isArray(list)) fail(file, `each stepImages entry must be a list of pictures, [] for none`);
+      for (const img of list) {
+        if (!/^media\/[^/]+$/.test(img) || !fs.existsSync(path.join(out, img))) fail(file, `step picture is not in docs/: ${img}`);
+      }
+    }
+  }
   for (const name of ['video', 'poster']) {
     if (r[name] == null) continue;
     if (!/^media\/[^/]+$/.test(r[name])) fail(file, `${name} must be a file in media/, like media/${r.slug}.mp4`);
@@ -200,7 +210,10 @@ ${groups.join('\n')}
   });
 
   const method = bothIn('method', (l, attrs) => {
-    const steps = r.steps[l].map((s) => `<li>${esc(s)}</li>`);
+    const steps = r.steps[l].map((s, i) => {
+      const imgs = (r.stepImages?.[i] ?? []).map((src) => `<img src="${esc(src)}" alt="" loading="lazy">`).join('');
+      return `<li>${esc(s)}${imgs}</li>`;
+    });
     const notes = r.notes[l].length
       ? `\n<h2>${esc(UI.notes[l])}</h2>\n${r.notes[l].map((n) => `<p>${esc(n)}</p>`).join('\n')}`
       : '';

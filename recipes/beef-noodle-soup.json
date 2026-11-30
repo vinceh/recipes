@@ -354,5 +354,38 @@
       "沒有烤箱的話，牛骨可以用平底鍋煎或直接煮。豆瓣醬可用不辣的，沙茶醬可省略。",
       "每碗約需 500–600 毫升湯。"
     ]
-  }
+  },
+  "stepImages": [
+    [
+      "media/beef-noodle-soup-step-01.jpg"
+    ],
+    [
+      "media/beef-noodle-soup-step-02.jpg"
+    ],
+    [
+      "media/beef-noodle-soup-step-03.jpg",
+      "media/beef-noodle-soup-step-04.jpg"
+    ],
+    [
+      "media/beef-noodle-soup-step-05.jpg"
+    ],
+    [
+      "media/beef-noodle-soup-step-06.jpg"
+    ],
+    [
+      "media/beef-noodle-soup-step-07.jpg"
+    ],
+    [
+      "media/beef-noodle-soup-step-08.jpg",
+      "media/beef-noodle-soup-step-09.jpg"
+    ],
+    [
+      "media/beef-noodle-soup-step-10.jpg",
+      "media/beef-noodle-soup-step-11.jpg"
+    ],
+    [
+      "media/beef-noodle-soup-step-12.jpg"
+    ],
+    []
+  ]
 }
