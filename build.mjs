@@ -1,0 +1,247 @@
+#!/usr/bin/env node
+// Reads recipes/*.json and writes the site into docs/. Never touches docs/media/.
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = path.dirname(fileURLToPath(import.meta.url));
+const src = path.join(root, 'recipes');
+const out = path.join(root, 'docs');
+
+const LANGS = [
+  { key: 'en', tag: 'en' },
+  { key: 'zh', tag: 'zh-Hant' },
+];
+
+// The site's own words. Serves has no Chinese label: the value already says 人份.
+const UI = {
+  site: { en: 'Recipes', zh: '食譜' },
+  serves: { en: 'Serves', zh: '' },
+  ingredients: { en: 'Ingredients', zh: '材料' },
+  steps: { en: 'Steps', zh: '做法' },
+  notes: { en: 'Notes', zh: '備註' },
+  // The switch names the language it switches to.
+  other: { en: '中文', zh: 'English' },
+};
+
+const esc = (s) =>
+  String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+
+// Runs before the page draws so the other language never shows first.
+const SWITCH = `(function(){var d=document.documentElement,l;try{l=localStorage.getItem('lang')}catch(e){}
+if(l!=='en'&&l!=='zh')l=/^zh/i.test(navigator.language)?'zh':'en';
+function show(v){l=v;d.setAttribute('data-lang',v);d.lang=v==='zh'?'zh-Hant':'en';document.title=d.getAttribute('data-title-'+v)}
+show(l);
+document.addEventListener('click',function(e){if(e.target.closest('.switch')){show(l==='zh'?'en':'zh');try{localStorage.setItem('lang',l)}catch(e){}}})})()`;
+
+function fail(file, message) {
+  throw new Error(`${file}: ${message}`);
+}
+
+function check(r, file) {
+  const text = (v, name) => {
+    for (const { key } of LANGS) {
+      if (typeof v?.[key] !== 'string' || !v[key].trim()) fail(file, `${name}.${key} must be text`);
+    }
+  };
+  const list = (v, name, allowEmpty) => {
+    for (const { key } of LANGS) {
+      if (!Array.isArray(v?.[key]) || (!allowEmpty && !v[key].length)) fail(file, `${name}.${key} must be a list`);
+    }
+  };
+  if (r.slug !== path.basename(file, '.json')) fail(file, `slug must match the file name`);
+  if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(r.slug) || r.slug === 'index') fail(file, `slug must be lowercase words joined by hyphens, and not "index"`);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(r.added ?? '')) fail(file, `added must be a date like 2026-11-30`);
+  text(r.title, 'title');
+  text(r.serves, 'serves');
+  text(r.time, 'time');
+  list(r.ingredients, 'ingredients');
+  for (const { key } of LANGS) {
+    if (r.ingredients[key].some((g) => !Array.isArray(g?.items))) fail(file, `every group in ingredients.${key} needs an items list`);
+  }
+  list(r.steps, 'steps');
+  list(r.notes, 'notes', true);
+  if (r.source) {
+    if (typeof r.source.name !== 'string' || !r.source.name.trim()) fail(file, `source.name must be text`);
+    if (r.source.url && !/^https?:\/\//.test(r.source.url)) fail(file, `source.url must start with http:// or https://`);
+  }
+  for (const name of ['video', 'poster']) {
+    if (r[name] == null) continue;
+    if (!/^media\/[^/]+$/.test(r[name])) fail(file, `${name} must be a file in media/, like media/${r.slug}.mp4`);
+    if (!fs.existsSync(path.join(out, r[name]))) fail(file, `${name} is not in docs/: ${r[name]}`);
+  }
+}
+
+// Width and height of an mp4's picture, from its track header. Null for anything else.
+function videoSize(file) {
+  const fd = fs.openSync(file, 'r');
+  try {
+    const end = fs.fstatSync(fd).size;
+    const head = Buffer.alloc(16);
+    for (let at = 0; at + 8 <= end; ) {
+      fs.readSync(fd, head, 0, 16, at);
+      let size = head.readUInt32BE(0);
+      let skip = 8;
+      if (size === 1) [size, skip] = [Number(head.readBigUInt64BE(8)), 16];
+      if (size === 0) size = end - at;
+      if (size < skip) return null;
+      if (head.toString('latin1', 4, 8) === 'moov') {
+        const moov = Buffer.alloc(size - skip);
+        fs.readSync(fd, moov, 0, moov.length, at + skip);
+        for (const trak of boxes(moov, 'trak')) {
+          for (const tkhd of boxes(trak, 'tkhd')) {
+            // A track header ends with a 3x3 matrix, then width and height as 16.16 fixed point.
+            const n = tkhd.length;
+            const w = tkhd.readUInt32BE(n - 8) >>> 16;
+            const h = tkhd.readUInt32BE(n - 4) >>> 16;
+            if (!w || !h) continue; // a sound track
+            const sideways = tkhd.readInt32BE(n - 44) === 0 && tkhd.readInt32BE(n - 40) !== 0;
+            return sideways ? { w: h, h: w } : { w, h };
+          }
+        }
+        return null;
+      }
+      at += size;
+    }
+    return null;
+  } finally {
+    fs.closeSync(fd);
+  }
+}
+
+function* boxes(buf, type) {
+  for (let at = 0; at + 8 <= buf.length; ) {
+    const size = buf.readUInt32BE(at);
+    if (size < 8 || at + size > buf.length) return;
+    if (buf.toString('latin1', at + 4, at + 8) === type) yield buf.subarray(at + 8, at + size);
+    at += size;
+  }
+}
+
+// One element per language; the stylesheet shows the one the reader chose.
+const both = (render) => LANGS.map(({ key, tag }) => render(key, `class="${key}" lang="${tag}"`)).join(' ');
+const bothIn = (cls, render) =>
+  LANGS.map(({ key, tag }) => render(key, `class="${cls} ${key}" lang="${tag}"`)).join('\n');
+
+function page({ title, home, body }) {
+  const site = both((l, attrs) => `<span ${attrs}>${esc(UI.site[l])}</span>`);
+  return `<!doctype html>
+<html lang="en" data-title-en="${esc(title.en)}" data-title-zh="${esc(title.zh)}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title.en)}</title>
+<script>${SWITCH}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Libre+Baskerville:wght@400;700&family=Noto+Serif+TC:wght@400;600&family=Noto+Sans+TC:wght@300;400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+${home ? `<h1>${site}</h1>` : `<a href="./">${site}</a>`}
+<button class="switch" type="button">${LANGS.map(({ key }, i) => `<span class="${key}" lang="${LANGS[1 - i].tag}">${esc(UI.other[key])}</span>`).join('')}</button>
+</header>
+${body}
+</body>
+</html>
+`;
+}
+
+// Time and servings, the line under a title.
+function metaSpans(r, l) {
+  const serves = UI.serves[l] ? `${UI.serves[l]} ${r.serves[l]}` : r.serves[l];
+  return `<span>${esc(r.time[l])}</span><span>${esc(serves)}</span>`;
+}
+
+function indexPage(recipes) {
+  const rows = recipes.map((r) => {
+    const text = both((l, attrs) => `<span ${attrs}><span class="name">${esc(r.title[l])}</span><span class="meta">${metaSpans(r, l)}</span></span>`);
+    const img = r.poster ? `<img src="${esc(r.poster)}" alt="" loading="lazy">` : '<span class="blank"></span>';
+    return `<li><a href="${r.slug}.html">${img}${text}</a></li>`;
+  });
+  return page({ title: UI.site, home: true, body: `<ul class="index">\n${rows.join('\n')}\n</ul>` });
+}
+
+function recipePage(r) {
+  const size = r.video && path.extname(r.video) === '.mp4' ? videoSize(path.join(out, r.video)) : null;
+
+  const head = bothIn('head', (l, attrs) => {
+    const meta = [metaSpans(r, l)];
+    if (r.source) {
+      const name = esc(r.source.name);
+      meta.push(r.source.url ? `<a href="${esc(r.source.url)}">${name}</a>` : `<span>${name}</span>`);
+    }
+    return `<header ${attrs}>
+<h1>${esc(r.title[l])}</h1>
+<p class="meta">${meta.join('')}</p>
+</header>`;
+  });
+
+  const media = r.video
+    ? `<video controls playsinline preload="metadata" src="${esc(r.video)}"${r.poster ? ` poster="${esc(r.poster)}"` : ''}${size ? ` width="${size.w}" height="${size.h}"` : ''}></video>`
+    : r.poster
+      ? `<img class="photo" src="${esc(r.poster)}" alt="">`
+      : '';
+
+  const ingredients = bothIn('ingredients', (l, attrs) => {
+    const groups = r.ingredients[l].map((g) => {
+      const items = g.items.map((i) =>
+        /^[\d½¼¾⅓⅔]/.test(i.amount)
+          ? `<li><b>${esc(i.amount)}</b> ${esc(i.item)}</li>`
+          : `<li>${esc(i.item)}${l === 'zh' ? '，' : ', '}${esc(i.amount)}</li>`,
+      );
+      return `${g.name ? `<h3>${esc(g.name)}</h3>\n` : ''}<ul>\n${items.join('\n')}\n</ul>`;
+    });
+    return `<section ${attrs}>
+<h2 class="sr">${esc(UI.ingredients[l])}</h2>
+${groups.join('\n')}
+</section>`;
+  });
+
+  const method = bothIn('method', (l, attrs) => {
+    const steps = r.steps[l].map((s) => `<li>${esc(s)}</li>`);
+    const notes = r.notes[l].length
+      ? `\n<h2>${esc(UI.notes[l])}</h2>\n${r.notes[l].map((n) => `<p>${esc(n)}</p>`).join('\n')}`
+      : '';
+    return `<section ${attrs}>
+<h2 class="sr">${esc(UI.steps[l])}</h2>
+<ol>
+${steps.join('\n')}
+</ol>${notes}
+</section>`;
+  });
+
+  return page({
+    title: r.title,
+    body: ['<main class="recipe">', media, head, ingredients, method, '</main>'].filter(Boolean).join('\n'),
+  });
+}
+
+const files = fs.existsSync(src) ? fs.readdirSync(src).filter((f) => f.endsWith('.json')) : [];
+const recipes = files.map((f) => {
+  const file = path.join('recipes', f);
+  let r;
+  try {
+    r = JSON.parse(fs.readFileSync(path.join(src, f), 'utf8'));
+  } catch (e) {
+    fail(file, e.message);
+  }
+  check(r, file);
+  return r;
+});
+recipes.sort((a, b) => b.added.localeCompare(a.added) || a.slug.localeCompare(b.slug));
+
+fs.mkdirSync(out, { recursive: true });
+const pages = new Map([['index.html', indexPage(recipes)]]);
+for (const r of recipes) pages.set(`${r.slug}.html`, recipePage(r));
+
+// Pages of recipes that no longer exist go; nothing else in docs/ is removed.
+for (const f of fs.readdirSync(out)) {
+  if (f.endsWith('.html') && !pages.has(f)) fs.rmSync(path.join(out, f));
+}
+for (const [name, html] of pages) fs.writeFileSync(path.join(out, name), html);
+fs.copyFileSync(path.join(root, 'style.css'), path.join(out, 'style.css'));
+fs.writeFileSync(path.join(out, '.nojekyll'), '');
+
+console.log(`${recipes.length} recipes written to docs/`);

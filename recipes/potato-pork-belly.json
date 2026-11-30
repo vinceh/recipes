@@ -1,0 +1,166 @@
+{
+  "slug": "potato-pork-belly",
+  "added": "2026-11-30",
+  "title": {
+    "en": "Stir-fried Potatoes with Pork Belly",
+    "zh": "馬鈴薯炒三層肉"
+  },
+  "source": {
+    "name": "8Foodlab",
+    "url": "https://www.facebook.com/reel/1637174017424878"
+  },
+  "video": "media/potato-pork-belly.mp4",
+  "poster": "media/potato-pork-belly.jpg",
+  "serves": {
+    "en": "3–4",
+    "zh": "3–4 人份"
+  },
+  "time": {
+    "en": "30 min",
+    "zh": "30 分鐘"
+  },
+  "ingredients": {
+    "en": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "Potatoes",
+            "amount": "400 g"
+          },
+          {
+            "item": "Pork belly",
+            "amount": "500 g"
+          },
+          {
+            "item": "Garlic",
+            "amount": "40 g"
+          },
+          {
+            "item": "Shallots",
+            "amount": "40 g"
+          },
+          {
+            "item": "Dried chillies",
+            "amount": "5"
+          }
+        ]
+      },
+      {
+        "name": "Sauce",
+        "items": [
+          {
+            "item": "Light soy sauce",
+            "amount": "3 tbsp"
+          },
+          {
+            "item": "Oyster sauce",
+            "amount": "2 tbsp"
+          },
+          {
+            "item": "White pepper",
+            "amount": "a pinch"
+          },
+          {
+            "item": "Water",
+            "amount": "250 ml"
+          }
+        ]
+      },
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "Spring onion",
+            "amount": "to finish"
+          }
+        ]
+      }
+    ],
+    "zh": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "馬鈴薯",
+            "amount": "400 克"
+          },
+          {
+            "item": "三層肉",
+            "amount": "500 克"
+          },
+          {
+            "item": "蒜頭",
+            "amount": "40 克"
+          },
+          {
+            "item": "紅蔥頭",
+            "amount": "40 克"
+          },
+          {
+            "item": "乾辣椒",
+            "amount": "5 根"
+          }
+        ]
+      },
+      {
+        "name": "調味",
+        "items": [
+          {
+            "item": "生抽",
+            "amount": "3 湯匙"
+          },
+          {
+            "item": "蠔油",
+            "amount": "2 湯匙"
+          },
+          {
+            "item": "白胡椒粉",
+            "amount": "少許"
+          },
+          {
+            "item": "水",
+            "amount": "250 毫升"
+          }
+        ]
+      },
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "青蔥",
+            "amount": "最後撒上"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Cut the potatoes and pork belly into bite-sized cubes. Peel the garlic and shallots and leave them whole.",
+      "Heat a little oil in a pan and fry the potatoes until golden on the outside. Set them aside.",
+      "In the same pan, fry the pork belly until the fat renders and the edges turn golden. Set aside.",
+      "In a clay pot or wok, heat a little oil and fry the garlic, shallots and dried chillies until fragrant.",
+      "Add the pork belly and potatoes back in. Season with the light soy sauce, oyster sauce and white pepper and toss to coat.",
+      "Pour in the water, cover and simmer over medium-low heat until the potatoes are tender and the sauce has thickened and turned glossy, about 10–15 minutes. Stir once or twice.",
+      "Scatter over the chopped spring onion and serve with rice."
+    ],
+    "zh": [
+      "馬鈴薯和三層肉切成一口大小的塊。蒜頭和紅蔥頭去皮，整粒使用。",
+      "鍋中下少許油，把馬鈴薯煎至表面金黃，盛起備用。",
+      "原鍋下三層肉，煎至逼出油脂、邊緣金黃，盛起備用。",
+      "砂鍋或炒鍋下少許油，爆香蒜頭、紅蔥頭和乾辣椒。",
+      "放回三層肉和馬鈴薯，加入生抽、蠔油和白胡椒粉，拌炒均勻。",
+      "倒入清水，蓋上鍋蓋，中小火燜煮約 10–15 分鐘，至馬鈴薯變軟、醬汁收濃發亮，期間翻拌一兩次。",
+      "撒上蔥花，配白飯享用。"
+    ]
+  },
+  "notes": {
+    "en": [
+      "The video doesn’t give a simmering time; 10–15 minutes is an estimate. Go by the potatoes being tender and the sauce coating everything."
+    ],
+    "zh": [
+      "影片沒有註明燜煮時間，10–15 分鐘是估計，以馬鈴薯軟身、醬汁掛滿食材為準。"
+    ]
+  }
+}

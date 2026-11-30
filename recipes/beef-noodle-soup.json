@@ -1,0 +1,358 @@
+{
+  "slug": "beef-noodle-soup",
+  "added": "2026-11-30",
+  "title": {
+    "en": "Taiwanese Braised Beef Noodle Soup",
+    "zh": "紅燒牛肉麵"
+  },
+  "source": {
+    "name": "M Living",
+    "url": "https://mlivingblog.blogspot.com/2019/05/taiwanese-beef-noodle-soup.html"
+  },
+  "video": null,
+  "poster": "media/beef-noodle-soup.jpg",
+  "serves": {
+    "en": "6",
+    "zh": "6 人份"
+  },
+  "time": {
+    "en": "About 4 hr, with a pressure cooker for the stock",
+    "zh": "約 4 小時（高湯用壓力鍋）"
+  },
+  "ingredients": {
+    "en": [
+      {
+        "name": "Beef bone stock",
+        "items": [
+          {
+            "item": "Beef bones",
+            "amount": "1 kg"
+          },
+          {
+            "item": "Water",
+            "amount": "a little over 3.5 L"
+          },
+          {
+            "item": "Ginger, sliced",
+            "amount": "30 g"
+          },
+          {
+            "item": "Onion",
+            "amount": "1"
+          },
+          {
+            "item": "Bay leaves",
+            "amount": "2"
+          },
+          {
+            "item": "Black peppercorns",
+            "amount": "15"
+          }
+        ]
+      },
+      {
+        "name": "Braised beef",
+        "items": [
+          {
+            "item": "Beef (boneless short rib is best)",
+            "amount": "1.2 kg"
+          },
+          {
+            "item": "Tomatoes, peeled and cut into chunks",
+            "amount": "2"
+          },
+          {
+            "item": "Onion, thinly sliced",
+            "amount": "1"
+          },
+          {
+            "item": "Garlic, smashed",
+            "amount": "8 cloves"
+          },
+          {
+            "item": "Ginger",
+            "amount": "20 g"
+          },
+          {
+            "item": "Soy sauce",
+            "amount": "8 tbsp"
+          },
+          {
+            "item": "Rice wine",
+            "amount": "4 tbsp"
+          },
+          {
+            "item": "Sesame oil",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Spicy chilli bean paste",
+            "amount": "2 tbsp"
+          },
+          {
+            "item": "Sa cha sauce",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Rock sugar",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "White pepper",
+            "amount": "a little"
+          },
+          {
+            "item": "Beef bone stock",
+            "amount": "3.5 L"
+          },
+          {
+            "item": "Salt",
+            "amount": "to taste"
+          }
+        ]
+      },
+      {
+        "name": "Spice bag",
+        "items": [
+          {
+            "item": "Star anise",
+            "amount": "3"
+          },
+          {
+            "item": "Sichuan peppercorns",
+            "amount": "2 tsp"
+          },
+          {
+            "item": "Nutmeg, cracked",
+            "amount": "1"
+          },
+          {
+            "item": "Black cardamom, cracked",
+            "amount": "2"
+          },
+          {
+            "item": "Fennel seeds",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "Bay leaves",
+            "amount": "2"
+          },
+          {
+            "item": "Cassia bark",
+            "amount": "a finger’s length"
+          }
+        ]
+      },
+      {
+        "name": "To serve",
+        "items": [
+          {
+            "item": "Noodles",
+            "amount": "for 6"
+          },
+          {
+            "item": "Pickled mustard greens",
+            "amount": "to taste"
+          },
+          {
+            "item": "Spring onion",
+            "amount": "to taste"
+          },
+          {
+            "item": "Coriander",
+            "amount": "to taste"
+          }
+        ]
+      }
+    ],
+    "zh": [
+      {
+        "name": "牛骨高湯",
+        "items": [
+          {
+            "item": "牛骨",
+            "amount": "1000 克"
+          },
+          {
+            "item": "水",
+            "amount": "3500 毫升多一點"
+          },
+          {
+            "item": "薑片",
+            "amount": "30 克"
+          },
+          {
+            "item": "洋蔥",
+            "amount": "1 個"
+          },
+          {
+            "item": "月桂葉",
+            "amount": "2 片"
+          },
+          {
+            "item": "黑胡椒粒",
+            "amount": "15 粒"
+          }
+        ]
+      },
+      {
+        "name": "紅燒牛肉",
+        "items": [
+          {
+            "item": "牛肉（去骨牛小排最佳）",
+            "amount": "1200 克"
+          },
+          {
+            "item": "番茄，去皮切塊",
+            "amount": "2 個"
+          },
+          {
+            "item": "洋蔥，切細絲",
+            "amount": "1 個"
+          },
+          {
+            "item": "蒜頭，拍扁",
+            "amount": "8 瓣"
+          },
+          {
+            "item": "薑",
+            "amount": "20 克"
+          },
+          {
+            "item": "醬油",
+            "amount": "8 大匙"
+          },
+          {
+            "item": "米酒",
+            "amount": "4 大匙"
+          },
+          {
+            "item": "麻油",
+            "amount": "1 大匙"
+          },
+          {
+            "item": "辣豆瓣醬",
+            "amount": "2 大匙"
+          },
+          {
+            "item": "沙茶醬",
+            "amount": "1 大匙"
+          },
+          {
+            "item": "冰糖",
+            "amount": "1 大匙"
+          },
+          {
+            "item": "白胡椒粉",
+            "amount": "少許"
+          },
+          {
+            "item": "牛骨高湯",
+            "amount": "3500 毫升"
+          },
+          {
+            "item": "鹽",
+            "amount": "少許，視醬油鹹度"
+          }
+        ]
+      },
+      {
+        "name": "香料包",
+        "items": [
+          {
+            "item": "八角",
+            "amount": "3 顆"
+          },
+          {
+            "item": "花椒",
+            "amount": "2 小匙"
+          },
+          {
+            "item": "肉豆蔻，敲裂",
+            "amount": "1 顆"
+          },
+          {
+            "item": "草果，敲裂",
+            "amount": "2 顆"
+          },
+          {
+            "item": "小茴香",
+            "amount": "1 小匙"
+          },
+          {
+            "item": "月桂葉",
+            "amount": "2 片"
+          },
+          {
+            "item": "桂皮",
+            "amount": "手指長度"
+          }
+        ]
+      },
+      {
+        "name": "上桌",
+        "items": [
+          {
+            "item": "麵條",
+            "amount": "6 人份"
+          },
+          {
+            "item": "酸菜",
+            "amount": "適量"
+          },
+          {
+            "item": "蔥花",
+            "amount": "適量"
+          },
+          {
+            "item": "香菜",
+            "amount": "適量"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Stock: roast the bones, onion and ginger at 200°C (400°F) for 30 minutes.",
+      "Put them in a pot with the water, bay leaves and peppercorns. Cook for 1½ hours in a pressure cooker, or 5 hours in a regular pot. If too much boils off, top up with water to about 3.5 L.",
+      "Cut the beef into large pieces; they shrink as they cook. Put them in cold water, bring to the boil to draw out the blood, then rinse.",
+      "Dry-toast the spices in a pan until fragrant, then tie them in a cloth or tea bag.",
+      "Heat a little oil in a large pot and fry the ginger, onion and garlic until fragrant.",
+      "Add the beef and sear over high heat until browned.",
+      "Add the chilli bean paste and sa cha sauce and stir-fry, then add the soy sauce and let it sizzle.",
+      "Add the tomatoes, spice bag, white pepper, rock sugar, sesame oil and rice wine. Don’t add the stock yet. Cover and simmer on low for 45 minutes.",
+      "Pour in the stock, bring to the boil, then turn down and cook for another 45 minutes. Taste and add salt.",
+      "Cook the noodles until just short of done; they keep softening in the hot soup. Put them in bowls with the beef and very hot broth, and top with pickled mustard greens, spring onion and coriander."
+    ],
+    "zh": [
+      "高湯：牛骨、洋蔥和薑片放入烤箱，以 200°C（400°F）烤 30 分鐘。",
+      "放入鍋中，加水、月桂葉和黑胡椒粒。壓力鍋煮 1.5 小時，或一般鍋子煮 5 小時。水分蒸發太多的話，補水至約 3500 毫升。",
+      "牛肉切大塊（煮後會縮），冷水下鍋煮滾去血水，再沖洗乾淨。",
+      "香料乾鍋炒香，裝入棉布袋或茶包袋。",
+      "大鍋下少許油，爆香薑、洋蔥和蒜頭。",
+      "放入牛肉，大火煎至表面上色。",
+      "加入辣豆瓣醬和沙茶醬拌炒，再加入醬油嗆香。",
+      "加入番茄、香料包、白胡椒粉、冰糖、麻油和米酒，先不加高湯。蓋上鍋蓋，小火燉 45 分鐘。",
+      "倒入高湯煮滾，轉小火再煮 45 分鐘。試味後加鹽。",
+      "麵條煮到約九分熟（在熱湯中會繼續變軟）。碗中放入麵、牛肉和滾燙的湯，加上酸菜、蔥花和香菜。"
+    ]
+  },
+  "notes": {
+    "en": [
+      "Pickled mustard greens: soak for 10 minutes to draw out salt, squeeze dry and chop, then stir-fry with garlic and chilli and finish with a little sugar and sesame oil.",
+      "With fewer spices on hand, star anise, Sichuan peppercorns and black cardamom are enough.",
+      "You can stop after the first 45-minute braise and refrigerate. The stock can also be made ahead.",
+      "No oven? Sear the bones in a pan or boil them directly. Non-spicy bean paste works, and the sa cha sauce can be left out.",
+      "Each bowl takes 500–600 ml of broth."
+    ],
+    "zh": [
+      "酸菜：先泡水 10 分鐘去鹹，擠乾切碎，用蒜和辣椒炒香，最後加少許糖和麻油。",
+      "香料不齊全的話，用八角、花椒和草果即可。",
+      "可以在第一次燉 45 分鐘後先停下冷藏，高湯也可以預先做好。",
+      "沒有烤箱的話，牛骨可以用平底鍋煎或直接煮。豆瓣醬可用不辣的，沙茶醬可省略。",
+      "每碗約需 500–600 毫升湯。"
+    ]
+  }
+}

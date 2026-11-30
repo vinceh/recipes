@@ -1,0 +1,210 @@
+{
+  "slug": "potato-chicken-rice",
+  "added": "2026-11-30",
+  "title": {
+    "en": "Chicken and Potato Stew over Rice",
+    "zh": "馬鈴薯雞腿燴飯"
+  },
+  "source": {
+    "name": "柚子媽媽來上菜",
+    "url": "https://www.youtube.com/watch?v=pdaNrmbE7KQ"
+  },
+  "video": "media/potato-chicken-rice.mp4",
+  "poster": "media/potato-chicken-rice.jpg",
+  "serves": {
+    "en": "3–4",
+    "zh": "3–4 人份"
+  },
+  "time": {
+    "en": "40 min",
+    "zh": "40 分鐘"
+  },
+  "ingredients": {
+    "en": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "Boneless chicken thighs",
+            "amount": "2, about 400 g"
+          },
+          {
+            "item": "Potatoes",
+            "amount": "2, about 300 g"
+          },
+          {
+            "item": "Onion",
+            "amount": "¼, about 100 g"
+          },
+          {
+            "item": "Spring onion",
+            "amount": "1"
+          },
+          {
+            "item": "Ginger",
+            "amount": "5 slices"
+          },
+          {
+            "item": "Cake flour",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Salt",
+            "amount": "a little"
+          }
+        ]
+      },
+      {
+        "name": "Seasoning",
+        "items": [
+          {
+            "item": "Chilli bean paste (doubanjiang)",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Soy sauce",
+            "amount": "3 tbsp"
+          },
+          {
+            "item": "Rice wine",
+            "amount": "2 tbsp"
+          },
+          {
+            "item": "Sugar",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "Water",
+            "amount": "600 ml"
+          }
+        ]
+      },
+      {
+        "name": "Spices",
+        "items": [
+          {
+            "item": "Star anise",
+            "amount": "2"
+          },
+          {
+            "item": "Bay leaves",
+            "amount": "2"
+          },
+          {
+            "item": "Dried chillies",
+            "amount": "2"
+          }
+        ]
+      }
+    ],
+    "zh": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "去骨雞腿排",
+            "amount": "2 片，約 400 克"
+          },
+          {
+            "item": "馬鈴薯",
+            "amount": "2 顆，約 300 克"
+          },
+          {
+            "item": "洋蔥",
+            "amount": "¼ 顆，約 100 克"
+          },
+          {
+            "item": "蔥",
+            "amount": "1 支"
+          },
+          {
+            "item": "薑片",
+            "amount": "5 片"
+          },
+          {
+            "item": "低筋麵粉",
+            "amount": "1 大匙"
+          },
+          {
+            "item": "鹽",
+            "amount": "少許"
+          }
+        ]
+      },
+      {
+        "name": "調味料",
+        "items": [
+          {
+            "item": "豆瓣醬",
+            "amount": "1 大匙"
+          },
+          {
+            "item": "醬油",
+            "amount": "3 大匙"
+          },
+          {
+            "item": "米酒",
+            "amount": "2 大匙"
+          },
+          {
+            "item": "糖",
+            "amount": "1 茶匙"
+          },
+          {
+            "item": "水",
+            "amount": "600 毫升"
+          }
+        ]
+      },
+      {
+        "name": "辛香料",
+        "items": [
+          {
+            "item": "八角",
+            "amount": "2 顆"
+          },
+          {
+            "item": "月桂葉",
+            "amount": "2 片"
+          },
+          {
+            "item": "乾辣椒",
+            "amount": "2 條"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Peel the potatoes and cut them into chunks. Finely chop the onion and chop the spring onion.",
+      "Cut the chicken into pieces and sprinkle with a little salt, patting it in. Dust with the flour and toss gently so each piece has a thin coat. The flour keeps the chicken juicy and thickens the sauce later.",
+      "Heat the pot over medium heat, then turn it to low and add a little oil. Put the chicken in and leave it until the underside turns white and it releases from the pot by itself, then turn it. Once every side has changed colour, take it out.",
+      "In the same pot, fry the ginger and onion over low heat until the onion is translucent.",
+      "Add the spices and the chicken and stir-fry on low for 1 minute.",
+      "Add the chilli bean paste, soy sauce, sugar and rice wine and stir-fry on low for another minute.",
+      "Pour in the water, add the potatoes and stir well.",
+      "Cover and simmer on low for 20 minutes, until the potatoes are soft but still holding their shape.",
+      "Fish out the star anise, bay leaves and chillies. Scatter over the spring onion and serve over rice."
+    ],
+    "zh": [
+      "馬鈴薯去皮切塊，洋蔥切末，蔥切蔥花。",
+      "雞腿排切塊，撒少許鹽輕拍幫助吸收。撒上低筋麵粉輕輕抓勻，讓雞肉表面裹上一層薄粉。麵粉能鎖住雞肉水分，燉煮後的湯汁也會較香濃。",
+      "鍋子開中火預熱，轉小火後倒入少許油。雞肉下鍋，先不要翻動，等表面變白、自動跟鍋子分開再翻面。雞肉表面都變色就先起鍋。",
+      "原鍋放入薑片和洋蔥末，小火翻炒到洋蔥末變透明。",
+      "辛香料和雞肉下鍋，小火炒香 1 分鐘。",
+      "加入豆瓣醬、醬油、糖和米酒，小火再炒香 1 分鐘。",
+      "倒入水，放入馬鈴薯，攪拌均勻。",
+      "蓋上鍋蓋，小火燜煮 20 分鐘，至馬鈴薯鬆軟而不爛。",
+      "撈出辛香料，撒上蔥花，淋在白飯上享用。"
+    ]
+  },
+  "notes": {
+    "en": [
+      "The dried chillies are left whole, so they add aroma without heat."
+    ],
+    "zh": [
+      "乾辣椒沒有剪開不會辣，只有香氣。"
+    ]
+  }
+}

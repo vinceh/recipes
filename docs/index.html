@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" data-title-en="Recipes" data-title-zh="食譜">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recipes</title>
+<script>(function(){var d=document.documentElement,l;try{l=localStorage.getItem('lang')}catch(e){}
+if(l!=='en'&&l!=='zh')l=/^zh/i.test(navigator.language)?'zh':'en';
+function show(v){l=v;d.setAttribute('data-lang',v);d.lang=v==='zh'?'zh-Hant':'en';document.title=d.getAttribute('data-title-'+v)}
+show(l);
+document.addEventListener('click',function(e){if(e.target.closest('.switch')){show(l==='zh'?'en':'zh');try{localStorage.setItem('lang',l)}catch(e){}}})})()</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Libre+Baskerville:wght@400;700&family=Noto+Serif+TC:wght@400;600&family=Noto+Sans+TC:wght@300;400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+<h1><span class="en" lang="en">Recipes</span> <span class="zh" lang="zh-Hant">食譜</span></h1>
+<button class="switch" type="button"><span class="en" lang="zh-Hant">中文</span><span class="zh" lang="en">English</span></button>
+</header>
+<ul class="index">
+<li><a href="beef-noodle-soup.html"><img src="media/beef-noodle-soup.jpg" alt="" loading="lazy"><span class="en" lang="en"><span class="name">Taiwanese Braised Beef Noodle Soup</span><span class="meta"><span>About 4 hr, with a pressure cooker for the stock</span><span>Serves 6</span></span></span> <span class="zh" lang="zh-Hant"><span class="name">紅燒牛肉麵</span><span class="meta"><span>約 4 小時（高湯用壓力鍋）</span><span>6 人份</span></span></span></a></li>
+<li><a href="braised-pork-tofu.html"><img src="media/braised-pork-tofu.jpg" alt="" loading="lazy"><span class="en" lang="en"><span class="name">Braised Pork Belly with Tofu and Eggs</span><span class="meta"><span>2 hr, plus freezing the tofu overnight</span><span>Serves 4–6</span></span></span> <span class="zh" lang="zh-Hant"><span class="name">家常滷肉</span><span class="meta"><span>2 小時，豆乾需前一晚冷凍</span><span>4–6 人份</span></span></span></a></li>
+<li><a href="cabbage-pork.html"><img src="media/cabbage-pork.jpg" alt="" loading="lazy"><span class="en" lang="en"><span class="name">Napa Cabbage Braised with Pork</span><span class="meta"><span>15 min</span><span>Serves 2–3</span></span></span> <span class="zh" lang="zh-Hant"><span class="name">白菜熬肉</span><span class="meta"><span>15 分鐘</span><span>2–3 人份</span></span></span></a></li>
+<li><a href="potato-chicken-rice.html"><img src="media/potato-chicken-rice.jpg" alt="" loading="lazy"><span class="en" lang="en"><span class="name">Chicken and Potato Stew over Rice</span><span class="meta"><span>40 min</span><span>Serves 3–4</span></span></span> <span class="zh" lang="zh-Hant"><span class="name">馬鈴薯雞腿燴飯</span><span class="meta"><span>40 分鐘</span><span>3–4 人份</span></span></span></a></li>
+<li><a href="potato-pork-belly.html"><img src="media/potato-pork-belly.jpg" alt="" loading="lazy"><span class="en" lang="en"><span class="name">Stir-fried Potatoes with Pork Belly</span><span class="meta"><span>30 min</span><span>Serves 3–4</span></span></span> <span class="zh" lang="zh-Hant"><span class="name">馬鈴薯炒三層肉</span><span class="meta"><span>30 分鐘</span><span>3–4 人份</span></span></span></a></li>
+</ul>
+</body>
+</html>

@@ -1,0 +1,148 @@
+{
+  "slug": "cabbage-pork",
+  "added": "2026-11-30",
+  "title": {
+    "en": "Napa Cabbage Braised with Pork",
+    "zh": "白菜熬肉"
+  },
+  "source": {
+    "name": "小白Show厨艺",
+    "url": "https://www.facebook.com/reel/1476058984474628"
+  },
+  "video": "media/cabbage-pork.mp4",
+  "poster": "media/cabbage-pork.jpg",
+  "serves": {
+    "en": "2–3",
+    "zh": "2–3 人份"
+  },
+  "time": {
+    "en": "15 min",
+    "zh": "15 分鐘"
+  },
+  "ingredients": {
+    "en": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "Pork shoulder (collar), thinly sliced",
+            "amount": "300 g"
+          },
+          {
+            "item": "Napa cabbage",
+            "amount": "½ head, about 600 g"
+          },
+          {
+            "item": "Ginger",
+            "amount": "1 small piece"
+          },
+          {
+            "item": "Garlic",
+            "amount": "4 cloves"
+          },
+          {
+            "item": "Bird’s eye chillies",
+            "amount": "4–5"
+          }
+        ]
+      },
+      {
+        "name": "Seasoning",
+        "items": [
+          {
+            "item": "Soy sauce",
+            "amount": "2 tbsp"
+          },
+          {
+            "item": "Hot water",
+            "amount": "150 ml"
+          },
+          {
+            "item": "Salt",
+            "amount": "to taste"
+          },
+          {
+            "item": "Chicken powder",
+            "amount": "½ tsp"
+          }
+        ]
+      }
+    ],
+    "zh": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "梅花肉，切薄片",
+            "amount": "300 克"
+          },
+          {
+            "item": "白菜",
+            "amount": "半棵，約 600 克"
+          },
+          {
+            "item": "薑",
+            "amount": "1 小塊"
+          },
+          {
+            "item": "蒜頭",
+            "amount": "4 瓣"
+          },
+          {
+            "item": "小米辣",
+            "amount": "4–5 根"
+          }
+        ]
+      },
+      {
+        "name": "調味",
+        "items": [
+          {
+            "item": "醬油",
+            "amount": "2 湯匙"
+          },
+          {
+            "item": "熱水",
+            "amount": "150 毫升"
+          },
+          {
+            "item": "鹽",
+            "amount": "適量"
+          },
+          {
+            "item": "雞粉",
+            "amount": "½ 茶匙"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Slice the pork thinly. Cut the cabbage into large pieces. Slice the ginger and garlic and cut the chillies into rings.",
+      "Heat a little oil in a wok and stir-fry the pork until it changes colour.",
+      "Add the ginger, garlic and chillies and fry until fragrant.",
+      "Add the soy sauce and keep stir-frying until the pork takes on colour and smells fragrant.",
+      "Pour in the hot water and simmer for 2 minutes.",
+      "Add the cabbage and stir-fry until it just starts to soften.",
+      "Season with salt and chicken powder, then stir-fry over medium-low heat for 3–5 minutes until the cabbage is tender and has soaked up the sauce."
+    ],
+    "zh": [
+      "梅花肉切薄片，白菜切大塊，薑蒜切片，小米辣切圈。",
+      "鍋中下少許油，梅花肉炒至變色。",
+      "加入薑、蒜和小米辣炒香。",
+      "加入醬油，翻炒至肉上色、炒出香味。",
+      "加入熱水，燉煮 2 分鐘。",
+      "放入白菜，炒至斷生。",
+      "加鹽和雞粉調味，中小火翻炒 3–5 分鐘，至白菜軟身、吸滿湯汁。"
+    ]
+  },
+  "notes": {
+    "en": [
+      "The video gives no amounts; the ones here are estimates. Adjust the soy sauce and salt to taste."
+    ],
+    "zh": [
+      "影片沒有註明份量，以上份量是估計，醬油和鹽按口味增減。"
+    ]
+  }
+}
