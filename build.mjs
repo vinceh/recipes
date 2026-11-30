@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 // Reads recipes/*.json and writes the site into docs/. Never touches docs/media/.
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -183,6 +184,9 @@ const both = (render) => LANGS.map(({ key, tag }) => render(key, `class="${key}"
 const bothIn = (cls, render) =>
   LANGS.map(({ key, tag }) => render(key, `class="${cls} ${key}" lang="${tag}"`)).join('\n');
 
+// Browsers keep GitHub Pages files for up to 10 minutes; a changed stylesheet gets a new address so it is never stale.
+const CSS_VERSION = crypto.createHash('sha1').update(fs.readFileSync(path.join(root, 'style.css'))).digest('hex').slice(0, 8);
+
 function page({ title, home, body }) {
   const site = both((l, attrs) => `<span ${attrs}>${esc(UI.site[l])}</span>`);
   return `<!doctype html>
@@ -195,7 +199,7 @@ function page({ title, home, body }) {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Libre+Baskerville:wght@400;700&family=Noto+Serif+TC:wght@400;600&family=Noto+Sans+TC:wght@300;400&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=${CSS_VERSION}">
 </head>
 <body>
 <header class="top">
