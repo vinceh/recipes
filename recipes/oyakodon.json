@@ -1,0 +1,170 @@
+{
+  "slug": "oyakodon",
+  "added": "2026-11-30",
+  "title": {
+    "en": "Oyakodon (Chicken and Egg Rice Bowl)",
+    "zh": "親子丼"
+  },
+  "video": null,
+  "poster": null,
+  "serves": {
+    "en": "1",
+    "zh": "1 人份"
+  },
+  "time": {
+    "en": "20 min",
+    "zh": "20 分鐘"
+  },
+  "ingredients": {
+    "en": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "Boneless, skinless chicken thigh",
+            "amount": "140 g"
+          },
+          {
+            "item": "Sake, for marinating",
+            "amount": "7.5 ml (½ tbsp)"
+          },
+          {
+            "item": "Onion, sliced lengthwise about 6 mm wide",
+            "amount": "¼"
+          },
+          {
+            "item": "Large eggs, at room temperature",
+            "amount": "2"
+          },
+          {
+            "item": "Mitsuba or green onion, chopped",
+            "amount": "2 sprigs"
+          }
+        ]
+      },
+      {
+        "name": "Seasoning",
+        "items": [
+          {
+            "item": "Dashi",
+            "amount": "60 ml"
+          },
+          {
+            "item": "Soy sauce",
+            "amount": "15 ml"
+          },
+          {
+            "item": "Mirin",
+            "amount": "15 ml"
+          },
+          {
+            "item": "Sugar",
+            "amount": "5 ml (1 tsp)"
+          }
+        ]
+      },
+      {
+        "name": "To serve",
+        "items": [
+          {
+            "item": "Cooked Japanese short-grain rice",
+            "amount": "250 g (about 400 ml)"
+          },
+          {
+            "item": "Shichimi togarashi",
+            "amount": "optional"
+          }
+        ]
+      }
+    ],
+    "zh": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "去骨去皮雞腿肉",
+            "amount": "140 克"
+          },
+          {
+            "item": "清酒（醃雞用）",
+            "amount": "7.5 毫升（½ 湯匙）"
+          },
+          {
+            "item": "洋蔥，順紋切約 6 毫米寬",
+            "amount": "¼ 個"
+          },
+          {
+            "item": "大雞蛋，室溫",
+            "amount": "2 顆"
+          },
+          {
+            "item": "鴨兒芹或青蔥，切碎",
+            "amount": "2 枝"
+          }
+        ]
+      },
+      {
+        "name": "調味",
+        "items": [
+          {
+            "item": "日式高湯",
+            "amount": "60 毫升"
+          },
+          {
+            "item": "醬油",
+            "amount": "15 毫升"
+          },
+          {
+            "item": "味醂",
+            "amount": "15 毫升"
+          },
+          {
+            "item": "糖",
+            "amount": "5 毫升（1 茶匙）"
+          }
+        ]
+      },
+      {
+        "name": "上桌",
+        "items": [
+          {
+            "item": "煮好的日本短米飯",
+            "amount": "250 克（約 400 毫升）"
+          },
+          {
+            "item": "七味粉",
+            "amount": "隨意"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Mix the seasoning: stir the dashi, soy sauce, mirin and sugar together until the sugar dissolves.",
+      "Trim the fat from the chicken and cut it into 2 cm pieces with angled slicing cuts (sogigiri). Sprinkle with the sake and leave for 5 minutes.",
+      "Crack the eggs into a bowl and use chopsticks to cut through the whites 5–6 times into smaller clumps. Don’t whisk; keep the marbled look.",
+      "Lay the onion in a single layer in the oyakodon pan. Pour the seasoning over; it should just cover the onion. Bring to a simmer over medium heat.",
+      "Spread the chicken evenly over the onion. Turn the heat to medium-low and cook uncovered for 4 minutes, turning halfway, until the chicken is no longer pink.",
+      "Raise the heat to medium until it simmers. Drizzle two-thirds of the egg (mostly the whites) in a circle over the chicken, avoiding the edges.",
+      "When that egg is just set but still runny, add the rest (mostly the yolks) to the centre and edges. Scatter the mitsuba on top.",
+      "Cook until the eggs are as done as you like. Use the lid only if they won’t set or you want them fully cooked.",
+      "Slide everything from the pan onto the rice and spoon over the sauce. Add shichimi togarashi if you like."
+    ],
+    "zh": [
+      "調味汁：把高湯、醬油、味醂和糖拌勻，至糖溶化。",
+      "雞腿肉去掉多餘脂肪，用斜刀片切（削ぎ切り）成 2 公分的塊，撒上清酒，靜置 5 分鐘。",
+      "雞蛋打入碗中，用筷子把蛋白切開 5–6 次成小塊。不要打勻，保留大理石紋路。",
+      "洋蔥平鋪一層在親子丼鍋裡，倒入調味汁，剛好蓋過洋蔥。中火煮至微滾。",
+      "把雞肉平均鋪在洋蔥上，轉中小火，不加蓋煮 4 分鐘，中途翻面，煮到雞肉不再呈粉紅色。",
+      "轉回中火至微滾，將三分之二的蛋液（多為蛋白）繞圈淋在雞肉上，避開鍋邊。",
+      "蛋液剛凝固但仍流動時，把剩下三分之一（多為蛋黃）淋在中間和鍋邊，放上鴨兒芹。",
+      "煮到喜歡的熟度。蛋不凝固或想全熟時才蓋上鍋蓋。",
+      "把鍋中所有材料滑到白飯上，淋上鍋中醬汁。喜歡的話撒上七味粉。"
+    ]
+  },
+  "notes": {
+    "en": [],
+    "zh": []
+  }
+}
