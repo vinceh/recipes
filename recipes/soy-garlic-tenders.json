@@ -1,0 +1,405 @@
+{
+  "slug": "soy-garlic-tenders",
+  "added": "2026-12-02",
+  "title": {
+    "en": "Soy Garlic Fried Chicken Tenders",
+    "zh": "醬油蒜香炸雞柳"
+  },
+  "source": {
+    "name": "Zach Choi ASMR",
+    "url": "https://www.facebook.com/watch/?v=1856373749124741"
+  },
+  "video": "media/soy-garlic-tenders.mp4",
+  "poster": "media/soy-garlic-tenders.jpg",
+  "serves": {
+    "en": "4",
+    "zh": "4 人份"
+  },
+  "portions": 4,
+  "time": {
+    "en": "1 hr, including marinating",
+    "zh": "1 小時（含醃製）"
+  },
+  "minutes": 60,
+  "tags": {
+    "cuisine": [
+      "korean"
+    ],
+    "main": [
+      "chicken"
+    ],
+    "type": [
+      "fried"
+    ]
+  },
+  "ingredients": {
+    "en": [
+      {
+        "name": "Chicken and marinade",
+        "items": [
+          {
+            "item": "Chicken tenders",
+            "amount": "450 g"
+          },
+          {
+            "item": "Buttermilk",
+            "amount": "360 ml"
+          },
+          {
+            "item": "Lemon juice",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Soy sauce",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Garlic powder",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "Onion powder",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "Ginger powder",
+            "amount": "½ tsp"
+          },
+          {
+            "item": "Black pepper",
+            "amount": "¼ tsp"
+          },
+          {
+            "item": "Salt",
+            "amount": "to taste"
+          }
+        ]
+      },
+      {
+        "name": "Breading",
+        "items": [
+          {
+            "item": "Flour",
+            "amount": "220 g"
+          },
+          {
+            "item": "Cornstarch",
+            "amount": "30 g"
+          },
+          {
+            "item": "Baking powder",
+            "amount": "1½ tbsp"
+          },
+          {
+            "item": "Garlic powder",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "Onion powder",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "Black pepper",
+            "amount": "¼ tsp"
+          },
+          {
+            "item": "Salt",
+            "amount": "to taste"
+          },
+          {
+            "item": "Neutral oil",
+            "amount": "for frying"
+          }
+        ]
+      },
+      {
+        "name": "Soy garlic glaze",
+        "items": [
+          {
+            "item": "Low-sodium soy sauce",
+            "amount": "120 ml"
+          },
+          {
+            "item": "Butter",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Dark brown sugar",
+            "amount": "50 g"
+          },
+          {
+            "item": "Mirin",
+            "amount": "60 ml"
+          },
+          {
+            "item": "Honey",
+            "amount": "2 tbsp"
+          },
+          {
+            "item": "Rice vinegar",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Sesame oil",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Garlic, minced",
+            "amount": "6 cloves"
+          },
+          {
+            "item": "Ginger, grated",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "Black pepper",
+            "amount": "½ tsp"
+          },
+          {
+            "item": "Cornstarch, mixed with 2 tbsp cold water",
+            "amount": "1 tbsp"
+          }
+        ]
+      },
+      {
+        "name": "Garlic sesame dip",
+        "items": [
+          {
+            "item": "Mayonnaise",
+            "amount": "120 ml"
+          },
+          {
+            "item": "Sour cream",
+            "amount": "60 ml"
+          },
+          {
+            "item": "Buttermilk",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Garlic powder",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "Toasted sesame oil",
+            "amount": "½ tsp"
+          },
+          {
+            "item": "Toasted sesame seeds",
+            "amount": "½ tsp"
+          },
+          {
+            "item": "Black pepper",
+            "amount": "½ tsp"
+          },
+          {
+            "item": "Lemon juice",
+            "amount": "¾ tsp"
+          },
+          {
+            "item": "Salt",
+            "amount": "to taste"
+          }
+        ]
+      }
+    ],
+    "zh": [
+      {
+        "name": "雞肉和醃料",
+        "items": [
+          {
+            "item": "雞柳",
+            "amount": "450 克"
+          },
+          {
+            "item": "白脫牛奶（buttermilk）",
+            "amount": "360 毫升"
+          },
+          {
+            "item": "檸檬汁",
+            "amount": "1 湯匙"
+          },
+          {
+            "item": "醬油",
+            "amount": "1 湯匙"
+          },
+          {
+            "item": "蒜粉",
+            "amount": "1 茶匙"
+          },
+          {
+            "item": "洋蔥粉",
+            "amount": "1 茶匙"
+          },
+          {
+            "item": "薑粉",
+            "amount": "½ 茶匙"
+          },
+          {
+            "item": "黑胡椒",
+            "amount": "¼ 茶匙"
+          },
+          {
+            "item": "鹽",
+            "amount": "適量"
+          }
+        ]
+      },
+      {
+        "name": "裹粉",
+        "items": [
+          {
+            "item": "麵粉",
+            "amount": "220 克"
+          },
+          {
+            "item": "玉米澱粉",
+            "amount": "30 克"
+          },
+          {
+            "item": "泡打粉",
+            "amount": "1½ 湯匙"
+          },
+          {
+            "item": "蒜粉",
+            "amount": "1 茶匙"
+          },
+          {
+            "item": "洋蔥粉",
+            "amount": "1 茶匙"
+          },
+          {
+            "item": "黑胡椒",
+            "amount": "¼ 茶匙"
+          },
+          {
+            "item": "鹽",
+            "amount": "適量"
+          },
+          {
+            "item": "炸油",
+            "amount": "適量"
+          }
+        ]
+      },
+      {
+        "name": "醬油蒜香醬",
+        "items": [
+          {
+            "item": "低鈉醬油",
+            "amount": "120 毫升"
+          },
+          {
+            "item": "奶油",
+            "amount": "1 湯匙"
+          },
+          {
+            "item": "黑糖",
+            "amount": "50 克"
+          },
+          {
+            "item": "味醂",
+            "amount": "60 毫升"
+          },
+          {
+            "item": "蜂蜜",
+            "amount": "2 湯匙"
+          },
+          {
+            "item": "米醋",
+            "amount": "1 湯匙"
+          },
+          {
+            "item": "麻油",
+            "amount": "1 湯匙"
+          },
+          {
+            "item": "蒜末",
+            "amount": "6 瓣"
+          },
+          {
+            "item": "薑泥",
+            "amount": "1 茶匙"
+          },
+          {
+            "item": "黑胡椒",
+            "amount": "½ 茶匙"
+          },
+          {
+            "item": "玉米澱粉，加 2 湯匙冷水調勻",
+            "amount": "1 湯匙"
+          }
+        ]
+      },
+      {
+        "name": "蒜香芝麻沾醬",
+        "items": [
+          {
+            "item": "美乃滋",
+            "amount": "120 毫升"
+          },
+          {
+            "item": "酸奶油",
+            "amount": "60 毫升"
+          },
+          {
+            "item": "白脫牛奶",
+            "amount": "1 湯匙"
+          },
+          {
+            "item": "蒜粉",
+            "amount": "1 茶匙"
+          },
+          {
+            "item": "烘焙芝麻油",
+            "amount": "½ 茶匙"
+          },
+          {
+            "item": "烘焙白芝麻",
+            "amount": "½ 茶匙"
+          },
+          {
+            "item": "黑胡椒",
+            "amount": "½ 茶匙"
+          },
+          {
+            "item": "檸檬汁",
+            "amount": "¾ 茶匙"
+          },
+          {
+            "item": "鹽",
+            "amount": "適量"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Marinate: whisk the buttermilk, lemon juice, soy sauce, garlic powder, onion powder, ginger powder, pepper and salt. Submerge the tenders, cover and chill for 30 minutes.",
+      "Breading: whisk the flour, cornstarch, baking powder and spices together in a dish.",
+      "Glaze: in a saucepan over medium heat, simmer the soy sauce, butter, brown sugar, mirin, honey, rice vinegar, sesame oil, garlic, ginger and pepper. Stir in the cornstarch slurry and simmer 2–3 minutes until thick.",
+      "Coat each tender lightly in the flour, dip it back in the buttermilk, then coat in flour again, pressing it on firmly to keep the shape. Rest on a wire rack for 10–15 minutes.",
+      "Fry in oil at 175°C for 4–6 minutes, until the inside reaches 74°C. Drain.",
+      "Whisk the dip ingredients until smooth.",
+      "Toss the tenders in the glaze and serve hot with the cold dip."
+    ],
+    "zh": [
+      "醃製：把白脫牛奶、檸檬汁、醬油、蒜粉、洋蔥粉、薑粉、黑胡椒和鹽拌勻，放入雞柳完全浸泡，蓋好冷藏 30 分鐘。",
+      "裹粉：麵粉、玉米澱粉、泡打粉和香料在盤中拌勻。",
+      "醬汁：小鍋中火，放入醬油、奶油、黑糖、味醂、蜂蜜、米醋、麻油、蒜末、薑泥和黑胡椒煮滾，拌入玉米澱粉水，再煮 2–3 分鐘至濃稠。",
+      "雞柳先薄薄裹一層粉，再沾一次白脫牛奶，然後再裹粉，用手握緊固定形狀。放在網架上靜置 10–15 分鐘。",
+      "油溫 175°C，炸 4–6 分鐘，至中心溫度達 74°C，瀝油。",
+      "沾醬材料拌勻至滑順。",
+      "雞柳裹上醬汁，趁熱配冰涼沾醬享用。"
+    ]
+  },
+  "notes": {
+    "en": [
+      "The recipe is in US measures; converted here (1 lb chicken, 1½ cups buttermilk, 1¾ cups flour, ¼ cup cornstarch, ½ cup soy sauce, ¼ cup each brown sugar and mirin, ½ cup mayo, ¼ cup sour cream; oil 350°F, chicken to 165°F)."
+    ],
+    "zh": [
+      "原文為美式份量，已換算（雞柳 1 磅、白脫牛奶 1½ 杯、麵粉 1¾ 杯、玉米澱粉 ¼ 杯、醬油 ½ 杯、黑糖和味醂各 ¼ 杯、美乃滋 ½ 杯、酸奶油 ¼ 杯；油溫 350°F，雞肉中心 165°F）。"
+    ]
+  }
+}
