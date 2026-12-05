@@ -1,0 +1,133 @@
+{
+  "slug": "refried-beans",
+  "added": "2026-12-06",
+  "title": {
+    "en": "Refried Beans (Frijoles Refritos)",
+    "zh": "墨西哥炒豆泥"
+  },
+  "source": {
+    "name": "Jose El Cook × The Plant Slant",
+    "url": "https://www.youtube.com/shorts/Pi7uZk_Zkro"
+  },
+  "video": "media/refried-beans.mp4",
+  "poster": "media/refried-beans.jpg",
+  "serves": {
+    "en": "4–6",
+    "zh": "4–6 人份"
+  },
+  "portions": 4,
+  "time": {
+    "en": "20 min",
+    "zh": "20 分鐘"
+  },
+  "minutes": 20,
+  "tags": {
+    "cuisine": [
+      "mexican"
+    ],
+    "main": [
+      "beans"
+    ],
+    "type": [
+      "side"
+    ]
+  },
+  "ingredients": {
+    "en": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "Canned pinto beans, drained",
+            "amount": "3 cans, about 440 g each"
+          },
+          {
+            "item": "Stock",
+            "amount": "240 ml"
+          },
+          {
+            "item": "Lard (or vegetable shortening)",
+            "amount": "2 tbsp"
+          },
+          {
+            "item": "Onion, finely chopped",
+            "amount": "1 small"
+          },
+          {
+            "item": "Garlic paste",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Ground cumin",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "Salt",
+            "amount": "to taste"
+          }
+        ]
+      }
+    ],
+    "zh": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "罐頭斑豆，瀝乾",
+            "amount": "3 罐，每罐約 440 克"
+          },
+          {
+            "item": "高湯",
+            "amount": "240 毫升"
+          },
+          {
+            "item": "豬油（或植物起酥油）",
+            "amount": "2 湯匙"
+          },
+          {
+            "item": "洋蔥，切碎",
+            "amount": "1 小個"
+          },
+          {
+            "item": "蒜泥",
+            "amount": "1 湯匙"
+          },
+          {
+            "item": "孜然粉",
+            "amount": "1 茶匙"
+          },
+          {
+            "item": "鹽",
+            "amount": "適量"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Drain the beans and put them in a blender with the stock. Blend until smooth. It will look loose, but it thickens as it cooks.",
+      "Melt the lard in a wide pan over medium heat. Add the onion and cook for about 2 minutes, until translucent.",
+      "Add the garlic paste and the cumin and stir briefly so the cumin blooms in the fat.",
+      "Pour in the blended beans and simmer gently, stirring, until thick. Season with salt.",
+      "Serve with tortilla chips, or on the side with eggs for breakfast."
+    ],
+    "zh": [
+      "豆子瀝乾，和高湯一起放入攪拌機打成滑順的泥。看起來會很稀，煮的時候會變稠。",
+      "寬鍋中火融化豬油，放入洋蔥炒約 2 分鐘，至透明。",
+      "加入蒜泥和孜然粉略炒，讓孜然在油裡爆香。",
+      "倒入豆泥，小火慢煮並不停攪拌，煮到變稠，加鹽調味。",
+      "配玉米片，或當早餐配蛋。"
+    ]
+  },
+  "notes": {
+    "en": [
+      "Jose uses lard and his own seafood stock. Liam made it with vegetable shortening and vegetable bouillon, which makes it vegan.",
+      "The video gives no amounts except 3 cans of beans; the rest are estimates."
+    ],
+    "zh": [
+      "Jose 用豬油和自製海鮮高湯。Liam 用植物起酥油和蔬菜高湯做，就是全素版。",
+      "影片只說了 3 罐豆子，其餘份量是估計。"
+    ]
+  }
+}

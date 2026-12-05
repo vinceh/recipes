@@ -54,6 +54,7 @@ const TAGS = {
       vietnamese: { en: 'Vietnamese', zh: '越式' },
       indian: { en: 'Indian', zh: '印度' },
       western: { en: 'Western', zh: '西式' },
+      mexican: { en: 'Mexican', zh: '墨西哥' },
     },
   },
   main: {
@@ -66,6 +67,7 @@ const TAGS = {
       seafood: { en: 'Seafood', zh: '海鮮' },
       'tofu-egg': { en: 'Tofu & egg', zh: '豆腐・蛋' },
       vegetables: { en: 'Vegetables', zh: '蔬菜' },
+      beans: { en: 'Beans', zh: '豆類' },
     },
   },
   type: {
@@ -78,6 +80,7 @@ const TAGS = {
       fried: { en: 'Fried', zh: '炸物' },
       curry: { en: 'Curry', zh: '咖哩' },
       baked: { en: 'Baked', zh: '焗烤' },
+      side: { en: 'Side', zh: '配菜' },
     },
   },
   time: {
