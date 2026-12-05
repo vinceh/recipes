@@ -1,0 +1,182 @@
+{
+  "slug": "chotto-hamburg",
+  "added": "2026-12-05",
+  "title": {
+    "en": "Yoshoku Hamburg Steak with Demi-glace and Fried Egg",
+    "zh": "洋食屋漢堡排（目玉燒）"
+  },
+  "source": {
+    "name": "洋食バル ちょーと亭（Udon Soba Tokyo）",
+    "url": "https://www.youtube.com/watch?v=pFyN48J2Glo"
+  },
+  "video": "media/chotto-hamburg.mp4",
+  "poster": "media/chotto-hamburg.jpg",
+  "serves": {
+    "en": "4",
+    "zh": "4 人份"
+  },
+  "portions": 4,
+  "time": {
+    "en": "50 min",
+    "zh": "50 分鐘"
+  },
+  "minutes": 50,
+  "tags": {
+    "cuisine": [
+      "japanese"
+    ],
+    "main": [
+      "beef",
+      "pork"
+    ],
+    "type": [
+      "baked"
+    ]
+  },
+  "ingredients": {
+    "en": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "Mixed minced beef and pork (about 7:3)",
+            "amount": "600 g"
+          },
+          {
+            "item": "Onion, finely chopped",
+            "amount": "1 large, about 250 g"
+          },
+          {
+            "item": "Panko",
+            "amount": "40 g"
+          },
+          {
+            "item": "Milk",
+            "amount": "3 tbsp"
+          },
+          {
+            "item": "Eggs",
+            "amount": "2"
+          },
+          {
+            "item": "Salt",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "Black pepper, freshly ground",
+            "amount": "½ tsp"
+          },
+          {
+            "item": "Ground nutmeg or allspice",
+            "amount": "½ tsp"
+          },
+          {
+            "item": "Oil",
+            "amount": "2 tbsp"
+          }
+        ]
+      },
+      {
+        "name": "To serve",
+        "items": [
+          {
+            "item": "Demi-glace sauce",
+            "amount": "240 ml"
+          },
+          {
+            "item": "Eggs, fried sunny side up",
+            "amount": "4"
+          }
+        ]
+      }
+    ],
+    "zh": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "牛豬混合絞肉（約 7:3）",
+            "amount": "600 克"
+          },
+          {
+            "item": "洋蔥，切末",
+            "amount": "1 大顆，約 250 克"
+          },
+          {
+            "item": "麵包粉",
+            "amount": "40 克"
+          },
+          {
+            "item": "牛奶",
+            "amount": "3 湯匙"
+          },
+          {
+            "item": "雞蛋",
+            "amount": "2 顆"
+          },
+          {
+            "item": "鹽",
+            "amount": "1 茶匙"
+          },
+          {
+            "item": "現磨黑胡椒",
+            "amount": "½ 茶匙"
+          },
+          {
+            "item": "肉豆蔻粉或多香果粉",
+            "amount": "½ 茶匙"
+          },
+          {
+            "item": "油",
+            "amount": "2 湯匙"
+          }
+        ]
+      },
+      {
+        "name": "上桌",
+        "items": [
+          {
+            "item": "多蜜醬（demi-glace）",
+            "amount": "240 毫升"
+          },
+          {
+            "item": "荷包蛋（單面煎）",
+            "amount": "4 顆"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Fry the onion in 1 tbsp oil over medium heat, stirring often, until golden, 12–13 minutes. Let it cool completely.",
+      "Soak the panko in the milk.",
+      "Put the mince in a bowl and season it with the salt, freshly ground pepper and the nutmeg or allspice.",
+      "Add the cooled onion, the soaked panko and the eggs. Knead by hand until the mixture is sticky and very soft.",
+      "Divide into 4. Toss each portion between your palms 7–8 times to push out the air, shape into a thick oval and press a light dent in the middle.",
+      "Heat 1 tbsp oil in a frying pan over medium-high heat and sear the patties until well browned on both sides, 2–3 minutes a side.",
+      "Move them to a baking tray lined with parchment and bake at 180°C for about 15 minutes, until the juices run clear.",
+      "Plate each hamburg, pour over warm demi-glace and top with a fried egg."
+    ],
+    "zh": [
+      "洋蔥末用 1 湯匙油中火炒，期間常翻動，炒到金黃，約 12–13 分鐘，完全放涼。",
+      "麵包粉泡入牛奶。",
+      "絞肉放入大碗，加鹽、現磨黑胡椒和肉豆蔻粉（或多香果粉）。",
+      "加入放涼的洋蔥、泡好的麵包粉和雞蛋，用手揉到肉餡出黏性、非常柔軟。",
+      "分成 4 份，每份在兩手間拋接 7–8 次擠出空氣，整成厚橢圓形，中間輕壓出凹槽。",
+      "平底鍋加 1 湯匙油，中大火把漢堡排兩面煎到上色，每面 2–3 分鐘。",
+      "移到鋪了烘焙紙的烤盤，180°C 烤約 15 分鐘，至流出的肉汁清澈。",
+      "盛盤，淋上熱多蜜醬，放上荷包蛋。"
+    ]
+  },
+  "notes": {
+    "en": [
+      "Studied from a documentary of ちょーと亭 in Ebaramachi, Tokyo; she gives no amounts. The amounts here are estimates based on standard yoshoku hamburg recipes (Orange Page: 400 g mince, 1 onion, ½ cup panko, 3 tbsp milk, 1 egg, 1 tsp salt). She makes her own demi-glace; a good store-bought one works.",
+      "Her spice comes from a GABAN professional tin; the label isn’t readable, but the colour fits ground nutmeg or allspice, the two classic hamburg spices."
+    ],
+    "zh": [
+      "內容取自東京荏原町「ちょーと亭」的紀錄影片，影片沒有份量，以上份量參考一般洋食漢堡排食譜估計（Orange Page：絞肉 400 克、洋蔥 1 顆、麵包粉 ½ 杯、牛奶 3 湯匙、雞蛋 1 顆、鹽 1 茶匙）。店主自製多蜜醬，用市售的也可以。",
+      "她用的香料來自 GABAN 業務用鐵罐，標籤看不清楚，從顏色判斷應是肉豆蔻粉或多香果粉，這兩種都是漢堡排的經典香料。"
+    ]
+  }
+}

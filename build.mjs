@@ -51,6 +51,7 @@ const TAGS = {
       chinese: { en: 'Chinese', zh: '中式' },
       japanese: { en: 'Japanese', zh: '日式' },
       korean: { en: 'Korean', zh: '韓式' },
+      vietnamese: { en: 'Vietnamese', zh: '越式' },
       indian: { en: 'Indian', zh: '印度' },
       western: { en: 'Western', zh: '西式' },
     },

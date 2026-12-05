@@ -1,0 +1,305 @@
+{
+  "slug": "pho-bo",
+  "added": "2026-12-05",
+  "title": {
+    "en": "Vietnamese Beef Pho (Phở Bò)",
+    "zh": "越南牛肉河粉"
+  },
+  "source": {
+    "name": "R Yen 阿元",
+    "url": "https://www.instagram.com/_yen075/"
+  },
+  "video": null,
+  "poster": "media/pho-bo.jpg",
+  "serves": {
+    "en": "2–3",
+    "zh": "2–3 人份"
+  },
+  "portions": 2,
+  "time": {
+    "en": "About 4½ hr",
+    "zh": "約 4 個半小時"
+  },
+  "minutes": 270,
+  "tags": {
+    "cuisine": [
+      "vietnamese"
+    ],
+    "main": [
+      "beef"
+    ],
+    "type": [
+      "noodles-soup"
+    ]
+  },
+  "ingredients": {
+    "en": [
+      {
+        "name": "Beef stock",
+        "items": [
+          {
+            "item": "Beef bones",
+            "amount": "2 pieces"
+          },
+          {
+            "item": "Beef shank",
+            "amount": "300 g"
+          },
+          {
+            "item": "Water",
+            "amount": "2.2 L"
+          }
+        ]
+      },
+      {
+        "name": "Spice bag",
+        "items": [
+          {
+            "item": "Star anise",
+            "amount": "2"
+          },
+          {
+            "item": "Cinnamon stick, about 5 g",
+            "amount": "1 piece"
+          },
+          {
+            "item": "Cloves",
+            "amount": "2"
+          },
+          {
+            "item": "Fennel seeds",
+            "amount": "¼ tsp"
+          },
+          {
+            "item": "Coriander seeds",
+            "amount": "½ tsp"
+          },
+          {
+            "item": "Cardamom pod",
+            "amount": "½"
+          },
+          {
+            "item": "White peppercorns",
+            "amount": "¼ tsp"
+          }
+        ]
+      },
+      {
+        "name": "Seasoning",
+        "items": [
+          {
+            "item": "Fish sauce",
+            "amount": "25–50 ml"
+          },
+          {
+            "item": "Yellow rock sugar",
+            "amount": "12–25 g"
+          },
+          {
+            "item": "Salt",
+            "amount": "to taste"
+          }
+        ]
+      },
+      {
+        "name": "Noodles and toppings",
+        "items": [
+          {
+            "item": "Rice noodles (bánh phở)",
+            "amount": "to serve"
+          },
+          {
+            "item": "Beef, sliced paper-thin",
+            "amount": "150–180 g"
+          },
+          {
+            "item": "Onion, thinly sliced",
+            "amount": "to taste"
+          },
+          {
+            "item": "Spring onion, chopped",
+            "amount": "to taste"
+          },
+          {
+            "item": "Thai basil",
+            "amount": "to taste"
+          },
+          {
+            "item": "Bean sprouts",
+            "amount": "to taste"
+          },
+          {
+            "item": "Lime",
+            "amount": "½"
+          },
+          {
+            "item": "Chilli",
+            "amount": "to taste"
+          }
+        ]
+      },
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "Onion, halved, unpeeled",
+            "amount": "1"
+          },
+          {
+            "item": "Ginger",
+            "amount": "1 piece"
+          }
+        ]
+      }
+    ],
+    "zh": [
+      {
+        "name": "牛肉高湯",
+        "items": [
+          {
+            "item": "牛大骨",
+            "amount": "2 塊"
+          },
+          {
+            "item": "牛腱",
+            "amount": "半斤，約 300 克"
+          },
+          {
+            "item": "清水",
+            "amount": "2.2 公升"
+          }
+        ]
+      },
+      {
+        "name": "越南香料包",
+        "items": [
+          {
+            "item": "八角",
+            "amount": "2 顆"
+          },
+          {
+            "item": "肉桂棒，約 5 克",
+            "amount": "1 段"
+          },
+          {
+            "item": "丁香",
+            "amount": "2 顆"
+          },
+          {
+            "item": "小茴香籽",
+            "amount": "¼ 茶匙"
+          },
+          {
+            "item": "芫荽籽",
+            "amount": "½ 茶匙"
+          },
+          {
+            "item": "豆蔻",
+            "amount": "½ 顆"
+          },
+          {
+            "item": "白胡椒粒",
+            "amount": "¼ 茶匙"
+          }
+        ]
+      },
+      {
+        "name": "提味調味",
+        "items": [
+          {
+            "item": "魚露",
+            "amount": "25–50 毫升"
+          },
+          {
+            "item": "黃冰糖",
+            "amount": "12–25 克"
+          },
+          {
+            "item": "鹽",
+            "amount": "適量"
+          }
+        ]
+      },
+      {
+        "name": "河粉與配料",
+        "items": [
+          {
+            "item": "越南河粉",
+            "amount": "適量"
+          },
+          {
+            "item": "嫩牛肉薄片",
+            "amount": "150–180 克"
+          },
+          {
+            "item": "洋蔥絲",
+            "amount": "適量"
+          },
+          {
+            "item": "蔥花",
+            "amount": "適量"
+          },
+          {
+            "item": "九層塔",
+            "amount": "適量"
+          },
+          {
+            "item": "綠豆芽",
+            "amount": "適量"
+          },
+          {
+            "item": "檸檬",
+            "amount": "半顆"
+          },
+          {
+            "item": "辣椒",
+            "amount": "適量"
+          }
+        ]
+      },
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "洋蔥（不去皮，對半切）",
+            "amount": "1 個"
+          },
+          {
+            "item": "老薑",
+            "amount": "1 塊"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Blanch: put the beef bones and shank in cold water and bring to the boil. Keep it at a rolling boil for 6–10 minutes, then lift out and rinse clean of blood and scum.",
+      "Char the onion and ginger: halve the onion without peeling it and smash the ginger. In a dry pan, char the cut sides until browned. This gives the broth sweetness and colour.",
+      "Toast the spices: dry-fry the star anise, cinnamon, cloves, fennel, coriander seeds, cardamom and white peppercorns over low heat for 1–2 minutes until fragrant, then tie them in a spice bag.",
+      "Broth: put the rinsed bones and shank, the charred onion and ginger and the spice bag in a pot with the 2.2 L water. Bring to the boil over high heat, skim, then turn to low.",
+      "After 1 hour, take out the shank, let it cool and slice it. Keep simmering the broth on low for 3 more hours, about 4 hours in all.",
+      "Strain: lift out the bones, onion, ginger and spice bag and strain the broth. Season with the fish sauce, rock sugar and salt, tasting as you go.",
+      "Noodles: soak the rice noodles in water for 30 minutes until soft, then boil for 1–4 minutes to the texture you like and drain.",
+      "Assemble: noodles in the bowl, then the sliced shank, then the raw beef slices. Add onion, spring onion, Thai basil and bean sprouts, then lime and chilli. Pour over the boiling broth to cook the raw beef through."
+    ],
+    "zh": [
+      "川燙去腥：牛大骨、牛腱冷水下鍋，煮滾後維持滾煮 6–10 分鐘，撈出用清水洗淨，去除血沫與雜質。",
+      "炙燒洋蔥與薑：洋蔥不去皮對半切開，老薑拍開，乾鍋炙燒至表面焦褐色，增加湯頭香氣與色澤。",
+      "炒香香料：八角、肉桂、丁香、小茴香籽、芫荽籽、豆蔻、白胡椒粒放入乾鍋，小火乾炒 1–2 分鐘，炒出香氣後放入香料袋。",
+      "熬湯：洗淨的牛大骨、牛腱、炙燒洋蔥、薑和香料包加入 2.2 公升清水，大火煮滾後撇除浮沫，轉小火慢煮。",
+      "煮 1 小時後先把牛腱取出，放涼後切片備用。高湯繼續小火熬煮 3 小時，共約 4 小時。",
+      "過濾與調味：撈除牛骨、洋蔥、薑與香料袋，將高湯過濾。加入魚露、黃冰糖和鹽，試味並依湯頭濃度調整。",
+      "處理河粉：河粉以清水浸泡 30 分鐘至軟，滾水煮 1–4 分鐘至喜歡的口感，瀝乾備用。",
+      "組裝出餐：碗中放入河粉，擺上牛腱片，鋪上生牛肉薄片，加入洋蔥絲、蔥花、九層塔、綠豆芽，放上檸檬片和辣椒，沖入滾燙高湯，將生牛肉燙至熟透即可。"
+    ]
+  },
+  "notes": {
+    "en": [
+      "Blanch the bones and shank well so the broth stays clear. Charring the onion and ginger adds sweetness and colour. Toast the spices on low heat so they don’t turn bitter. Fish sauce is the key flavour. Add the raw beef last and cook it with the boiling broth."
+    ],
+    "zh": [
+      "牛骨與牛腱務必川燙洗淨，確保湯頭清澈。洋蔥與薑炙燒，增加甜味與色澤。香料小火乾炒，避免炒焦產生苦味。魚露是越南河粉的關鍵風味。生牛肉最後才放，用滾湯沖燙更嫩。"
+    ]
+  }
+}
