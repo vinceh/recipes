@@ -1,0 +1,258 @@
+{
+  "slug": "shrimp-potstickers",
+  "added": "2026-12-06",
+  "title": {
+    "en": "Crispy Shrimp Potstickers with a Lace Skirt",
+    "zh": "酥脆冰花大蝦煎餃"
+  },
+  "source": {
+    "name": "Untin Hsieh",
+    "url": "https://www.instagram.com/reel/Dgl1ww3Nmrb/"
+  },
+  "video": "media/shrimp-potstickers.mp4",
+  "poster": "media/shrimp-potstickers.jpg",
+  "serves": {
+    "en": "6 (about 60 dumplings)",
+    "zh": "6 人份（約 60 顆）"
+  },
+  "portions": 6,
+  "time": {
+    "en": "1½ hr, plus chilling the filling overnight",
+    "zh": "1 個半小時，另需冷藏內餡一晚"
+  },
+  "minutes": 90,
+  "tags": {
+    "cuisine": [
+      "taiwanese"
+    ],
+    "main": [
+      "pork",
+      "seafood"
+    ],
+    "type": [
+      "fried"
+    ]
+  },
+  "ingredients": {
+    "en": [
+      {
+        "name": "Filling",
+        "items": [
+          {
+            "item": "Minced pork",
+            "amount": "600 g"
+          },
+          {
+            "item": "Peeled shrimp, chopped",
+            "amount": "100 g"
+          },
+          {
+            "item": "Spring onions, chopped",
+            "amount": "2–3"
+          },
+          {
+            "item": "Ginger, minced",
+            "amount": "15 g"
+          },
+          {
+            "item": "Egg",
+            "amount": "1"
+          },
+          {
+            "item": "Thick soy sauce (soy paste)",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Oyster sauce",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "Chicken powder",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "White pepper",
+            "amount": "2 tsp"
+          },
+          {
+            "item": "Chicken stock or water",
+            "amount": "130 ml"
+          },
+          {
+            "item": "Sesame oil",
+            "amount": "½ tsp"
+          },
+          {
+            "item": "Cabbage (or garlic chives)",
+            "amount": "⅔ head"
+          },
+          {
+            "item": "Salt, for the cabbage",
+            "amount": "a little"
+          }
+        ]
+      },
+      {
+        "name": "To wrap",
+        "items": [
+          {
+            "item": "Dumpling wrappers",
+            "amount": "60"
+          },
+          {
+            "item": "Whole white shrimp, peeled and deveined, tails on",
+            "amount": "60"
+          }
+        ]
+      },
+      {
+        "name": "Lace skirt batter",
+        "items": [
+          {
+            "item": "Crispy batter mix or cake flour",
+            "amount": "110 g"
+          },
+          {
+            "item": "Cornstarch",
+            "amount": "12 g"
+          },
+          {
+            "item": "Water",
+            "amount": "1.2 L"
+          },
+          {
+            "item": "Oil",
+            "amount": "6 tbsp"
+          }
+        ]
+      }
+    ],
+    "zh": [
+      {
+        "name": "內餡",
+        "items": [
+          {
+            "item": "豬絞肉",
+            "amount": "600 克"
+          },
+          {
+            "item": "蝦仁，切碎",
+            "amount": "100 克"
+          },
+          {
+            "item": "蔥花",
+            "amount": "2–3 根"
+          },
+          {
+            "item": "薑末",
+            "amount": "15 克"
+          },
+          {
+            "item": "雞蛋",
+            "amount": "1 顆"
+          },
+          {
+            "item": "醬油膏",
+            "amount": "1 湯匙"
+          },
+          {
+            "item": "蠔油",
+            "amount": "1 茶匙"
+          },
+          {
+            "item": "雞粉",
+            "amount": "1 湯匙"
+          },
+          {
+            "item": "白胡椒粉",
+            "amount": "2 茶匙"
+          },
+          {
+            "item": "雞高湯或清水",
+            "amount": "130 毫升"
+          },
+          {
+            "item": "香油",
+            "amount": "½ 茶匙"
+          },
+          {
+            "item": "高麗菜（或韭菜）",
+            "amount": "⅔ 顆"
+          },
+          {
+            "item": "鹽（抓高麗菜用）",
+            "amount": "少許"
+          }
+        ]
+      },
+      {
+        "name": "包餃子",
+        "items": [
+          {
+            "item": "水餃皮",
+            "amount": "60 張"
+          },
+          {
+            "item": "白蝦，去殼去腸泥、留尾",
+            "amount": "60 隻"
+          }
+        ]
+      },
+      {
+        "name": "冰花粉漿",
+        "items": [
+          {
+            "item": "市售酥漿粉或低筋麵粉",
+            "amount": "110 克"
+          },
+          {
+            "item": "玉米粉",
+            "amount": "12 克"
+          },
+          {
+            "item": "清水",
+            "amount": "1.2 公升"
+          },
+          {
+            "item": "油",
+            "amount": "6 湯匙"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Filling: put the pork in a bowl with the chopped shrimp, spring onion, ginger, egg, thick soy sauce, oyster sauce, chicken powder and white pepper.",
+      "Add the stock a little at a time, mixing by hand until the meat has absorbed it all. Mix in the sesame oil, cover and chill overnight.",
+      "Before wrapping, shred the cabbage, toss it with a little salt, leave it a few minutes, then squeeze out the water and mix it into the filling.",
+      "Cut along the back of each whole shrimp and remove the vein.",
+      "Put a spoonful of filling on a wrapper and lay a whole shrimp on top, tail sticking out. Pinch the edges up around it.",
+      "Batter: for each pan of about 10, stir 18 g batter mix, 2 g cornstarch, 200 ml water and 1 tbsp oil together.",
+      "Heat a little oil in a non-stick pan and fry the dumplings until the bottoms are golden. Pour in the batter, cover and cook over medium-low heat for 5–7 minutes.",
+      "Uncover and keep cooking, swirling the pan so the skirt browns evenly, until the batter has dried into a golden lace. Turn out onto a plate, skirt side up."
+    ],
+    "zh": [
+      "內餡：絞肉放入大碗，加入蝦仁碎、蔥花、薑末、雞蛋、醬油膏、蠔油、雞粉和白胡椒粉。",
+      "雞高湯分次加入，用手抓拌至肉餡完全吸收。最後加入香油拌勻，蓋好冷藏一晚。",
+      "要包的時候，高麗菜切絲，用少許鹽抓過，放幾分鐘後壓乾水份，拌入內餡。",
+      "整隻蝦子從背部切開，去腸泥。",
+      "水餃皮放一匙內餡，再放上一隻蝦子，蝦尾露在外面，把邊角捏起來。",
+      "粉漿：每一鍋約 10 顆，用酥漿粉 18 克、玉米粉 2 克、清水 200 毫升和油 1 湯匙拌勻。",
+      "不沾鍋倒一點油，餃子底部煎上色，倒入粉漿，蓋上鍋蓋，中小火燜煎 5–7 分鐘。",
+      "打開鍋蓋繼續煎，移動鍋子讓冰花上色均勻，煎到粉漿變成金黃酥脆的冰花，倒扣在盤子上。"
+    ]
+  },
+  "notes": {
+    "en": [
+      "Her filling is for 180–200 dumplings (1.8 kg pork, 300 g shrimp, 3 eggs, 400 ml stock, 1 cabbage plus 2 bunches of garlic chives); this is a third of it. She made half with cabbage and half with garlic chives.",
+      "Her chicken powder and pepper amounts are in “spoons”; read here as tablespoons, so adjust to taste.",
+      "Uncooked dumplings freeze well; fry them from frozen with a minute or two more under the lid."
+    ],
+    "zh": [
+      "原文內餡可包 180–200 顆（絞肉 1.8 公斤、蝦仁 300 克、雞蛋 3 顆、高湯 400 毫升、高麗菜 1 顆加韭菜 2 把），這裡用三分之一的份量。她一半做高麗菜口味，一半做韭菜口味。",
+      "原文雞粉和胡椒粉的單位是「匙」，這裡當作湯匙，可按口味調整。",
+      "包好的生餃子可以冷凍，冷凍直接下鍋，燜煎時間多 1–2 分鐘。"
+    ]
+  }
+}
