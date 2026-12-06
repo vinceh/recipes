@@ -81,6 +81,7 @@ const TAGS = {
       curry: { en: 'Curry', zh: '咖哩' },
       baked: { en: 'Baked', zh: '焗烤' },
       side: { en: 'Side', zh: '配菜' },
+      sauce: { en: 'Sauce', zh: '醬汁' },
     },
   },
   time: {

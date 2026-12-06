@@ -1,0 +1,127 @@
+{
+  "slug": "demi-glace",
+  "added": "2026-12-06",
+  "title": {
+    "en": "Quick Yoshoku Demi-glace Sauce",
+    "zh": "快速洋食多蜜醬"
+  },
+  "video": null,
+  "poster": "media/demi-glace.jpg",
+  "serves": {
+    "en": "4 hamburgs",
+    "zh": "4 塊漢堡排"
+  },
+  "portions": 4,
+  "time": {
+    "en": "10 min",
+    "zh": "10 分鐘"
+  },
+  "minutes": 10,
+  "tags": {
+    "cuisine": [
+      "japanese"
+    ],
+    "main": [
+      "beef"
+    ],
+    "type": [
+      "sauce"
+    ]
+  },
+  "ingredients": {
+    "en": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "Demi-glace, such as Belfond (1 jar)",
+            "amount": "240 ml"
+          },
+          {
+            "item": "Red wine",
+            "amount": "50 ml"
+          },
+          {
+            "item": "Ketchup",
+            "amount": "2 tbsp"
+          },
+          {
+            "item": "Tonkatsu or Worcestershire sauce",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Sugar",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "Butter",
+            "amount": "10 g"
+          },
+          {
+            "item": "Salt",
+            "amount": "to taste"
+          }
+        ]
+      }
+    ],
+    "zh": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "多蜜醬，例如 Belfond（1 罐）",
+            "amount": "240 毫升"
+          },
+          {
+            "item": "紅酒",
+            "amount": "50 毫升"
+          },
+          {
+            "item": "番茄醬",
+            "amount": "2 湯匙"
+          },
+          {
+            "item": "豬排醬或伍斯特醬",
+            "amount": "1 湯匙"
+          },
+          {
+            "item": "糖",
+            "amount": "1 茶匙"
+          },
+          {
+            "item": "奶油",
+            "amount": "10 克"
+          },
+          {
+            "item": "鹽",
+            "amount": "適量"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Make it in the pan you fried the hamburgs in: pour off most of the fat but keep the browned bits.",
+      "Add the red wine and boil for about a minute, scraping the pan.",
+      "Add the demi-glace, ketchup, tonkatsu sauce and sugar. Simmer for 3–5 minutes, until it coats a spoon.",
+      "Turn off the heat, stir in the butter and season with salt. Pour over the hamburgs."
+    ],
+    "zh": [
+      "用煎完漢堡排的平底鍋做：倒掉大部分油脂，保留鍋底焦香的碎屑。",
+      "倒入紅酒，煮滾約 1 分鐘，邊煮邊刮鍋底。",
+      "加入多蜜醬、番茄醬、豬排醬和糖，小火煮 3–5 分鐘，至醬汁能掛在湯匙上。",
+      "關火，拌入奶油，加鹽調味，淋在漢堡排上。"
+    ]
+  },
+  "notes": {
+    "en": [
+      "Built on a jar of ready-made demi-glace. Belfond’s is sold at city’super in Hong Kong. It has no salt, so season at the end. The ketchup, tonkatsu sauce, sugar and butter are the usual Japanese yoshoku finish, which makes it sweeter and rounder than French demi-glace.",
+      "Made for the yoshoku hamburg on this site, and also good over omurice."
+    ],
+    "zh": [
+      "用現成的罐裝多蜜醬做。Belfond 的在香港 city’super 有賣，不含鹽，所以最後才調味。番茄醬、豬排醬、糖和奶油是日式洋食的做法，味道比法式多蜜醬更甜、更圓潤。",
+      "配本站的洋食屋漢堡排，淋在蛋包飯上也很好吃。"
+    ]
+  }
+}
