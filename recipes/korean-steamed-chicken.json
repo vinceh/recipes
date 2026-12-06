@@ -1,0 +1,282 @@
+{
+  "slug": "korean-steamed-chicken",
+  "added": "2026-12-06",
+  "title": {
+    "en": "Korean Steamed Chicken with Clam Udon",
+    "zh": "韓式蒸雞烏龍麵"
+  },
+  "source": {
+    "name": "Untin Hsieh",
+    "url": "https://www.instagram.com/reel/DeojpNpvljG/"
+  },
+  "video": "media/korean-steamed-chicken.mp4",
+  "poster": "media/korean-steamed-chicken.jpg",
+  "serves": {
+    "en": "2",
+    "zh": "2 人份"
+  },
+  "portions": 2,
+  "time": {
+    "en": "1 hr 20 min, including marinating",
+    "zh": "1 小時 20 分鐘（含醃製）"
+  },
+  "minutes": 80,
+  "tags": {
+    "cuisine": [
+      "korean"
+    ],
+    "main": [
+      "chicken",
+      "seafood"
+    ],
+    "type": [
+      "noodles-soup"
+    ]
+  },
+  "ingredients": {
+    "en": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "Chicken leg quarters, bone in",
+            "amount": "2, about 800 g"
+          },
+          {
+            "item": "Garlic chives",
+            "amount": "1 bunch"
+          }
+        ]
+      },
+      {
+        "name": "Marinade",
+        "items": [
+          {
+            "item": "Soy sauce",
+            "amount": "5 tbsp"
+          },
+          {
+            "item": "Sugar",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "White pepper",
+            "amount": "a pinch"
+          },
+          {
+            "item": "Rice wine",
+            "amount": "2 tbsp"
+          }
+        ]
+      },
+      {
+        "name": "Korean dipping sauce",
+        "items": [
+          {
+            "item": "Soy sauce",
+            "amount": "2 tbsp"
+          },
+          {
+            "item": "Water",
+            "amount": "5 tbsp"
+          },
+          {
+            "item": "White vinegar",
+            "amount": "2 tbsp"
+          },
+          {
+            "item": "Fish sauce",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Sugar",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Korean chilli flakes (gochugaru)",
+            "amount": "2 tbsp"
+          },
+          {
+            "item": "White sesame seeds",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Korean sesame oil",
+            "amount": "1 tbsp"
+          }
+        ]
+      },
+      {
+        "name": "Udon soup",
+        "items": [
+          {
+            "item": "Frozen udon",
+            "amount": "2 portions"
+          },
+          {
+            "item": "King oyster mushrooms, cut into chunks",
+            "amount": "2"
+          },
+          {
+            "item": "Dried wakame",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Garlic, minced",
+            "amount": "2 cloves"
+          },
+          {
+            "item": "Black pepper",
+            "amount": "to taste"
+          },
+          {
+            "item": "Clams",
+            "amount": "300 g"
+          },
+          {
+            "item": "Hot water",
+            "amount": "to top up"
+          }
+        ]
+      }
+    ],
+    "zh": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "帶骨大雞腿",
+            "amount": "2 支，約 800 克"
+          },
+          {
+            "item": "韭菜",
+            "amount": "1 把"
+          }
+        ]
+      },
+      {
+        "name": "醃醬",
+        "items": [
+          {
+            "item": "醬油",
+            "amount": "5 湯匙"
+          },
+          {
+            "item": "糖",
+            "amount": "1 湯匙"
+          },
+          {
+            "item": "白胡椒粉",
+            "amount": "少許"
+          },
+          {
+            "item": "米酒",
+            "amount": "2 湯匙"
+          }
+        ]
+      },
+      {
+        "name": "韓式沾醬",
+        "items": [
+          {
+            "item": "醬油",
+            "amount": "2 湯匙"
+          },
+          {
+            "item": "清水",
+            "amount": "5 湯匙"
+          },
+          {
+            "item": "白醋",
+            "amount": "2 湯匙"
+          },
+          {
+            "item": "魚露",
+            "amount": "1 湯匙"
+          },
+          {
+            "item": "糖",
+            "amount": "1 湯匙"
+          },
+          {
+            "item": "韓式粗辣椒粉",
+            "amount": "2 湯匙"
+          },
+          {
+            "item": "白芝麻",
+            "amount": "1 湯匙"
+          },
+          {
+            "item": "韓式香油",
+            "amount": "1 湯匙"
+          }
+        ]
+      },
+      {
+        "name": "烏龍麵湯",
+        "items": [
+          {
+            "item": "冷凍烏龍麵",
+            "amount": "2 份"
+          },
+          {
+            "item": "杏鮑菇，切塊",
+            "amount": "2 根"
+          },
+          {
+            "item": "乾海帶芽",
+            "amount": "1 湯匙"
+          },
+          {
+            "item": "蒜末",
+            "amount": "2 瓣"
+          },
+          {
+            "item": "黑胡椒粒",
+            "amount": "適量"
+          },
+          {
+            "item": "蛤蠣",
+            "amount": "300 克"
+          },
+          {
+            "item": "開水",
+            "amount": "補足湯量"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Rub the chicken all over with the marinade and score the thick parts with a knife so it takes the flavour and cooks evenly. Leave for 30 minutes.",
+      "Boil water in a pot, set a steaming rack over it and lay the chicken on it with its marinade. Once the water boils, steam for 30–40 minutes.",
+      "Meanwhile, mix the dipping sauce. Measure every part with the same spoon so the ratio stays right.",
+      "Check the chicken: pierce the thickest part; if no pink juice runs out, it’s done.",
+      "Lay the garlic chives around the chicken and steam for 5 more minutes. Lift out the chicken and chives and cut the chicken into pieces.",
+      "The pan under the rack now holds the chicken fat and juices. Top up with a little hot water; it needs no more seasoning.",
+      "Add the king oyster mushroom, wakame, garlic and black pepper, then the frozen udon straight in, and bring it back to the boil so the noodles soak up the broth.",
+      "Add the clams last, cover, and cook until they open. Serve the chicken and chives with the dipping sauce, and the udon on the side."
+    ],
+    "zh": [
+      "雞腿抹上醃醬，用刀在肉厚處劃幾刀，幫助入味、熟得均勻，醃 30 分鐘。",
+      "鍋中煮水，放上蒸架，雞腿連醃汁一起放上去。水滾開始蒸 30–40 分鐘。",
+      "同時做韓式沾醬，所有材料用同一支湯匙量，比例才會對。",
+      "從雞肉最厚的地方穿過去，沒有血水流出表示熟透。",
+      "韭菜放進去再蒸 5 分鐘。取出雞腿和韭菜，雞腿切塊。",
+      "蒸架下的鍋底是滿滿的雞油和湯汁精華，補一點開水，不需要再調味。",
+      "加入杏鮑菇、海帶芽、蒜末和黑胡椒粒，冷凍烏龍麵直接下鍋煮開，讓烏龍麵吸飽湯汁。",
+      "最後下蛤蠣，蓋上鍋蓋煮到開口。蒸雞和韭菜配沾醬，旁邊配一碗烏龍麵。"
+    ]
+  },
+  "notes": {
+    "en": [
+      "Her marinade and sauce are in spoons and parts; read here as tablespoons. The chicken, udon, mushroom, wakame and clam amounts are estimates from the video.",
+      "She used Master Chef (萬能主廚) fish sauce from PX Mart; any fish sauce works."
+    ],
+    "zh": [
+      "原文醃醬和沾醬用「匙」和比例，這裡當作湯匙。雞腿、烏龍麵、杏鮑菇、海帶芽和蛤蠣的份量是依影片估計。",
+      "她用的是全聯買的萬能主廚魚露，用其他魚露也可以。"
+    ]
+  }
+}
