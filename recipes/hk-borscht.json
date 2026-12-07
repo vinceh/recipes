@@ -1,0 +1,195 @@
+{
+  "slug": "hk-borscht",
+  "added": "2026-12-07",
+  "title": {
+    "en": "Hong Kong-Style Beef Borscht",
+    "zh": "港式羅宋湯"
+  },
+  "source": {
+    "name": "Jasmine Cozy Home",
+    "url": "https://www.facebook.com/reel/1486821393261613"
+  },
+  "video": "media/hk-borscht.mp4",
+  "poster": "media/hk-borscht.jpg",
+  "serves": {
+    "en": "6",
+    "zh": "6 人份"
+  },
+  "portions": 6,
+  "time": {
+    "en": "2½ hr",
+    "zh": "2 個半小時"
+  },
+  "minutes": 150,
+  "tags": {
+    "cuisine": [
+      "chinese"
+    ],
+    "main": [
+      "beef"
+    ],
+    "type": [
+      "noodles-soup"
+    ]
+  },
+  "ingredients": {
+    "en": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "Beef shank, cut into large chunks",
+            "amount": "2, about 900 g"
+          },
+          {
+            "item": "Butter",
+            "amount": "2 tbsp"
+          },
+          {
+            "item": "Small onions, diced",
+            "amount": "3"
+          },
+          {
+            "item": "Carrot, chopped",
+            "amount": "1"
+          },
+          {
+            "item": "Celery stalks, chopped",
+            "amount": "3"
+          },
+          {
+            "item": "Cabbage, chopped",
+            "amount": "¼"
+          },
+          {
+            "item": "Potatoes, cut into large chunks",
+            "amount": "3"
+          },
+          {
+            "item": "Tomatoes, chopped",
+            "amount": "2"
+          },
+          {
+            "item": "Garlic, minced",
+            "amount": "5 cloves"
+          },
+          {
+            "item": "Tomato paste",
+            "amount": "156 ml"
+          },
+          {
+            "item": "Ketchup",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Bay leaves",
+            "amount": "5"
+          },
+          {
+            "item": "Sugar",
+            "amount": "2 tsp"
+          },
+          {
+            "item": "Salt and black pepper",
+            "amount": "to taste"
+          },
+          {
+            "item": "Dried parsley",
+            "amount": "to garnish"
+          }
+        ]
+      }
+    ],
+    "zh": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "牛腱，切大塊",
+            "amount": "2 條，約 900 克"
+          },
+          {
+            "item": "奶油",
+            "amount": "2 大匙"
+          },
+          {
+            "item": "小洋蔥，切丁",
+            "amount": "3 顆"
+          },
+          {
+            "item": "紅蘿蔔，切塊",
+            "amount": "1 根"
+          },
+          {
+            "item": "西洋芹，切碎",
+            "amount": "3 支"
+          },
+          {
+            "item": "高麗菜，切塊",
+            "amount": "¼ 顆"
+          },
+          {
+            "item": "馬鈴薯，切大塊",
+            "amount": "3 顆"
+          },
+          {
+            "item": "番茄，切塊",
+            "amount": "2 顆"
+          },
+          {
+            "item": "蒜頭，切末",
+            "amount": "5 瓣"
+          },
+          {
+            "item": "番茄糊",
+            "amount": "156 毫升"
+          },
+          {
+            "item": "番茄醬",
+            "amount": "1 大匙"
+          },
+          {
+            "item": "月桂葉",
+            "amount": "5 片"
+          },
+          {
+            "item": "糖",
+            "amount": "2 茶匙"
+          },
+          {
+            "item": "鹽、黑胡椒",
+            "amount": "適量"
+          },
+          {
+            "item": "乾燥巴西里",
+            "amount": "裝飾用"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Melt the butter and brown the beef shank on all sides.",
+      "Add the onions, garlic, celery, carrot and tomatoes and cook until softened, about 20 minutes.",
+      "Add the tomato paste, ketchup and bay leaves, and enough water to cover. Bring to the boil, then simmer on low for 1½ hours.",
+      "Add the potatoes and cabbage and cook for about 25 minutes more, until the potatoes are tender.",
+      "Season with the sugar, salt and black pepper. Serve sprinkled with dried parsley, with bread on the side."
+    ],
+    "zh": [
+      "奶油加熱後，將牛腱煎至表面上色。",
+      "加入洋蔥、蒜末、西洋芹、紅蘿蔔和番茄，拌炒約 20 分鐘至蔬菜變軟。",
+      "加入番茄糊、番茄醬、月桂葉，再加入足量清水蓋過食材。煮滾後轉小火燉煮 1.5 小時。",
+      "放入馬鈴薯和高麗菜，再煮約 25 分鐘，直到馬鈴薯變軟。",
+      "加入糖、鹽和黑胡椒調味，盛碗後撒上乾燥巴西里，配麵包享用。"
+    ]
+  },
+  "notes": {
+    "en": [
+      "156 ml is one small can of tomato paste."
+    ],
+    "zh": [
+      "156 毫升約是一小罐番茄糊。"
+    ]
+  }
+}
