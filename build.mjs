@@ -54,6 +54,7 @@ const TAGS = {
       vietnamese: { en: 'Vietnamese', zh: '越式' },
       indian: { en: 'Indian', zh: '印度' },
       western: { en: 'Western', zh: '西式' },
+      italian: { en: 'Italian', zh: '義式' },
       mexican: { en: 'Mexican', zh: '墨西哥' },
     },
   },
@@ -82,6 +83,7 @@ const TAGS = {
       baked: { en: 'Baked', zh: '焗烤' },
       side: { en: 'Side', zh: '配菜' },
       sauce: { en: 'Sauce', zh: '醬汁' },
+      pizza: { en: 'Pizza', zh: '披薩' },
     },
   },
   time: {

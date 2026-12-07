@@ -1,0 +1,197 @@
+{
+  "slug": "biga-pizza",
+  "added": "2026-12-07",
+  "title": {
+    "en": "70% Hydration Biga Pizza Dough",
+    "zh": "70% 含水量 Biga 披薩麵團"
+  },
+  "source": {
+    "name": "u/Low_Psychology86, r/Pizza",
+    "url": "https://www.reddit.com/r/Pizza/comments/1ydqkui/"
+  },
+  "video": null,
+  "poster": "media/biga-pizza.jpg",
+  "serves": {
+    "en": "6 pizzas (280 g balls)",
+    "zh": "6 個披薩（每球 280 克）"
+  },
+  "portions": 6,
+  "time": {
+    "en": "2–3 days, mostly in the fridge",
+    "zh": "2–3 天，大部分時間在冰箱"
+  },
+  "minutes": 4000,
+  "tags": {
+    "cuisine": [
+      "italian"
+    ],
+    "main": [
+      "vegetables"
+    ],
+    "type": [
+      "pizza"
+    ]
+  },
+  "ingredients": {
+    "en": [
+      {
+        "name": "Biga (made the day before)",
+        "items": [
+          {
+            "item": "Tipo 00 flour",
+            "amount": "500 g"
+          },
+          {
+            "item": "Cold water",
+            "amount": "225 ml"
+          },
+          {
+            "item": "Instant dry yeast (or about 5 g fresh yeast)",
+            "amount": "2 g"
+          }
+        ]
+      },
+      {
+        "name": "Final dough",
+        "items": [
+          {
+            "item": "Tipo 00 flour",
+            "amount": "500 g"
+          },
+          {
+            "item": "Ice-cold water",
+            "amount": "475 ml"
+          },
+          {
+            "item": "Instant dry yeast",
+            "amount": "0.75 g"
+          },
+          {
+            "item": "Fine sea salt",
+            "amount": "28–30 g"
+          }
+        ]
+      },
+      {
+        "name": "To stretch and top",
+        "items": [
+          {
+            "item": "Semola rimacinata",
+            "amount": "for dusting"
+          },
+          {
+            "item": "Toppings of your choice, such as tomato, mozzarella, prosciutto and Parmesan",
+            "amount": "to taste"
+          }
+        ]
+      }
+    ],
+    "zh": [
+      {
+        "name": "Biga 預發麵（前一天做）",
+        "items": [
+          {
+            "item": "Tipo 00 麵粉",
+            "amount": "500 克"
+          },
+          {
+            "item": "冷水",
+            "amount": "225 毫升"
+          },
+          {
+            "item": "即溶乾酵母（或新鮮酵母約 5 克）",
+            "amount": "2 克"
+          }
+        ]
+      },
+      {
+        "name": "主麵團",
+        "items": [
+          {
+            "item": "Tipo 00 麵粉",
+            "amount": "500 克"
+          },
+          {
+            "item": "冰水",
+            "amount": "475 毫升"
+          },
+          {
+            "item": "即溶乾酵母",
+            "amount": "0.75 克"
+          },
+          {
+            "item": "細海鹽",
+            "amount": "28–30 克"
+          }
+        ]
+      },
+      {
+        "name": "整形與配料",
+        "items": [
+          {
+            "item": "Semola rimacinata 杜蘭小麥粉",
+            "amount": "撒粉用"
+          },
+          {
+            "item": "喜歡的配料，例如番茄醬、莫札瑞拉、生火腿、帕馬森",
+            "amount": "適量"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Biga: dissolve the biga yeast completely in the cold water. Add it to the biga flour and mix briefly, 1–2 minutes, until no dry flour remains. Don’t knead; keep it coarse, loose and crumbly.",
+      "Put the biga in an airtight container and leave it at room temperature for 30–60 minutes to start fermenting, then refrigerate at about 4°C for 16–24 hours.",
+      "Final dough: take the biga straight from the fridge, break or cut it into small pieces and put them in a spiral mixer with the final-dough flour and yeast.",
+      "Start on low speed and add about four-fifths of the ice-cold water in small portions. Once the dough binds together, add the salt.",
+      "Turn the speed up slightly and drizzle in the rest of the water in small splashes until fully absorbed. Mix until the dough is silky, glossy and passes the windowpane test, finishing at about 22–24°C.",
+      "Turn the dough onto a lightly oiled counter and do 2–3 stretch-and-folds over 20 minutes. Form a tight ball, cover and rest at room temperature for 30 minutes.",
+      "Put it in a sealed container and refrigerate at 4°C for 24–40 hours.",
+      "Divide the cold dough into 280 g balls and seal them in a proofing box. Proof at room temperature for 3–4 hours before baking.",
+      "Stretch each ball in semola, leaving an airy rim, top it, and bake at 450–485°C for 60–90 seconds."
+    ],
+    "zh": [
+      "Biga：Biga 的酵母完全溶於冷水，倒入 Biga 的麵粉中，稍微拌 1–2 分鐘，拌到沒有乾粉即可。不要揉，保持粗糙、鬆散、一塊塊的狀態。",
+      "Biga 放進密封盒，室溫靜置 30–60 分鐘啟動發酵，再放冰箱（約 4°C）發酵 16–24 小時。",
+      "主麵團：Biga 從冰箱拿出直接撕或切成小塊，放進螺旋攪拌機，加入主麵團的麵粉和酵母。",
+      "低速開始，分小份慢慢加入約五分之四的冰水。麵團成團後加入鹽。",
+      "稍微調高速度，把其餘的冰水少量分次加入，直到完全吸收。攪拌到麵團光滑有光澤、能拉出薄膜，麵團溫度約 22–24°C。",
+      "麵團移到抹了少許油的檯面，20 分鐘內做 2–3 次拉摺。整成緊實的圓球，蓋好室溫靜置 30 分鐘。",
+      "放進密封盒，4°C 冷藏 24–40 小時。",
+      "冰冷的麵團分成 280 克的小球，放進發酵盒蓋好，室溫發酵 3–4 小時再烤。",
+      "每球用 semola 粉推開，留出蓬鬆的餅邊，放上配料，以 450–485°C 烤 60–90 秒。"
+    ]
+  },
+  "stepImages": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "media/biga-pizza-step-02.jpg"
+    ],
+    [
+      "media/biga-pizza-step-04.jpg",
+      "media/biga-pizza-step-01.jpg",
+      "media/biga-pizza-step-03.jpg",
+      "media/biga-pizza-step-05.jpg"
+    ]
+  ],
+  "notes": {
+    "en": [
+      "Total hydration is 70% and the biga is half the flour. He bakes in an Ooni Halo Pro or an Unold Enzo at about 500°C, and uses Caputo flour.",
+      "His toppings: a classic topped with prosciutto and Parmesan after baking, and tuna with anchovy.",
+      "His batch is double this and makes 12 balls: 1000 g flour each for the biga and the final dough, 450 ml and 950 ml water, 4 g and 1.5 g yeast, 56–60 g salt."
+    ],
+    "zh": [
+      "總含水量 70%，Biga 佔麵粉的一半。他用 Ooni Halo Pro 或 Unold Enzo 披薩爐，約 500°C，麵粉用 Caputo。",
+      "他的配料：烤好後放生火腿和帕馬森的經典口味，還有鮪魚加鯷魚。",
+      "他的原始份量是這裡的兩倍，可做 12 球：Biga 和主麵團各 1000 克麵粉，水 450 和 950 毫升，酵母 4 和 1.5 克，鹽 56–60 克。"
+    ]
+  }
+}
