@@ -1,0 +1,187 @@
+{
+  "slug": "beef-daikon-soup",
+  "added": "2026-12-07",
+  "title": {
+    "en": "Clear Beef and Daikon Soup",
+    "zh": "清燉牛肉蘿蔔湯"
+  },
+  "source": {
+    "name": "Jasmine Cozy Home",
+    "url": "https://www.facebook.com/reel/1772324038232362"
+  },
+  "video": "media/beef-daikon-soup.mp4",
+  "poster": "media/beef-daikon-soup.jpg",
+  "serves": {
+    "en": "6",
+    "zh": "6 人份"
+  },
+  "portions": 6,
+  "time": {
+    "en": "2 hr 30 min",
+    "zh": "2 小時 30 分鐘"
+  },
+  "minutes": 150,
+  "tags": {
+    "cuisine": [
+      "taiwanese"
+    ],
+    "main": [
+      "beef"
+    ],
+    "type": [
+      "noodles-soup"
+    ]
+  },
+  "ingredients": {
+    "en": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "Beef shank (heel muscle, 金錢腱)",
+            "amount": "4 pieces"
+          },
+          {
+            "item": "Daikon",
+            "amount": "⅓ large"
+          },
+          {
+            "item": "Carrot",
+            "amount": "1"
+          },
+          {
+            "item": "Onion",
+            "amount": "½"
+          },
+          {
+            "item": "Ginger",
+            "amount": "a 2.5 cm piece"
+          },
+          {
+            "item": "Spring onions (2 for the broth, 2 chopped to serve)",
+            "amount": "4"
+          },
+          {
+            "item": "Water",
+            "amount": "3 L"
+          },
+          {
+            "item": "Salt",
+            "amount": "to taste"
+          },
+          {
+            "item": "Rice wine (optional)",
+            "amount": "2 tbsp"
+          }
+        ]
+      },
+      {
+        "name": "Spice bag",
+        "items": [
+          {
+            "item": "White peppercorns",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "Sichuan peppercorns",
+            "amount": "½ tsp"
+          },
+          {
+            "item": "Bay leaves",
+            "amount": "3"
+          }
+        ]
+      }
+    ],
+    "zh": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "金錢腱",
+            "amount": "4 條"
+          },
+          {
+            "item": "大白蘿蔔",
+            "amount": "½ 根"
+          },
+          {
+            "item": "紅蘿蔔",
+            "amount": "1 根"
+          },
+          {
+            "item": "洋蔥",
+            "amount": "½ 顆"
+          },
+          {
+            "item": "薑",
+            "amount": "約 2.5 公分一塊"
+          },
+          {
+            "item": "青蔥（2 根煮湯，2 根切蔥花）",
+            "amount": "4 根"
+          },
+          {
+            "item": "水",
+            "amount": "3 公升"
+          },
+          {
+            "item": "鹽",
+            "amount": "適量"
+          },
+          {
+            "item": "米酒（可省略）",
+            "amount": "2 大匙"
+          }
+        ]
+      },
+      {
+        "name": "香料包",
+        "items": [
+          {
+            "item": "白胡椒粒",
+            "amount": "1 小匙"
+          },
+          {
+            "item": "四川花椒粒",
+            "amount": "½ 小匙"
+          },
+          {
+            "item": "月桂葉",
+            "amount": "3 片"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Put the white peppercorns, Sichuan peppercorns and bay leaves in a spice bag and tie it shut.",
+      "Put the beef shank in cold water, bring to the boil to blanch, then drain and rinse off any scum.",
+      "Put the beef in a large pot with the 3 L water, 2 spring onions, the ginger, the onion and the spice bag. Cover and simmer on low for 1½ hours.",
+      "Meanwhile, cut the daikon and carrot into chunks.",
+      "Lift out the beef. Scoop out the spring onion, ginger, onion and spice bag, then strain the broth.",
+      "Cut the beef into bite-sized pieces.",
+      "Return the beef to the broth with the daikon and carrot, and simmer on low for another 45 minutes.",
+      "Season with salt, add the rice wine at the end if using, and serve topped with chopped spring onion."
+    ],
+    "zh": [
+      "白胡椒粒、四川花椒粒和月桂葉裝進香料包綁好。",
+      "金錢腱冷水下鍋汆燙，煮滾後撈出，沖洗掉雜質。",
+      "牛肉放入大鍋，加 3 公升水、2 根青蔥、薑、洋蔥和香料包，蓋上鍋蓋小火慢燉一個半小時。",
+      "同時把白蘿蔔和紅蘿蔔切塊。",
+      "撈出牛肉，再撈出青蔥、薑、洋蔥和香料包，把湯過濾。",
+      "牛肉切成一口大小。",
+      "牛肉放回湯中，加入白蘿蔔和紅蘿蔔，小火續煮 45 分鐘。",
+      "加鹽調味，喜歡的話最後加入米酒，撒上蔥花即可。"
+    ]
+  },
+  "notes": {
+    "en": [
+      "The carrot and onion add a natural sweetness and make the broth deeper."
+    ],
+    "zh": [
+      "加紅蘿蔔和洋蔥，讓湯頭多了自然的甜味，喝起來更有層次。"
+    ]
+  }
+}
