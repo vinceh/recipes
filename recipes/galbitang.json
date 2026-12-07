@@ -1,0 +1,267 @@
+{
+  "slug": "galbitang",
+  "added": "2026-12-07",
+  "title": {
+    "en": "Galbitang (Korean Beef Rib Soup)",
+    "zh": "韓式牛肋排湯（갈비탕）"
+  },
+  "source": {
+    "name": "Ahnest Kitchen (America’s Test Kitchen)",
+    "url": "https://www.americastestkitchen.com/recipes/16832-beef-rib-soup-galbitang"
+  },
+  "video": null,
+  "poster": "media/galbitang.jpg",
+  "serves": {
+    "en": "4–6",
+    "zh": "4–6 人份"
+  },
+  "portions": 4,
+  "time": {
+    "en": "3½ hr, plus 3 hr soaking the noodles",
+    "zh": "3 個半小時，另需泡冬粉 3 小時"
+  },
+  "minutes": 210,
+  "tags": {
+    "cuisine": [
+      "korean"
+    ],
+    "main": [
+      "beef"
+    ],
+    "type": [
+      "noodles-soup"
+    ]
+  },
+  "ingredients": {
+    "en": [
+      {
+        "name": "Soup",
+        "items": [
+          {
+            "item": "Beef back ribs, trimmed, membranes removed",
+            "amount": "1.8 kg"
+          },
+          {
+            "item": "Sugar",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Korean radish, in rough 2.5 cm pieces",
+            "amount": "680 g"
+          },
+          {
+            "item": "Yellow onion, chopped coarse",
+            "amount": "½, about 140 g"
+          },
+          {
+            "item": "Daepa (jumbo green onion), roots on, chopped coarse",
+            "amount": "1, about 130 g"
+          },
+          {
+            "item": "Garlic cloves, peeled",
+            "amount": "115 g"
+          },
+          {
+            "item": "Ginger, peeled and coarsely chopped",
+            "amount": "40 g"
+          },
+          {
+            "item": "Fish sauce",
+            "amount": "60 ml"
+          },
+          {
+            "item": "Black peppercorns",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Bay leaves",
+            "amount": "3"
+          },
+          {
+            "item": "Fine salt",
+            "amount": "1½ tsp"
+          },
+          {
+            "item": "Dasida beef stock powder (optional)",
+            "amount": "1½ tsp"
+          }
+        ]
+      },
+      {
+        "name": "To serve",
+        "items": [
+          {
+            "item": "Dangmyeon (Korean glass noodles)",
+            "amount": "57 g"
+          },
+          {
+            "item": "Eggs",
+            "amount": "2"
+          },
+          {
+            "item": "Neutral oil",
+            "amount": "2 tsp"
+          },
+          {
+            "item": "Green onions, sliced thin",
+            "amount": "12, about 180 g"
+          },
+          {
+            "item": "Black pepper",
+            "amount": "to taste"
+          }
+        ]
+      },
+      {
+        "name": "Dipping sauce",
+        "items": [
+          {
+            "item": "Soy sauce",
+            "amount": "60 ml"
+          },
+          {
+            "item": "Distilled white vinegar",
+            "amount": "4 tsp"
+          },
+          {
+            "item": "Wasabi paste",
+            "amount": "to taste"
+          }
+        ]
+      }
+    ],
+    "zh": [
+      {
+        "name": "湯",
+        "items": [
+          {
+            "item": "牛背肋排，修整並去膜",
+            "amount": "1.8 公斤"
+          },
+          {
+            "item": "糖",
+            "amount": "1 湯匙"
+          },
+          {
+            "item": "韓國白蘿蔔，切約 2.5 公分塊",
+            "amount": "680 克"
+          },
+          {
+            "item": "黃洋蔥，粗切",
+            "amount": "半個，約 140 克"
+          },
+          {
+            "item": "大蔥（daepa），留根，粗切",
+            "amount": "1 根，約 130 克"
+          },
+          {
+            "item": "蒜瓣，去皮",
+            "amount": "115 克"
+          },
+          {
+            "item": "薑，去皮粗切",
+            "amount": "40 克"
+          },
+          {
+            "item": "魚露",
+            "amount": "60 毫升"
+          },
+          {
+            "item": "黑胡椒粒",
+            "amount": "1 湯匙"
+          },
+          {
+            "item": "月桂葉",
+            "amount": "3 片"
+          },
+          {
+            "item": "細鹽",
+            "amount": "1½ 茶匙"
+          },
+          {
+            "item": "Dasida 牛肉粉（可省略）",
+            "amount": "1½ 茶匙"
+          }
+        ]
+      },
+      {
+        "name": "上桌",
+        "items": [
+          {
+            "item": "韓國冬粉（dangmyeon）",
+            "amount": "57 克"
+          },
+          {
+            "item": "雞蛋",
+            "amount": "2 顆"
+          },
+          {
+            "item": "植物油",
+            "amount": "2 茶匙"
+          },
+          {
+            "item": "青蔥，切細",
+            "amount": "12 根，約 180 克"
+          },
+          {
+            "item": "黑胡椒",
+            "amount": "適量"
+          }
+        ]
+      },
+      {
+        "name": "沾醬",
+        "items": [
+          {
+            "item": "醬油",
+            "amount": "60 毫升"
+          },
+          {
+            "item": "白醋",
+            "amount": "4 茶匙"
+          },
+          {
+            "item": "芥末醬",
+            "amount": "適量"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Cover the glass noodles with 2.5 cm of water in a large bowl and soak at room temperature for at least 3 hours or overnight. Drain, rinse well and set aside.",
+      "Meanwhile, dissolve the sugar in 2.8 L water in a large stockpot. Add the ribs and refrigerate for 30 minutes. Move the ribs to a bowl, discard the water and clean the pot well.",
+      "Bring 3.8 L water to the boil in the pot. Add the ribs, return to the boil and blanch for 10 minutes. Tip into a colander and discard the water; rinse the pot well. Under cold running water, rinse each rib thoroughly, scrubbing off the coagulated bits at the ends (a toothbrush kept for this works well). Give each rib another quick rinse and set aside.",
+      "Bring 6.2 L water to the boil in the pot. Add the ribs, radish, onion, daepa, garlic, ginger, fish sauce, peppercorns and bay leaves. Return to the boil and cook until the ribs are tender and the meat is nearly falling off the bone, 1–1½ hours.",
+      "With tongs, move the ribs to a bowl. Strain the broth through a fine-mesh strainer into another large bowl and discard the solids. Pour 2.8 L broth back into the empty pot and save the rest for another use. Let it settle for 5 minutes, then skim off the excess fat with a wide, shallow spoon or ladle. (Ribs and broth keep separately in the fridge for up to 4 days, or frozen for up to 1 month; thaw fully before going on.)",
+      "Heat 1 tsp oil in a 25 cm non-stick pan over medium heat. Add 1 beaten egg and tilt the pan to coat the bottom evenly. Cook until set but not browned, 1–1½ minutes. Ease a spatula under the edge, lift it with your fingertips and flip. Cook until the second side is set but not browned, about 15 seconds. Repeat with the second egg. Roll each one into a tight log, slice thinly crosswise, unroll the ribbons and set aside.",
+      "Mix the soy sauce and vinegar in a bowl and divide among small dishes, with a little wasabi in each. Bring the broth to the boil over medium-high heat. Stir in the salt and the Dasida if using, and season with more salt to taste.",
+      "Add the ribs to the broth and bring briefly to the boil to warm them through. Divide the ribs among bowls and top with the noodles and green onions. Ladle the broth over, top with the egg ribbons and sprinkle with pepper. Serve with the soy-vinegar sauce for dipping."
+    ],
+    "zh": [
+      "冬粉用大碗加水淹過 2.5 公分，室溫浸泡至少 3 小時或隔夜。瀝乾，徹底沖洗後備用。",
+      "同時，大湯鍋中把糖溶在 2.8 公升水裡，放入肋排，冷藏 30 分鐘。肋排移到碗中，倒掉水，把鍋洗乾淨。",
+      "鍋中煮滾 3.8 公升水，放入肋排，再煮滾後汆燙 10 分鐘。倒進濾網，倒掉水，把鍋洗乾淨。在冷水下逐根徹底沖洗肋排，刷掉兩端凝結的雜質（可用專用牙刷）。全部洗完後再快速沖一次，備用。",
+      "鍋中煮滾 6.2 公升水，放入肋排、白蘿蔔、洋蔥、大蔥、蒜、薑、魚露、黑胡椒粒和月桂葉。再次煮滾，煮到肋排軟嫩、肉幾乎離骨，1–1.5 小時。",
+      "用夾子把肋排夾到碗中。高湯用細網篩過濾到另一個大碗，丟掉渣。取 2.8 公升高湯倒回空鍋，其餘留作他用。靜置 5 分鐘，用寬淺的湯匙或湯勺撇掉多餘油脂。（肋排和高湯可分開冷藏 4 天，或冷凍 1 個月；冷凍的要完全解凍再繼續。）",
+      "25 公分不沾鍋加 1 茶匙油，中火加熱。倒入 1 顆打散的蛋，傾斜鍋子讓蛋液均勻鋪滿鍋底。煎到凝固但不上色，1–1.5 分鐘。鍋鏟輕輕伸到邊緣下方，用指尖拿起翻面，第二面煎約 15 秒至凝固不上色。第二顆蛋重複做法。蛋皮各捲成緊實的長條，橫切成細絲，攤開備用。",
+      "醬油和醋拌勻，分到小碟中，每碟放少許芥末。高湯以中大火煮滾，加入鹽和 Dasida（如使用），再加鹽調味。",
+      "肋排放入高湯，煮滾一下加熱。肋排分到碗中，放上冬粉和青蔥，淋上高湯，鋪上蛋絲，撒黑胡椒。配醬油醋沾肋排吃。"
+    ]
+  },
+  "notes": {
+    "en": [
+      "The best ribs are back ribs 13–18 cm long with 1–2.5 cm of meat on them. Soak the meat in water for 30 minutes to draw out the myoglobin, and rinse it thoroughly after blanching, or the broth won’t taste right.",
+      "The Dasida powder is optional, but they recommend it for restaurant-quality flavour.",
+      "Eat it like this: sip the broth, eat some noodles, take a bite of rib, and use your hands for the ribs.",
+      "Converted from US measures: 4 lb ribs, 1½ lb radish, 3, 4 and 6½ quarts water, 12 cups broth, ¼ cup fish sauce and soy sauce, 2 oz noodles, 4 oz garlic, ⅓ cup ginger, 10-inch pan."
+    ],
+    "zh": [
+      "最好用 13–18 公分長、帶 1–2.5 公分肉的牛背肋排。肉要泡水 30 分鐘去除血水（肌紅蛋白），汆燙後要徹底沖洗，湯頭才會對味。",
+      "Dasida 牛肉粉可省略，但他們很推薦加，味道更像餐廳。",
+      "吃法：喝口湯、吃點冬粉、咬一口肋排，肋排直接用手拿著吃。",
+      "原文為美式份量，已換算：肋排 4 磅、白蘿蔔 1½ 磅、水 3、4 和 6½ 夸脫、高湯 12 杯、魚露和醬油各 ¼ 杯、冬粉 2 盎司、蒜 4 盎司、薑 ⅓ 杯、10 吋鍋。"
+    ]
+  }
+}
