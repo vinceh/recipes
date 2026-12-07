@@ -1,0 +1,167 @@
+{
+  "slug": "wine-butter-cabbage",
+  "added": "2026-12-07",
+  "title": {
+    "en": "Baby Napa Cabbage with White Wine Butter",
+    "zh": "白酒奶油娃娃菜"
+  },
+  "source": {
+    "name": "魏魏 Wei",
+    "url": "https://www.instagram.com/reel/DJ3yq3MJX0W/"
+  },
+  "video": "media/wine-butter-cabbage.mp4",
+  "poster": "media/wine-butter-cabbage.jpg",
+  "serves": {
+    "en": "2",
+    "zh": "2 人份"
+  },
+  "portions": 2,
+  "time": {
+    "en": "15 min",
+    "zh": "15 分鐘"
+  },
+  "minutes": 15,
+  "tags": {
+    "cuisine": [
+      "western"
+    ],
+    "main": [
+      "vegetables"
+    ],
+    "type": [
+      "side"
+    ]
+  },
+  "ingredients": {
+    "en": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "Baby napa cabbage",
+            "amount": "4 heads"
+          },
+          {
+            "item": "Garlic, minced",
+            "amount": "1 clove"
+          },
+          {
+            "item": "Shallot, minced",
+            "amount": "½"
+          },
+          {
+            "item": "Olives, chopped",
+            "amount": "2"
+          },
+          {
+            "item": "White wine",
+            "amount": "80 ml"
+          },
+          {
+            "item": "Stock",
+            "amount": "160 ml"
+          },
+          {
+            "item": "Butter",
+            "amount": "to taste"
+          },
+          {
+            "item": "Parmesan",
+            "amount": "to taste"
+          },
+          {
+            "item": "Salt",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "Black pepper",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "Oil",
+            "amount": "a little"
+          }
+        ]
+      }
+    ],
+    "zh": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "娃娃菜",
+            "amount": "4 支"
+          },
+          {
+            "item": "蒜末",
+            "amount": "1 瓣"
+          },
+          {
+            "item": "乾蔥，切末",
+            "amount": "½ 顆"
+          },
+          {
+            "item": "橄欖，切碎",
+            "amount": "2 顆"
+          },
+          {
+            "item": "白酒",
+            "amount": "80 毫升"
+          },
+          {
+            "item": "高湯",
+            "amount": "160 毫升"
+          },
+          {
+            "item": "奶油",
+            "amount": "適量"
+          },
+          {
+            "item": "帕馬森起司",
+            "amount": "適量"
+          },
+          {
+            "item": "鹽",
+            "amount": "1 小匙"
+          },
+          {
+            "item": "黑胡椒",
+            "amount": "1 小匙"
+          },
+          {
+            "item": "油",
+            "amount": "少許"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Cut the baby cabbage in half lengthways and wash it thoroughly.",
+      "Heat a little oil in a pan, lay all the cabbage in cut side down, and sear both sides until golden brown.",
+      "Add a little butter. Push the cabbage aside, add the garlic, shallot and chopped olives to the side of the pan and fry until fragrant.",
+      "Turn the cabbage so it picks up the aromatics evenly.",
+      "Pour in the white wine, then the stock. Cover and cook over low heat for 5 minutes, until the cabbage is cooked through. Lift it out onto a plate.",
+      "Season the pan juices with the salt and pepper. Add two more cubes of butter and swirl until it emulsifies into a glossy sauce.",
+      "Pour the sauce over the cabbage and grate plenty of Parmesan on top."
+    ],
+    "zh": [
+      "娃娃菜對半切開，洗乾淨。",
+      "平底鍋加少許油，娃娃菜切面朝下全部放下去，兩面都煎到金黃上色。",
+      "加入一點奶油，在鍋邊放入蒜末、乾蔥和橄欖碎炒香。",
+      "把娃娃菜翻面，讓它均勻吸收香氣。",
+      "倒入白酒，再加高湯，蓋上鍋蓋小火燜 5 分鐘，燜到熟透後先取出娃娃菜擺盤。",
+      "鍋中醬汁用鹽和黑胡椒調味，再放入兩塊奶油，搖晃鍋子乳化成濃稠醬汁。",
+      "醬汁淋在娃娃菜上，最後刨上滿滿的帕馬森起司。"
+    ]
+  },
+  "notes": {
+    "en": [
+      "The natural sweetness of the cabbage goes well with the white wine butter. Don’t skimp on the cheese."
+    ],
+    "zh": [
+      "娃娃菜自然的甜味和白酒奶油很搭，起司加多一點更好吃。"
+    ]
+  }
+}
