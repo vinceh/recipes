@@ -6,7 +6,7 @@
     "zh": "70% 含水量 Biga 披薩麵團"
   },
   "source": {
-    "name": "u/Low_Psychology86, r/Pizza",
+    "name": "r/Pizza",
     "url": "https://www.reddit.com/r/Pizza/comments/1ydqkui/"
   },
   "video": null,
@@ -165,21 +165,26 @@
     ]
   },
   "stepImages": [
-    [],
-    [],
-    [],
-    [],
+    [
+      "media/biga-pizza-step-01.jpg"
+    ],
     [],
     [],
     [],
     [
-      "media/biga-pizza-step-02.jpg"
+      "media/biga-pizza-step-02.jpg",
+      "media/biga-pizza-step-03.jpg"
+    ],
+    [],
+    [],
+    [
+      "media/biga-pizza-step-04.jpg"
     ],
     [
-      "media/biga-pizza-step-04.jpg",
-      "media/biga-pizza-step-01.jpg",
-      "media/biga-pizza-step-03.jpg",
-      "media/biga-pizza-step-05.jpg"
+      "media/biga-pizza-step-05.jpg",
+      "media/biga-pizza-step-06.jpg",
+      "media/biga-pizza-step-07.jpg",
+      "media/biga-pizza-step-08.jpg"
     ]
   ],
   "notes": {
