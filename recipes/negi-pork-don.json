@@ -1,0 +1,177 @@
+{
+  "slug": "negi-pork-don",
+  "added": "2026-12-09",
+  "title": {
+    "en": "Pork Belly and Leek Shio Rice Bowl",
+    "zh": "蔥鹽豬五花蓋飯"
+  },
+  "source": {
+    "name": "HiroMaru Cook TV",
+    "url": "https://m.facebook.com/watch/?v=2492197581270785"
+  },
+  "video": "media/negi-pork-don.mp4",
+  "poster": "media/negi-pork-don.jpg",
+  "serves": {
+    "en": "2",
+    "zh": "2 人份"
+  },
+  "portions": 2,
+  "time": {
+    "en": "10 min",
+    "zh": "10 分鐘"
+  },
+  "minutes": 10,
+  "tags": {
+    "cuisine": [
+      "japanese"
+    ],
+    "main": [
+      "pork"
+    ],
+    "type": [
+      "rice-bowl"
+    ]
+  },
+  "ingredients": {
+    "en": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "Pork belly, sliced",
+            "amount": "250 g"
+          },
+          {
+            "item": "Japanese leek (negi)",
+            "amount": "1"
+          },
+          {
+            "item": "Salt and pepper",
+            "amount": "a pinch"
+          },
+          {
+            "item": "Cooked rice",
+            "amount": "to serve"
+          }
+        ]
+      },
+      {
+        "name": "Salt sauce",
+        "items": [
+          {
+            "item": "Potato starch",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "Salt",
+            "amount": "½ tsp"
+          },
+          {
+            "item": "Chicken stock powder",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "Lemon juice",
+            "amount": "1 tsp"
+          },
+          {
+            "item": "Sesame oil",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Sake",
+            "amount": "1 tbsp"
+          },
+          {
+            "item": "Water",
+            "amount": "3 tbsp"
+          },
+          {
+            "item": "Grated ginger (tube)",
+            "amount": "about 5 cm"
+          }
+        ]
+      }
+    ],
+    "zh": [
+      {
+        "name": null,
+        "items": [
+          {
+            "item": "豬五花肉片",
+            "amount": "250 克"
+          },
+          {
+            "item": "日本大蔥（白蔥）",
+            "amount": "1 根"
+          },
+          {
+            "item": "鹽和胡椒",
+            "amount": "少許"
+          },
+          {
+            "item": "白飯",
+            "amount": "適量"
+          }
+        ]
+      },
+      {
+        "name": "鹽醬汁",
+        "items": [
+          {
+            "item": "太白粉",
+            "amount": "1 小匙"
+          },
+          {
+            "item": "鹽",
+            "amount": "½ 小匙"
+          },
+          {
+            "item": "雞粉",
+            "amount": "1 小匙"
+          },
+          {
+            "item": "檸檬汁",
+            "amount": "1 小匙"
+          },
+          {
+            "item": "麻油",
+            "amount": "1 大匙"
+          },
+          {
+            "item": "清酒",
+            "amount": "1 大匙"
+          },
+          {
+            "item": "水",
+            "amount": "3 大匙"
+          },
+          {
+            "item": "薑泥（條裝）",
+            "amount": "約 5 公分"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Slice the leek thinly on the diagonal.",
+      "Mix all the salt sauce ingredients in a bowl.",
+      "Cut the pork belly into 5–6 cm pieces and season with salt and pepper. Stir-fry until browned all over.",
+      "Turn the heat down and wipe out the extra fat. Back to medium heat, add the leek and stir briefly, then pour in the salt sauce and toss until it thickens and coats everything. Don't overcook the leek; it keeps cooking in the pan's heat.",
+      "Pile it onto a big bowl of rice."
+    ],
+    "zh": [
+      "大蔥斜切成薄片。",
+      "把鹽醬汁的材料全部放進碗裡拌勻。",
+      "豬五花切成 5–6 公分長，撒上鹽和胡椒，下鍋炒到兩面金黃。",
+      "轉小火，用廚房紙吸掉多餘的油。轉回中火，放入大蔥快速翻炒，再倒入鹽醬汁，輕輕拌炒到醬汁變稠、裹住材料。大蔥不要炒太久，關火後餘溫還會繼續加熱。",
+      "鋪在一大碗白飯上。"
+    ]
+  },
+  "notes": {
+    "en": [],
+    "zh": []
+  }
+}
